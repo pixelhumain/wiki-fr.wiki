@@ -15,18 +15,15 @@ Si vous êtes à l'aise avec les méthodes plus "standard" dans l'industrie, il 
 # Contribuer à l'amélioration de la plateforme
 Nous essayons d'améliorer l'holoptisme du commun (le fait d'avoir accès à tout ce qu'il se passe en rapport à la création de communecter) dans le but de permettre à tout le monde de s'impliquer dans ce dernier et d'en faire réellement sa plateforme.
 Voici quelques liens qui vous permettront de nous aider sur ce sujet : 
-* [La page wiki sur l'[[Organisation interne]] du commun
-* [La page wiki des [[idées]]
+* La page wiki sur l'[[Organisation interne]] du commun
+* La page wiki des [[idées]]
 
 # [[Contribuer à ce Wiki]]
-
 # Contribuer autrement (divers projets / événements, communication …)
-Communecter, en tant que bien commun, se revendique être une communauté ouverte qui tâche de faciliter au maximum les contributions de chacun, quelles qu'elles soient, en fonction de ses envies et de ses compétences. Pour cela, il convient de donner à voir les projets en cours, leur état d'avancement, les prochaines étapes et les besoins associés.
+Communecter, en tant que bien commun, est une communauté ouverte qui tâche de faciliter au maximum les contributions de chacun, quelles qu'elles soient, en fonction de ses envies et de ses compétences. Pour cela, il convient de donner à voir les projets en cours, leur état d'avancement, les prochaines étapes et les besoins associés.
 
-
-## Liste et caractéristiques des projets transversaux :
-
-###Projet Tutoriels :
+## Liste et caractéristiques des projets transversaux
+### Projet Tutoriels
 Brève description : Ecrire des scripts et tourner des videos de 3 minutes à disséminer dans Communecter pour faciliter son utilisation
 
 Equipe : Julien Lecaille, Rémi Bocquet
@@ -44,9 +41,7 @@ Prochaine étape du projet : NC
 
 Prochaine rencontre / fréquence : NC
 
-
-
-###Projet Traduction
+### Projet Traduction
 Brève description : Traduire la version française actuelle dans un maximum de langue pour exporter Communecter.
 
 Equipe : NC
@@ -112,8 +107,8 @@ Prochaine rencontre / fréquence : NC
 > ***
 > A ce stade on essaie de définir différents Points d'Entrée dans le projet
 > L'idée est de bien segmenter toutes les entrées possibles (et rappeler cette liste dans chaque repo)
+> 
 > #  Point d'Entrée à Communecter sur la documentation
-
 > contribuer aux explications
 > https://github.com/pixelhumain/communecter/blob/master/views/default/explainPanels.php
 > Idée d'évolution : avoir des fichiers Markdown sur le wiki, qui seraient récupérés automatiquement
@@ -140,4 +135,3 @@ Prochaine rencontre / fréquence : NC
 
 > # Point d'Entrée à Communecter côté serveur
 > Nécessité d'expérimenter des méthodes de serveur non centralisées (mais capable de gérer une montée en charge)
-
