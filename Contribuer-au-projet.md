@@ -20,11 +20,6 @@ Voici quelques liens qui vous permettront de nous aider sur ce sujet :
 
 # [[Contribuer à ce Wiki]]
 
-### Astuces
-* Si vous créez une page n'oubliez pas de l'intégrer au menu du wiki.
-* Si vous modifiez le nom d'une page, pensez à modifier le lien du menu pointant vers cette page.
-
-
 # Contribuer autrement (divers projets / événements, communication …)
 Communecter, en tant que bien commun, se revendique être une communauté ouverte qui tâche de faciliter au maximum les contributions de chacun, quelles qu'elles soient, en fonction de ses envies et de ses compétences. Pour cela, il convient de donner à voir les projets en cours, leur état d'avancement, les prochaines étapes et les besoins associés.
 
