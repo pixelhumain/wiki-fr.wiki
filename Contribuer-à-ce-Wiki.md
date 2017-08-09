@@ -3,7 +3,6 @@ Ce wiki est sur [le repository Github "Wiki"](https://github.com/pixelhumain/wik
 Un script automatique ([[Gitbook à partir de GitHub Wiki]]) converti le Wiki de Github vers un format interprété par [Gitbook](https://github.com/GitbookIO/gitbook).
 
 # Consignes importantes
-
 L'édition de ce wiki se fait sur [Github](https://github.com/pixelhumain/wiki/wiki).
 
 **Le sommaire dans la barre latérale de droite doit contenir des pages du wiki sous forme de \[\[liens internes\]\] sans modification de majuscules ou minuscules par rapport au nom du fichier**. [Il ne doit pas contenir de liens externes](https://github.com/GitbookIO/gitbook/issues/300).
