@@ -1,6 +1,6 @@
 # Présentation
 Le module d'importation de données permet de créer des dizaines d'éléments (organisation, évènement, ...) de manière automatisée. C'est un outil efficace si vous avez, par exemple, un listing d'associations que vous souhaitez référencer dans Communecter.
-> Pour l'étape 2 et 3 il vous faudra le statut d'Admin Public. Demandez le sur [le canal #co_dev_open du chat](https://chat.lescommuns.org/channel/co_dev_open).
+> Pour effectuer toutes ces actions il vous faudra le statut d'Admin Public. Demandez le sur [le canal #co_dev_open du chat](https://chat.lescommuns.org/channel/co_dev_open).
 
 # Résumé
 1. Télécharger le [fichier type](https://cloud.communecter.org/index.php/s/jDlap5Qx7grdZdn)
