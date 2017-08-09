@@ -116,7 +116,7 @@ Le module d'import permet d'injecter par la suite ses données (préalablement c
     * Nom et Prénom du contact
     * Rôle du contact au sein de l'organisme
     * Téléphone du contact ( Si plusieurs numéros, mettre un seul numéro par colonne)
-    Email du contact
+    * Email du contact
 
 
 ### Informations obligatoires et optionnelles
@@ -133,10 +133,18 @@ Le module d'import permet d'injecter par la suite ses données (préalablement c
 |                    |       Contact            |
 
 \* _Exemples : FR, EN, RE
-** Association, Groupe, Entreprise ou Groupe Gouvernemental
+** NGO, Group, LocalBusiness ou GovernmentOrganization (Voir l'annexe pour la concordence)
 *** Si plusieurs tags, mettre un seul tags par colonne_
 
+
 # Annexes
+## Les Types
+### Organisations
+* NGO = Association
+* Group = Groupe informel
+* LocalBusiness = Entreprise
+* GovernmentOrganization = Service public
+
 ## Format des adresses
 Pour une adresse en France, Communecter va vérifier l'existance de l'adresse dans l'ordre suivant : [DataGouv](https://adresse.data.gouv.fr/), [Nominatim](https://nominatim.openstreetmap.org/), puis [Googlemaps](https://maps.google.fr).
 
