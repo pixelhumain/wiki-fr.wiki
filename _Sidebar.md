@@ -4,6 +4,7 @@
 * [[Rôles]]
 * [[Rapporter un bug]]
 * [[Contribuer à ce Wiki]]
+* [[Utiliser les outils internes]]
 
 ### 🔧 Documentation technique
 * [[Installer Communecter sur un Raspberry Pi]]
