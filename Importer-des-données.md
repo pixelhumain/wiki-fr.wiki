@@ -30,7 +30,7 @@ Pour les organisations il faudra au minima le nom, le type (par ex: entreprise),
 ### Méthode 2 : Fichier json
 1. Choisissez et téléchargez un de ces fichiers selon ce que vous souhaitez importer : organisation, citoyen, évènement, projet
 
-## 2 - Convertiir
+## 2 - Convertir
 1. Accédez à l'interface "Admin Public" de Communecter en haut à droite.
 ![](/uploads/upload_8bc0090d564ed1ed1a99c3cb08295361.png)
 2. Cliquez sur "Convertisseur"
