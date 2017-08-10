@@ -22,7 +22,7 @@ Ne vous affolez pas, il vous suffit de garder le {who} qui dans cette exemple re
 
 Merci de votre contribution !!
 
-Ps: la premiere vue du doc n'est pas très ragoutante mais pour avoir une jolie tabulation, il suffit de passer en mode édition !!
+PS : la première vue du doc n'est pas très ragoutante mais pour avoir une jolie tabulation, il suffit de passer en mode édition !!
 
 
 [[common_es]] (important)
