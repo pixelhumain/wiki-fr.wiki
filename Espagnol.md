@@ -14,10 +14,6 @@ Si vous tombez sur ce cas : `{who} is following {where}" => "{who} suit {where}"
 
 Il suffit de garder le `{who}` et le `{where}` et de traduire le reste. Dans cet exemple `{who}` représente la personne faisant l'action et `{where}` représente la personne suivie.
 
-Merci de votre contribution !
-
-PS : la visualisation n'est pas très ragoutante, mais pour avoir une jolie tabulation, il suffit de passer en mode édition
-
 * [[common_es]] (important)
 * [[activityList_es]] (important)
 * [[category_es]] (important)
@@ -41,3 +37,8 @@ PS : la visualisation n'est pas très ragoutante, mais pour avoir une jolie tabu
 * [[rooms_es]] (important)
 * [[survey_es]] (important)
 * [[translate_es]] (important)
+
+
+Merci de votre contribution !
+
+PS : la visualisation n'est pas très ragoutante, mais pour avoir une jolie tabulation, il suffit de passer en mode édition
