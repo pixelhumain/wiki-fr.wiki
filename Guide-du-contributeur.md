@@ -1,6 +1,6 @@
 # Philosophie du projet
 Nous nous efforçons de rendre la contribution la plus simple possible. Pour nous aider dans cette démarche ça se passe [ici](https://chat.lescommuns.org/channel/co_holoptisme).
-**Si vous ne savez pas par où commencer n'hésitez pas à poser votre question sur le chat du projet. [Le channel "Accueil"](https://chat.lescommuns.org/channel/co_accueil) est là pour ça.**
+**Si vous ne savez pas par où commencer n'hésitez pas à poser votre question sur [le canal "Accueil" du chat](https://chat.lescommuns.org/channel/co_accueil).**
 
 # Contribuer au code
 N'ayez pas peur ! Le code est écrit de manière accessible afin que vous puissiez y contribuer facilement.
