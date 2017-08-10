@@ -1,4 +1,4 @@
-Bonjour à tout·e contributeur-rice espagnol-e,
+Bonjour à tout·e contributeur·rice espagnol·e,
 
 Ici est l'espace de traduction de tout le site pour qu'on puisse l'intégrer en espagnol.
 
@@ -6,13 +6,12 @@ Pour éditer un fichier, vous allez sur les liens suivants et pouvez les éditer
 
 Lors de l'ouverture du fichier vous allez trouvez cette structure : `"Hello"=>"Bonjour"` (exemple pour une traduction française).
 
-Pour qu'il soit en espagnol, voici la transformation à effectuer : `"Hello"=>"Hola"`.
+Pour qu'il soit en espagnol, voici la transformation à effectuer : `"Hello"=>"Hola"`
 
 Et voilà le tour est joué  ! Facile non ? 😄 
 
-Si vous tombez sur ce cas : `{who} is following {where}" => "{who} suit {where}"`
-
-Il suffit de garder le `{who}` et le `{where}` et de traduire le reste. Dans cet exemple `{who}` représente la personne faisant l'action et `{where}` représente la personne suivie.
+> Si vous tombez sur ce cas : `{who} is following {where}" => "{who} suit {where}"`
+> Il suffit de garder le `{who}` et le `{where}` et de traduire le reste. Dans cet exemple `{who}` représente la personne faisant l'action et `{where}` représente la personne suivie.
 
 * [[common_es]] (important)
 * [[activityList_es]] (important)
@@ -37,7 +36,6 @@ Il suffit de garder le `{who}` et le `{where}` et de traduire le reste. Dans cet
 * [[rooms_es]] (important)
 * [[survey_es]] (important)
 * [[translate_es]] (important)
-
 
 Merci de votre contribution !
 
