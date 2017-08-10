@@ -12,12 +12,6 @@ Si vous êtes à l'aise avec les méthodes plus "standard" dans l'industrie, il 
 * [Fonctionnement PHP](https://docs.google.com/drawings/d/1nSlaLy6ce7CWxvkXUbwIEYNVTeL6f35qm0CqoBjlvR0/edit?usp=sharing)
 * [Chat de tous les développeurs](https://chat.lescommuns.org/channel/co_dev_open)
 
-# Contribuer à l'amélioration de la plateforme
-Nous essayons d'améliorer l'holoptisme du commun (le fait d'avoir accès à tout ce qu'il se passe en rapport à la création de communecter) dans le but de permettre à tout le monde de s'impliquer dans ce dernier et d'en faire réellement sa plateforme.
-Voici quelques liens qui vous permettront de nous aider sur ce sujet : 
-* La page wiki sur l'[[Organisation interne]] du commun
-* La page wiki des [[idées]]
-
 # [[Contribuer à ce Wiki]]
 # Contribuer autrement (divers projets / événements, communication …)
 Communecter, en tant que bien commun, est une communauté ouverte qui tâche de faciliter au maximum les contributions de chacun, quelles qu'elles soient, en fonction de ses envies et de ses compétences. Pour cela, il convient de donner à voir les projets en cours, leur état d'avancement, les prochaines étapes et les besoins associés.
