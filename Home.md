@@ -15,7 +15,7 @@ Consulter le Wiki en lecture seule sur http://wiki.communecter.org
 - [[Rôles]]
 - [[Rapporter un bug]]
 - [[Contribuer à ce Wiki]]
-- [[Utiliser les outils interne]]
+- [[Utiliser les outils internes]]
 
 ## Liens très utiles
 - [Chat de discussion](https://chat.lescommuns.org/)
