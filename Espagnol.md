@@ -1,6 +1,6 @@
 Bonjour à tout·e contributeur·rice espagnol·e,
 
-_Ici est l'espace de traduction de tout le site pour qu'on puisse l'intégrer en espagnol._
+Ici est l'espace de traduction de tout le site pour qu'on puisse l'intégrer en espagnol.
 
 ## Démarche
 Pour éditer un fichier, vous allez sur les liens ci-dessous et pouvez les éditer en indiquant un texte si vous le désirez lors de l'enregistrement (bien que ce soit de souvent le même message == traduction).
