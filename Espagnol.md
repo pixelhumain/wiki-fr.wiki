@@ -1,10 +1,10 @@
-Bonjour à tout-e contributeur-rice espagnol-e,
+Bonjour à tout·e contributeur-rice espagnol-e,
 
 Ici est l'espace de traduction de tout le site pour qu'on puisse l'intégrer en espagnol.
 
-Pour éditer un fichier, vous allez sur les liens suivants et pouvez les éditer en indiquant un texte si vous le désirez lors de l'enregistrement (bien que ce soit de souvent le même message == traduction ;) )
+Pour éditer un fichier, vous allez sur les liens suivants et pouvez les éditer en indiquant un texte si vous le désirez lors de l'enregistrement (bien que ce soit de souvent le même message == traduction)
 
-Lors de l'ouverture du fichier vous allez trouvez cette cette structure :
+Lors de l'ouverture du fichier vous allez trouvez cette structure :
 `"Hello"=>"Bonjour"` (exemple pour une traduction française)
 
 Pour qu'il soit en espagnol, voici la transformation à effectuer:
@@ -19,7 +19,7 @@ Il suffit de garder le `{who}` et le `{where}` et de traduire le reste. Dans cet
 
 Merci de votre contribution !
 
-PS : la première vue du doc n'est pas très ragoutante mais pour avoir une jolie tabulation, il suffit de passer en mode édition !
+PS : la visualisation n'est pas très ragoutante, mais pour avoir une jolie tabulation, il suffit de passer en mode édition
 
 * [[common_es]] (important)
 * [[activityList_es]] (important)
