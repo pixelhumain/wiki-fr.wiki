@@ -167,7 +167,7 @@ Si avec la combinaison rue+CP+Ville+Pays, l'adresse ne donne pas de résultat vi
     "regionName": "Nord-Pas-de-Calais-Picardie",
     "depName": "NORD"
     },
-    addresses : [
+    "addresses" : [
         "address"
         ],
     "geo" : {
@@ -175,7 +175,7 @@ Si avec la combinaison rue+CP+Ville+Pays, l'adresse ne donne pas de résultat vi
         "longitude" : "FLOAT",
         "@type": "GeoCoordinates",
     },
-    geoPosition": {
+    "geoPosition": {
         "type": "Point",
         "coordinates": [ 
            "latitude -> FLOAT",
