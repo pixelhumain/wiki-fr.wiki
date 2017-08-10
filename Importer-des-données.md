@@ -258,7 +258,7 @@ Si avec la combinaison rue+CP+Ville+Pays, l'adresse ne donne pas de résultat vi
 ```
 
 ## Codes erreur
-```html
+```php
 "001" => "L'entité n'a pas de nom",
 	// Partie concernant l'adresse
 	"100" => "L'entité n'a aucune informations l'adresse.",
