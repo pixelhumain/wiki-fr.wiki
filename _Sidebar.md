@@ -15,7 +15,7 @@
 * [[Documentation de l'API]]
 * [[Interopérabilité]]
 
-### Traduire
+### ✏️ Traduire
 * [[Espagnol]]
 * [[Deutsch]]
 
