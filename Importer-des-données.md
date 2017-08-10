@@ -192,7 +192,7 @@ Si avec la combinaison rue+CP+Ville+Pays, l'adresse ne donne pas de résultat vi
         "id" : "STRING",
         "url" : "STRING",
         "key" : "STRING",
-        keys": [ 
+        "keys": [ 
             "STRING"
     ],
 "insertOrign": "STRING",
@@ -251,7 +251,7 @@ Si avec la combinaison rue+CP+Ville+Pays, l'adresse ne donne pas de résultat vi
         {
             "NameBatch" : "ISODate"
         }
-    ]
+    ],
     "creator" : "STRING",
     "created" : "INT"
 }
