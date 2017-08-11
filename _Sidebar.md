@@ -6,6 +6,7 @@
 * [[Rapporter un bug]]
 * [[Contribuer à ce Wiki]]
 * [[Utiliser les outils internes]]
+* [[Traduire la plateforme]]
 
 ### 🔧 Documentation technique
 * [[Installer Communecter sur un Raspberry Pi]]
@@ -14,10 +15,6 @@
 * [[Créer une application ou un élément]]
 * [[Documentation de l'API]]
 * [[Interopérabilité]]
-
-### ✏️ Traduire
-* [[Espagnol]]
-* [[Deutsch]]
 
 ### Configuration des outils à usage interne
 * [[Config du serveur Ubuntu]]
