@@ -4,7 +4,7 @@
 * [[Guide du contributeur]]
 * [[Rôles]]
 * [[Rapporter un bug]]
-* [[Contribuer à ce Wiki]]
+* [[Contribuer à ce wiki]]
 * [[Utiliser les outils internes]]
 * [[Traduire la plateforme]]
 
