@@ -2,7 +2,7 @@
 Nous nous efforçons de rendre la contribution la plus simple possible. Pour nous aider dans cette démarche ça se passe [ici](https://chat.lescommuns.org/channel/co_holoptisme).
 **Si vous ne savez pas par où commencer n'hésitez pas à poser votre question sur [le canal "Accueil" du chat](https://chat.lescommuns.org/channel/co_accueil).**
 
-# [S'approprier les outils utilisés par la communauté](https://github.com/pixelhumain/wiki/wiki/Utiliser-les-outils-internes)
+# [S'approprier les outils de la communauté](https://github.com/pixelhumain/wiki/wiki/Utiliser-les-outils-internes)
 
 # Contribuer au code
 N'ayez pas peur ! Le code est écrit de manière accessible afin que vous puissiez y contribuer facilement.
