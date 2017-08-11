@@ -15,6 +15,7 @@
 * [[Créer une application ou un élément]]
 * [[Documentation de l'API]]
 * [[Interopérabilité]]
+* [[Changelog]]
 
 ### Configuration des outils à usage interne
 * [[Config du serveur Ubuntu]]
