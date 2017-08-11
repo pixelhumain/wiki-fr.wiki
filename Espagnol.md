@@ -39,4 +39,4 @@ Il suffit de garder le `{who}` et le `{where}` et de traduire le reste. Dans cet
 
 Merci de votre contribution !
 
-PS : la visualisation n'est pas très ragoutante, mais pour avoir une jolie tabulation, il suffit de passer en mode édition
+> La visualisation n'est pas très ragoutante. Pour avoir une jolie tabulation, il suffit de passer en mode édition.
