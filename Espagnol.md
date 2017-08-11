@@ -13,29 +13,29 @@ Il suffit de garder le `{who}` et le `{where}` et de traduire le reste. Dans cet
 ## Liste des pages de traduction
 |       Espagnol       |       Allemand       |
 |:--------------------:|:--------------------:|
-|    [[common_se]]*    |    [[common_de]]*    |
-| [[activityList_se]]* | [[activityList_de]]* |
-|   [[category_se]]*   |   [[category_de]]*   |
-|     [[chart_se]]*    |     [[chart_de]]*    |
-|    [[comment_se]]    |    [[comment_de]]    |
-|    [[document_se]]   |    [[document_de]]   |
-|     [[email_se]]     |     [[email_de]]     |
-|     [[event_se]]     |     [[event_de]]     |
-|     [[form_se]]*     |     [[form_de]]*     |
-|     [[home_se]]*     |     [[home_de]]*     |
-|      [[jobs_se]]     |      [[jobs_de]]     |
-|    [[loader_se]]*    |    [[loader_de]]*    |
-|     [[login_se]]*    |     [[login_de]]*    |
-|     [[mail_se]]*     |     [[mail_de]]*     |
-|      [[news_se]]     |      [[news_de]]     |
-| [[notification_se]]* | [[notification_de]]* |
-|    [[openData_se]]   |    [[openData_de]]   |
-|  [[organization_se]] |  [[organization_de]] |
-|     [[person_se]]    |     [[person_de]]    |
-|    [[project_se]]    |    [[project_de]]    |
-|     [[rooms_se]]*    |     [[rooms_de]]*    |
-|    [[survey_se]]*    |    [[survey_de]]*    |
-|  [[translate_se]]*   |  [[translate_de]]*   |
+|    [[common_es]]*    |    [[common_de]]*    |
+| [[activityList_es]]* | [[activityList_de]]* |
+|   [[category_es]]*   |   [[category_de]]*   |
+|     [[chart_es]]*    |     [[chart_de]]*    |
+|    [[comment_es]]    |    [[comment_de]]    |
+|    [[document_es]]   |    [[document_de]]   |
+|     [[email_es]]     |     [[email_de]]     |
+|     [[event_es]]     |     [[event_de]]     |
+|     [[form_es]]*     |     [[form_de]]*     |
+|     [[home_es]]*     |     [[home_de]]*     |
+|      [[jobs_es]]     |      [[jobs_de]]     |
+|    [[loader_es]]*    |    [[loader_de]]*    |
+|     [[login_es]]*    |     [[login_de]]*    |
+|     [[mail_es]]*     |     [[mail_de]]*     |
+|      [[news_es]]     |      [[news_de]]     |
+| [[notification_es]]* | [[notification_de]]* |
+|    [[openData_es]]   |    [[openData_de]]   |
+|  [[organization_es]] |  [[organization_de]] |
+|     [[person_es]]    |     [[person_de]]    |
+|    [[project_es]]    |    [[project_de]]    |
+|     [[rooms_es]]*    |     [[rooms_de]]*    |
+|    [[survey_es]]*    |    [[survey_de]]*    |
+|   [[translate_es]]*  |   [[translate_de]]*  |
 
 Merci de votre contribution !
 
