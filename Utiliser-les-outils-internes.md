@@ -1,3 +1,14 @@
+# Nextcloud
+
+## Présentation
+Nextcloud est un logiciel de cloud collaboratif. [Lisez le manuel utilisateur](https://fr.wikibooks.org/wiki/Manuel_utilisateur_Nextcloud#Qu.27est-ce_que_Nextcloud_.3F) pour avoir une présentation plus complète.
+
+Notre instance est disponible à cette adresse : https://cloud.communecter.org
+Nous avons choisi cet outil car c'est un logiciel libre, open source et il s'appuie sur des standards ouverts. 
+
+https://cloud.communecter.org/
+
+
 ## Synchronisation Android (Agenda et/ou Contacts)
 _Inspiré de ce tuto : https://wiki.zaclys.com/index.php/Synchronisation_des_agendas,_des_t%C3%A2ches_et_des_contacts_sous_Android_(DavDroid)_
 
