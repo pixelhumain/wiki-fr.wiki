@@ -3,13 +3,13 @@ Ce document présente les changements notables pour chacune des versions de Comm
 > Le format est basé sur [Tenez un Changelog](http://keepachangelog.com/fr)
 
 ## Glossaire
-`Unreleased` : dans la prochaine version
-`Added` : nouvelles fonctionnalités
-`Changed` : changements aux fonctionnalités préexistantes
-`Deprecated` : fonctionnalités bientôt supprimées
-`Removed` : fonctionnalités supprimées
-`Fixed` : corrections de bugs
-`Security` : vulnérabilités
+* `Unreleased` : dans la prochaine version
+* `Added` : nouvelles fonctionnalités
+* `Changed` : changements aux fonctionnalités préexistantes
+* `Deprecated` : fonctionnalités bientôt supprimées
+* `Removed` : fonctionnalités supprimées
+* `Fixed` : corrections de bugs
+* `Security` : vulnérabilités
 
 ## Unreleased
 * "Invalid date" lors du partage d'évènements - [#362](https://github.com/pixelhumain/co2/issues/362)
