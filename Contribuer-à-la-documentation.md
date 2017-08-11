@@ -1,14 +1,47 @@
-Ce wiki est sur [le repository Github "Wiki"](https://github.com/pixelhumain/wiki/wiki) et il est cloné quotidiennement sur [wiki.communecter.org](https://wiki.communecter.org/).
+## Lire la documentation
+Deux liens différents permettent d'accéder à la documentation de Communecter :
+* [github.com/pixelhumain/wiki/wiki](https://github.com/pixelhumain/wiki/wiki/)
+* [wiki.communecter.org](https://wiki.communecter.org/)
 
-Un script automatique ([[Gitbook à partir de GitHub Wiki]]) converti le Wiki de Github vers un format interprété par [Gitbook](https://github.com/GitbookIO/gitbook).
+> Même si les sites sont différents, le contenu est identique.
 
-# Consignes importantes
-L'édition de ce wiki se fait sur [Github](https://github.com/pixelhumain/wiki/wiki).
+## Créer un compte github (obligatoire)
+Si vous souhaitez éditer la documentation il faut vous inscrire sur github. C'est rapide et gratuit :smile:.
+1. [Cliquez ici](https://github.com/join) et remplissez le petit formulaire
+2. À la 2ème étape choisissez "Unlimited public repositories for free"
+3. Sautez la 3ème étape en cliquant sur "skip this step" à côté du bouton "Submit"
+4. Ouvrez vos mails pour valider votre adresse
 
-**Le sommaire dans la barre latérale de droite doit contenir des pages du wiki sous forme de \[\[liens internes\]\] sans modification de majuscules ou minuscules par rapport au nom du fichier**. [Il ne doit pas contenir de liens externes](https://github.com/GitbookIO/gitbook/issues/300).
+## Modifier une page
+Retrouver la page que vous envisagez de modifier : [github.com/pixelhumain/wiki/wiki](https://github.com/pixelhumain/wiki/wiki/)
 
-Le nom des pages du wiki ne doit pas contenir de caractères spéciaux comme "?" ou "(" par exemple.
+> Astuce : en cliquant ici vous accéderez à un moteur de recherche.
+> ![](/uploads/upload_ad5faf29148cbda87d7351250948e156.png)
 
-Dans l'ensemble du wiki, les liens internes doivent toujours être notés \[\[Nom de la page\]\] et jamais \[Nom de la page\](https://github.com/pixelhumain/wiki/wiki/Nom-de-la-page) !
+Cliquez sur le bouton d'édition en haut à droite.
+![](/uploads/upload_88a338b79888e6d8d422197ad40a2410.png)
 
-En cas de modification de pages ou de liens internes, vous pouvez mettre à jour manuellement [wiki.communecter.org](https://wiki.communecter.org/) en lançant le script sur [cette page](https://wiki.communecter.org/Github-Wiki-to-Gitbook/generate-gitbook-from-github.php) (le chargement prendra une dizaine de secondes et le manuel en PDF ne sera mis à jour que lors de la mise à jour automatique qui se fait chaque nuit).
+Modifiez le contenu et cliquez sur "Save Page".
+
+## Markdown
+Markdown est le langage utilisé par github (et Communecter) pour mettre en forme du texte. Il existe de nombreux guides pour débuter. En voici un : [pense-bête markedown](https://github.com/jamstatic/jamstatic-fr/wiki/Pense-b%C3%AAte-Markdown).
+
+Deux exemples :
+**\*\*Texte en gras\*\***
+_\_Texte en italique\__
+
+> Si son usage vous fait peur, il existe des éditeurs visuels comme [StackEdit](https://stackedit.io/).
+
+## Créer une page
+Il suffit de cliquer sur "New Page" à côté du bouton "Edit".
+> Le nom des pages du wiki ne doit pas contenir de caractères spéciaux comme "?" ou "(" par exemple.
+
+## Modifier le sommaire
+Le sommaire dans la barre latérale de droite doit contenir des pages du wiki sous forme de `[[liens internes]]` sans modification de majuscules ou minuscules par rapport au nom du fichier. [Il ne peut pas contenir de liens externes](https://github.com/GitbookIO/gitbook/issues/300).
+
+## Remarques
+* Dans l'ensemble du wiki, les liens internes doivent toujours être notés `[[Nom de la page]]` et jamais `[Nom de la page](https://github.com/pixelhumain/wiki/wiki/Nom-de-la-page)` !
+* En cas de modification de pages ou de liens internes, vous pouvez mettre à jour manuellement [wiki.communecter.org](https://wiki.communecter.org/) en lançant le script sur [cette page](https://wiki.communecter.org/Github-Wiki-to-Gitbook/generate-gitbook-from-github.php) (le chargement prendra une dizaine de secondes). Le manuel en PDF ne sera actualisé que lors de la mise à jour automatique qui se fait chaque nuit).
+
+## Fonctionnement technique
+Un script automatique converti le wiki de Github vers un format interprété par [Gitbook](https://github.com/GitbookIO/gitbook). En savoir + : [[Gitbook à partir de GitHub Wiki]].
