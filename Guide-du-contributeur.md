@@ -10,12 +10,12 @@ Pour s'organiser nous avons mis en place divers outils qui ont chacun une foncti
 # Contribuer au code
 N'ayez pas peur ! Le code est écrit de manière accessible afin que vous puissiez y contribuer facilement.
 
-**[En savoir +](https://github.com/pixelhumain/wiki/wiki/Contribuer-au-code)
+**[En savoir +](https://github.com/pixelhumain/wiki/wiki/Contribuer-au-code)**
 
 # Contribuer à la documentation
 La documentation est un pilier essentiel de tout projet open source. Vous avez identifier une faute de français ? Il manque une page à ce wiki ? Nous vous invitons à prendre part à ce magnifique chantier.
 
-**[En savoir +](https://github.com/pixelhumain/wiki/wiki/Contribuer-%C3%A0-ce-wiki)
+**[En savoir +](https://github.com/pixelhumain/wiki/wiki/Contribuer-%C3%A0-ce-wiki)**
 
 # Devenir ambassadeur
 Une ambassadrice ou un ambassadeur sensibilise les personnes de son territoire à l'utilisation de communecter.
