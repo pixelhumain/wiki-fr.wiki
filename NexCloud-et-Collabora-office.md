@@ -84,7 +84,7 @@ Récupérer et lancer le docker (l'option `--restart always` fera que le contene
 sudo su
 docker pull collabora/code
 ufw allow 9980
-docker run -t -d -p 127.0.0.1:9980:9980 -e 'domain=cloud\\.communecter\\.org' --restart always --cap-add MKNOD collabora/code
+docker run -t -d -p 127.0.0.1:9980:9980 -e 'domain=cloud\\.communecter\\.org\|cloud\\.openappecosystem\\.cc' --restart always --cap-add MKNOD collabora/code
 ```
 
 Puis, dans l'interface web de NextCloud, rajouter l'appli Collabora et la configurer en donnant l'adresse du serveur : https://collabora.communecter.org
