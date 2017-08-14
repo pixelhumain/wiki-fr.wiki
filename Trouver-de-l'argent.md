@@ -1,5 +1,7 @@
 *Page parente : [[Rôles]]*
 
+> Aujourd'hui, Communecter n'est pas maintenable exclusivement par une équipe bénévole. Pour pouvoir continuer à améliorer la plateforme nous surveillons les appels à projets et proposons divers partenariats.
+
 Leur but est de trouver de l'argent pour pouvoir payer les communecteur/ices. En clair, ils font un travail de prospection auprès des entités possédant de l'argent pour soutenir la plateforme dans son évolution. Cela peut être des particuliers, des collectivités locales, des services publiques, des fondations, des associations, des entreprises, ... La [[Rétribution du glaneur]] se fait en fonction de sa contribution, basé sur un pourcentage.
 
 # Liste des glaneur-se-s
