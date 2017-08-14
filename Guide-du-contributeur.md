@@ -12,7 +12,6 @@ Vous trouverez ci-dessous les différentes manières de contribuer. Les premièr
 ### [[Tester l'outil]]
 
 ### [[Référencer des évènements, lieux ou organisations]]
-Vous ne trouver pas l'évènement organisé la semaine prochaine dans votre quartier ou l'association au coin de votre rue ? Il n'y a rien de plus simple que de l'ajouter.
 
 ### [[Proposer des améliorations]]
 
