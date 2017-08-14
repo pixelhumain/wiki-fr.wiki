@@ -4,15 +4,8 @@ Consulter le Wiki en lecture seule sur http://wiki.communecter.org
 
 [Télécharger l'intégralité de ce wiki dans un fichier PDF](https://wiki.communecter.org/communecter-manual.pdf)
 
-# Introduction
-- [Présentation vidéo](https://vimeo.com/133636468)
-
-# Contribuer
-- [[Guide du contributeur]]
-- [[Rapporter un bug]]
-- [[Contribuer à la documentation]]
-- [[Utiliser les outils internes]]
-- [[Traduire la plateforme]]
+# [Présentation vidéo](https://vimeo.com/133636468)
+# [[Guide du contributeur]]
 
 ## Liens très utiles
 - [Chat de discussion](https://chat.lescommuns.org/)
@@ -27,12 +20,6 @@ Consulter le Wiki en lecture seule sur http://wiki.communecter.org
 - [[Créer une application ou un élément]]
 - [[Documentation de l'API]]
 - [[Interopérabilité]]
+- [[Changelog]
 
-## Configuration des outils à usage interne
-- [[Config du serveur Ubuntu]]
-- [[Nextcloud et Collabora online]]
-- [[Wiki.js]]
-- [[Gitbook à partir de GitHub Wiki]]
-- [[HackMd]]
-- [[Keycloak]]
-- [[Sauvegardes du serveur Ubuntu]]
+## [[Configuration des outils à usage interne]]
