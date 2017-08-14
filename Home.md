@@ -6,13 +6,9 @@ Consulter le Wiki en lecture seule sur http://wiki.communecter.org
 
 # Introduction
 - [Présentation vidéo](https://vimeo.com/133636468)
-> En cours de rédaction :
-> * Qui sommes-nous ?
-> * Guide utilisateur
-> * Foire Aux Questions
 
 # Contribuer
-- [[Rôles]]
+- [[Guide du contributeur]]
 - [[Rapporter un bug]]
 - [[Contribuer à la documentation]]
 - [[Utiliser les outils internes]]
@@ -31,8 +27,6 @@ Consulter le Wiki en lecture seule sur http://wiki.communecter.org
 - [[Créer une application ou un élément]]
 - [[Documentation de l'API]]
 - [[Interopérabilité]]
-> En cours de rédaction :
-> * Installer Communecter chez soi
 
 ## Configuration des outils à usage interne
 - [[Config du serveur Ubuntu]]
