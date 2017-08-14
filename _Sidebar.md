@@ -2,9 +2,9 @@
 
 ### 🙋 Contribuer au projet
 * [[Guide du contributeur]]
+* [[Utiliser les outils internes]]
 * [[Tester l'outil]]
 * [[Contribuer à la documentation]]
-* [[Utiliser les outils internes]]
 * [[Traduire la plateforme]]
 
 ### 🔧 Documentation technique
