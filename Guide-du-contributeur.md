@@ -16,6 +16,9 @@ Vous trouverez ci-dessous les différentes manières de contribuer. Les premièr
 ### Référencer
 Vous ne trouver pas l'évènement organisé la semaine prochaine dans votre quartier ou l'association au coin de votre rue ? Il n'y a rien de plus simple que de l'ajouter.
 
+### Proposer des améliorations
+Faites nous-part de vos idées.
+
 ### [[Contribuer à la documentation]]
 La documentation est un pilier essentiel de tout projet open source. Vous avez identifier une faute de français ? Il manque une page à ce wiki ? Nous vous invitons à prendre part à ce magnifique chantier.
 
@@ -31,5 +34,5 @@ Aujourd'hui, Communecter n'est pas maintenable exclusivement par une équipe bé
 ### Faire de la communication
 Quelques exemples de chantier : créer des images, écrire un communiqué de presse ou tout _simplement_ faire une publication percutante sur les réseaux sociaux.
 
-Trouver de nouveaux contributeurs
+### Trouver de nouveaux contributeurs
 Aidez nous à agrandir le cercle.
