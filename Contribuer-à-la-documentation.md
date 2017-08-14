@@ -29,6 +29,9 @@ Si vous souhaitez éditer la documentation il faut vous inscrire sur github. C'e
 
 3. Modifiez le contenu et cliquez sur "Save Page".
 
+Votre modification sera affichée sur wiki.communecter.org après de la mise à jour automatique qui a lieu chaque nuit.
+> Pour mettre à jour manuellement [wiki.communecter.org](https://wiki.communecter.org/) il faut lancer le script sur [cette page](https://wiki.communecter.org/Github-Wiki-to-Gitbook/generate-gitbook-from-github.php) (le chargement prendra une dizaine de secondes).
+
 ## Markdown
 Markdown est le langage utilisé par github (et Communecter) pour mettre en forme du texte. Exemples : **\*\*Texte en gras\*\*** _\_Texte en italique\__.
 
@@ -45,7 +48,6 @@ Le sommaire dans la barre latérale de droite doit contenir des pages du wiki so
 
 ## Liens internes
 Dans l'ensemble du wiki, les liens internes doivent toujours être notés `[[Nom de la page]]` et jamais `[Nom de la page](https://github.com/pixelhumain/wiki/wiki/Nom-de-la-page)`.
-En cas de modification de pages ou de liens internes, vous pouvez mettre à jour manuellement [wiki.communecter.org](https://wiki.communecter.org/) en lançant le script sur [cette page](https://wiki.communecter.org/Github-Wiki-to-Gitbook/generate-gitbook-from-github.php) (le chargement prendra une dizaine de secondes). Le manuel en PDF ne sera actualisé que lors de la mise à jour automatique qui se fait chaque nuit).
 
 ## Fonctionnement technique
 Un script automatique converti le wiki de Github vers un format interprété par [Gitbook](https://github.com/GitbookIO/gitbook). En savoir + : [[Gitbook à partir de GitHub Wiki]].
