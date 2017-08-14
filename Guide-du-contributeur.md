@@ -1,3 +1,4 @@
+Introduction
 Nous nous efforçons de rendre la contribution la plus simple possible. Pour nous aider dans cette démarche ça se passe [ici](https://chat.lescommuns.org/channel/co_holoptisme).
 **Si vous ne savez pas par où commencer n'hésitez pas à poser votre question sur [le canal "Accueil" du chat](https://chat.lescommuns.org/channel/co_accueil).**
 
