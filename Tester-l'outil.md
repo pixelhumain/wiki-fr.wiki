@@ -1,3 +1,4 @@
+# Rapporter un bug
 Un bug dans Communecter c'est rare mais ça arrive. Plusieurs solutions s'offrent à vous pour en faire part aux développeurs : 
 ### Créer une "issue" sur [Github](https://github.com/pixelhumain/co2/issues)
 **Inscription nécessaire, mais rapide 🌞**
