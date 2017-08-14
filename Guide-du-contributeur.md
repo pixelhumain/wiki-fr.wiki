@@ -14,7 +14,7 @@ Vous trouverez ci-dessous les différentes manières de contribuer. Les premièr
 ### Référencer des évènements, lieux ou organisations
 Vous ne trouver pas l'évènement organisé la semaine prochaine dans votre quartier ou l'association au coin de votre rue ? Il n'y a rien de plus simple que de l'ajouter.
 
-### Proposer des améliorations
+### [[Proposer des améliorations]]
 
 ### [[Traduire la plateforme]]
 
@@ -22,13 +22,13 @@ Vous ne trouver pas l'évènement organisé la semaine prochaine dans votre quar
 
 ### [[Contribuer au code]]
 
-### Devenir ambassadeur
+### [[Devenir ambassadeur]]
 Une ambassadrice ou un ambassadeur sensibilise les personnes de son territoire à l'utilisation de communecter.
 
-### Trouver de l'argent
+### [[Trouver de l'argent]]
 Aujourd'hui, Communecter n'est pas maintenable exclusivement par une équipe bénévole. Pour pouvoir continuer à améliorer la plateforme nous surveillons les appels à projets et proposons divers partenariats.
 
 ### [[Faire de la communication]]
 
-### Trouver de nouveaux contributeurs
+### [[Trouver de nouveaux contributeurs]]
 Aidez nous à agrandir le cercle.
