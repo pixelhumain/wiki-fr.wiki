@@ -1,8 +1,6 @@
 # Bienvenue sur le wiki de [Communecter](https://www.communecter.org/) !
 
-Consulter le Wiki en lecture seule sur [wiki.communecter.org](http://wiki.communecter.org)
-
-[Télécharger l'intégralité de ce wiki dans un fichier PDF](https://wiki.communecter.org/communecter-manual.pdf)
+> Consulter ce wiki en lecture seule sur [wiki.communecter.org](http://wiki.communecter.org) et [téléchargez-le au format pdf](https://wiki.communecter.org/communecter-manual.pdf).
 
 # [Présentation vidéo](https://vimeo.com/133636468)
 # [[Guide du contributeur]]
