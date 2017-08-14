@@ -1,6 +1,6 @@
 # Bienvenue sur le wiki de [Communecter](https://www.communecter.org/) !
 
-Consulter le Wiki en lecture seule sur http://wiki.communecter.org
+Consulter le Wiki en lecture seule sur [wiki.communecter.org](http://wiki.communecter.org)
 
 [Télécharger l'intégralité de ce wiki dans un fichier PDF](https://wiki.communecter.org/communecter-manual.pdf)
 
