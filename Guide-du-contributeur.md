@@ -9,7 +9,7 @@ Vous trouverez ci-dessous les différentes manières de contribuer. Les premièr
 > **C'est grâce à la contribution de chacun (aussi petite soit elle) que nous faisons grandir ce commun tous ensemble 👍.**
 
 ## Nous aider
-### Tester Communecter
+### Tester l'outil
 1. Utiliser Communecter. Tout fonctionne ? Tant mieux.
 2. Vous avez trouvé un bug ? On vous explique comment en faire part aux développeurs.
 
@@ -20,13 +20,10 @@ Vous ne trouver pas l'évènement organisé la semaine prochaine dans votre quar
 Faites nous-part de vos idées.
 
 ### [[Traduire la plateforme]]
-Une contribution grandement utile !
 
 ### [[Contribuer à la documentation]]
-La documentation est un pilier essentiel de tout projet open source. Vous avez identifier une faute de français ? Il manque une page à ce wiki ? Nous vous invitons à prendre part à ce magnifique chantier.
 
 ### [[Contribuer au code]]
-N'ayez pas peur ! Le code est écrit de manière accessible afin que vous puissiez y contribuer facilement.
 
 ### Devenir ambassadeur
 Une ambassadrice ou un ambassadeur sensibilise les personnes de son territoire à l'utilisation de communecter.
