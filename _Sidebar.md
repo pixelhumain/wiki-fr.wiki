@@ -6,6 +6,7 @@
 * [[Tester l'outil]]
 * [[Contribuer à la documentation]]
 * [[Traduire la plateforme]]
+* [[Faire de la communication]]
 
 ### 🔧 Documentation technique
 * [[Installer Communecter sur un Raspberry Pi]]
