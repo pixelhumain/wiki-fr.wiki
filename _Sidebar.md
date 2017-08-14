@@ -2,7 +2,6 @@
 
 ### 🙋 Contribuer au projet
 * [[Guide du contributeur]]
-* [[Rôles]]
 * [[Rapporter un bug]]
 * [[Contribuer à la documentation]]
 * [[Utiliser les outils internes]]
