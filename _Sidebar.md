@@ -30,7 +30,6 @@
 * [[Présentation simplifiée]]
 * [[Discussion]]
 * [[Liste de tous les channels]]
-* [[Outils de communication]]
 * [[Comment prendre des décisions]]
 * [[Méthode basée sur l'action]]
 * [[Le type LIEU]]
