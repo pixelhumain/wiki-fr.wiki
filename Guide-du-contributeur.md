@@ -27,4 +27,4 @@ Vous trouverez ci-dessous les différentes manières de contribuer. Les premièr
 
 ### [[Faire de la communication]]
 
-### [[Trouver de nouveaux contributeurs]]
+### [[Amener de nouveaux contributeurs]]
