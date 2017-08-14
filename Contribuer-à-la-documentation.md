@@ -45,3 +45,10 @@ Le sommaire dans la barre latérale de droite doit contenir des pages du wiki so
 
 ## Fonctionnement technique
 Un script automatique converti le wiki de Github vers un format interprété par [Gitbook](https://github.com/GitbookIO/gitbook). En savoir + : [[Gitbook à partir de GitHub Wiki]].
+
+## À faire
+Sujets a documenter :
+* Qui sommes-nous ?
+* Guide utilisateur
+* Foire Aux Questions
+* Installer Communecter chez soi
