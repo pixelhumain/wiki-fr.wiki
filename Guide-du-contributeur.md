@@ -30,3 +30,6 @@ Aujourd'hui, Communecter n'est pas maintenable exclusivement par une équipe bé
 
 ### Faire de la communication
 Quelques exemples de chantier : créer des images, écrire un communiqué de presse ou tout _simplement_ faire une publication percutante sur les réseaux sociaux.
+
+Trouver de nouveaux contributeurs
+Aidez nous à agrandir le cercle.
