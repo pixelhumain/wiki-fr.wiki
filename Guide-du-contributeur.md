@@ -23,12 +23,9 @@ Vous ne trouver pas l'évènement organisé la semaine prochaine dans votre quar
 ### [[Contribuer au code]]
 
 ### [[Devenir ambassadeur]]
-Une ambassadrice ou un ambassadeur sensibilise les personnes de son territoire à l'utilisation de communecter.
 
 ### [[Trouver de l'argent]]
-Aujourd'hui, Communecter n'est pas maintenable exclusivement par une équipe bénévole. Pour pouvoir continuer à améliorer la plateforme nous surveillons les appels à projets et proposons divers partenariats.
 
 ### [[Faire de la communication]]
 
 ### [[Trouver de nouveaux contributeurs]]
-Aidez nous à agrandir le cercle.
