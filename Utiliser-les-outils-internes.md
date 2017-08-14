@@ -9,7 +9,8 @@ RocketChat est l'endroit où tous les contributeurs du projet se réunissent pou
 # Nextcloud - _[cloud.communecter.org](https://cloud.communecter.org)_
 ## Présentation
 
-Nextcloud est un logiciel de cloud collaboratif. [Le manuel utilisateur](https://fr.wikibooks.org/wiki/Manuel_utilisateur_Nextcloud#Qu.27est-ce_que_Nextcloud_.3F) propose une présentation plus complète. Nous avons choisi cet outil car c'est un logiciel libre, open source et il s'appuie sur des standards ouverts.
+Nextcloud est un logiciel de cloud collaboratif. [Le manuel utilisateur](https://fr.wikibooks.org/wiki/Manuel_utilisateur_Nextcloud#Qu.27est-ce_que_Nextcloud_.3F) propose une présentation plus complète. Nous avons choisi cet outil car il est libre, open source et s'appuie sur des standards ouverts.
+> Nextcloud est exclusivement destiné à la collaboration pour le commun. Pour un usage personnel nous vous invitons à héberger vous-même une instance de cet outil. Nous vous expliquons la démarche ici : [[Nextcloud et Collabora online]].
 
 ## S'inscrire
 Pour obtenir un compte il suffit d'en faire la demande sur le [canal #co_doc_wiki](https://chat.lescommuns.org/channel/co_doc_wiki). Nous vous communiquerons rapidement un identifiant et un mot de passe que vous serez libre de modifier par la suite.
