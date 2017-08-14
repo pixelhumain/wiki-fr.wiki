@@ -14,7 +14,7 @@ Consulter le Wiki en lecture seule sur http://wiki.communecter.org
 # Contribuer
 - [[Rôles]]
 - [[Rapporter un bug]]
-- [[Contribuer à ce wiki]]
+- [[Contribuer à la documentation]]
 - [[Utiliser les outils internes]]
 - [[Traduire la plateforme]]
 
