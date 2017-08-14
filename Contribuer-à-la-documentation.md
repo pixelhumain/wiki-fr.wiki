@@ -1,4 +1,5 @@
 ## Introduction
+> La documentation est un pilier essentiel de tout projet open source. Vous avez identifier une faute de français ? Il manque une page à ce wiki ? Nous vous invitons à prendre part à ce magnifique chantier.
 Canal de discussion : [#co_doc_wiki](https://chat.lescommuns.org/channel/co_doc_wiki).
 
 ## Lire la documentation
