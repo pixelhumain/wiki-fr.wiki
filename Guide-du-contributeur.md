@@ -9,9 +9,7 @@ Vous trouverez ci-dessous les différentes manières de contribuer. Les premièr
 > **C'est grâce à la contribution de chacun (aussi petite soit elle) que nous faisons grandir ce commun tous ensemble 👍.**
 
 ## Nous aider
-### Tester l'outil
-1. Utiliser Communecter. Tout fonctionne ? Tant mieux.
-2. Vous avez trouvé un bug ? On vous explique comment en faire part aux développeurs.
+### [[Tester l'outil]]
 
 ### Référencer des évènements, lieux ou organisations
 Vous ne trouver pas l'évènement organisé la semaine prochaine dans votre quartier ou l'association au coin de votre rue ? Il n'y a rien de plus simple que de l'ajouter.
@@ -30,8 +28,7 @@ Une ambassadrice ou un ambassadeur sensibilise les personnes de son territoire �
 ### Trouver de l'argent
 Aujourd'hui, Communecter n'est pas maintenable exclusivement par une équipe bénévole. Pour pouvoir continuer à améliorer la plateforme nous surveillons les appels à projets et proposons divers partenariats.
 
-### Faire de la communication
-Quelques exemples de chantier : créer des images, écrire un communiqué de presse ou tout _simplement_ faire une publication percutante sur les réseaux sociaux.
+### [[Faire de la communication]]
 
 ### Trouver de nouveaux contributeurs
 Aidez nous à agrandir le cercle.
