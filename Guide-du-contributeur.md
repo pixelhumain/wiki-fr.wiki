@@ -14,3 +14,7 @@ La documentation est un pilier essentiel de tout projet open source. Vous avez i
 
 ### Devenir ambassadeur
 Une ambassadrice ou un ambassadeur sensibilise les personnes de son territoire à l'utilisation de communecter.
+
+### Être testeur
+Vous pouvez contribuer à Communecter en l'utilisant. Tout fonctionne bien ? Tant mieux !
+Vous avez trouvé un bug ? Dites-le aux développeurs ils s'en occuperont.
