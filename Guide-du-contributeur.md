@@ -13,6 +13,8 @@ Vous trouverez ci-dessous les différentes manières de contribuer. Les premièr
 1. Utiliser Communecter. Tout fonctionne bien ? Tant mieux.
 2. Vous avez trouvé un bug ? On vous explique comment en faire part aux développeurs.
 
+### [[Contribuer à la documentation]]
+La documentation est un pilier essentiel de tout projet open source. Vous avez identifier une faute de français ? Il manque une page à ce wiki ? Nous vous invitons à prendre part à ce magnifique chantier.
 
 ### [[Contribuer au code]]
 N'ayez pas peur ! Le code est écrit de manière accessible afin que vous puissiez y contribuer facilement.
