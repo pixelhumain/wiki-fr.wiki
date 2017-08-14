@@ -19,7 +19,7 @@
 
 ### Configuration des outils à usage interne
 * [[Config du serveur Ubuntu]]
-* [[NexCloud et Collabora office]]
+* [[Nextcloud et Collabora online]]
 * [[Wiki.js]]
 * [[Gitbook à partir de GitHub Wiki]]
 * [[HackMd]]
