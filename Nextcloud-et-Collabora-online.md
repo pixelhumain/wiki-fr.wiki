@@ -1,4 +1,4 @@
-> Install et config de NextCloud et Collabora office
+> Installation et configuration de Nextcloud et Collabora online.
 
 # Prérequis
 Ubuntu 16.04 server + LAMP
