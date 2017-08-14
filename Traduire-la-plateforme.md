@@ -20,7 +20,7 @@ Il suffit de garder le `{who}` et le `{where}` et de traduire le reste. Dans cet
 |    [[document_es]]   |    [[document_de]]   |
 |     [[email_es]]     |     [[email_de]]     |
 |     [[event_es]]     |     [[event_de]]     |
-|     [[form_es]]*     |     [[form_de]]*     |
+|     [[form_est]]*    |     [[form_de]]*     |
 |     [[home_es]]*     |     [[home_de]]*     |
 |      [[jobs_es]]     |      [[jobs_de]]     |
 |    [[loader_es]]*    |    [[loader_de]]*    |
@@ -28,7 +28,7 @@ Il suffit de garder le `{who}` et le `{where}` et de traduire le reste. Dans cet
 |     [[mail_es]]*     |     [[mail_de]]*     |
 |      [[news_es]]     |      [[news_de]]     |
 | [[notification_es]]* | [[notification_de]]* |
-|    [[openData_es]]   |    [[openData_de]]   |
+|    [[openData_est]]  |    [[openData_de]]   |
 |  [[organization_es]] |  [[organization_de]] |
 |     [[person_es]]    |     [[person_de]]    |
 |    [[project_es]]    |    [[project_de]]    |
