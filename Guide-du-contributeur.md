@@ -3,7 +3,7 @@ Nous nous efforçons de rendre la contribution la plus simple possible. Pour nou
 Si vous ne savez pas par où commencer n'hésitez pas à poser votre question sur [le canal "Accueil" du chat](https://chat.lescommuns.org/channel/co_accueil).
 
 Pour s'organiser nous avons mis en place divers outils qui ont chacun une fonction précise. RocketChat nous permet de discuter, Nextcloud de partager des ressources, HackMD nous aider à écrire la documentation collaborativement, etc...
-En savoir + : **[[Utiliser les outils internes]]**
+En savoir + : [[Utiliser les outils internes]]
 
 **Vous trouverez ci-dessous les différentes manières de contribuer. Les premières ne demandent pas de compétences particulières, alors n'hésitez surtout pas !**
 > C'est grâce à la contribution de chacun (aussi petite soit elle) que nous faisons grandir ce commun 😄.
