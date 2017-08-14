@@ -1,3 +1,5 @@
+> Quelques exemples de chantier : créer des images, écrire un communiqué de presse ou tout _simplement_ faire une publication percutante sur les réseaux sociaux.
+
 ### Outils utilisés
 * [Communecter (profil)](https://www.communecter.org/#page.type.projects.id.55dafac4e41d75571d848360)
 * [Facebook (page)](https://www.facebook.com/communecter/?fref=ts)
