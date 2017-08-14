@@ -6,6 +6,7 @@
 * [[Tester l'outil]]
 * [[Contribuer à la documentation]]
 * [[Traduire la plateforme]]
+* [[Référencer des évènements, lieux ou organisations]]
 * [[Faire de la communication]]
 * [[Devenir ambassadeur]]
 
