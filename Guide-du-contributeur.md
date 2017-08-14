@@ -16,11 +16,11 @@ Vous trouverez ci-dessous les différentes manières de contribuer. Les premièr
 ### Référencer
 Vous ne trouver pas l'évènement organisé la semaine prochaine dans votre quartier ou l'association au coin de votre rue ? Il n'y a rien de plus simple que de l'ajouter.
 
-### [[Traduire la plateforme]]
-Une contribution grandement utile !
-
 ### Proposer des améliorations
 Faites nous-part de vos idées.
+
+### [[Traduire la plateforme]]
+Une contribution grandement utile !
 
 ### [[Contribuer à la documentation]]
 La documentation est un pilier essentiel de tout projet open source. Vous avez identifier une faute de français ? Il manque une page à ce wiki ? Nous vous invitons à prendre part à ce magnifique chantier.
