@@ -17,7 +17,7 @@ Si vous souhaitez éditer la documentation il faut vous inscrire sur github. C'e
 4. Ouvrez vos mails pour valider votre adresse
 
 ## Modifier une page
-1. Retrouver la page que vous envisagez de modifier : [github.com/pixelhumain/wiki/wiki](https://github.com/pixelhumain/wiki/wiki/)
+1. Retrouver la page que vous souhaitez de modifier : [github.com/pixelhumain/wiki/wiki](https://github.com/pixelhumain/wiki/wiki/)
 
 > Astuce : en cliquant ici vous accéderez à un moteur de recherche.
 
@@ -32,7 +32,7 @@ Si vous souhaitez éditer la documentation il faut vous inscrire sur github. C'e
 Votre modification sera affichée sur wiki.communecter.org après de la mise à jour automatique qui a lieu chaque nuit.
 > Pour mettre à jour manuellement [wiki.communecter.org](https://wiki.communecter.org/) il faut lancer le script sur [cette page](https://wiki.communecter.org/Github-Wiki-to-Gitbook/generate-gitbook-from-github.php) (le chargement prendra une dizaine de secondes).
 
-## Markdown
+## Markdown ?
 Markdown est le langage utilisé par github (et Communecter) pour mettre en forme du texte. Exemples : **\*\*Texte en gras\*\*** _\_Texte en italique\__.
 
 Il existe de nombreux guides pour débuter. En voici un : [pense-bête markedown](https://github.com/jamstatic/jamstatic-fr/wiki/Pense-b%C3%AAte-Markdown).
