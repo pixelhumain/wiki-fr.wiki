@@ -7,6 +7,7 @@
 * [[Contribuer à la documentation]]
 * [[Traduire la plateforme]]
 * [[Faire de la communication]]
+* [[Devenir ambassadeur]]
 
 ### 🔧 Documentation technique
 * [[Installer Communecter sur un Raspberry Pi]]
