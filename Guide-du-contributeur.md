@@ -17,6 +17,8 @@ Vous trouverez ci-dessous les différentes manières de contribuer. Les premièr
 
 ### [[Traduire la plateforme]]
 
+### [[Amener de nouveaux contributeurs]]
+
 ### [[Contribuer à la documentation]]
 
 ### [[Contribuer au code]]
@@ -26,5 +28,3 @@ Vous trouverez ci-dessous les différentes manières de contribuer. Les premièr
 ### [[Trouver de l'argent]]
 
 ### [[Faire de la communication]]
-
-### [[Amener de nouveaux contributeurs]]
