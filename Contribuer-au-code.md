@@ -6,3 +6,19 @@ Si vous êtes à l'aise avec les méthodes plus "standard" dans l'industrie, il 
 * [[Documentation de l'API]]
 * [Fonctionnement PHP](https://docs.google.com/drawings/d/1nSlaLy6ce7CWxvkXUbwIEYNVTeL6f35qm0CqoBjlvR0/edit?usp=sharing)
 * [Chat de tous les développeurs](https://chat.lescommuns.org/channel/co_dev_open)
+
+Les développeurs sont les personnes qui ajoute du code dans la plateforme
+
+# Liste des développeurs
+* Tibor (La Réunion)
+* Tango (Nouvelle Calédonie)
+* Raphael (La Réunion)
+* Clément (USA)
+
+# Actions d'un développeur
+* Créer et push du code sur le github
+* Faire la documentation du code source en anglais
+* Mettre à jour la page wiki des développeurs
+
+# Nouveau développeur sur communecter ?
+Voici la [[Documentation pour les nouveaux développeurs]]
