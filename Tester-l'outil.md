@@ -6,7 +6,8 @@ N'importe quel utilisateur peut participer au test de la plateforme.
 
 # Version bêta - _[qa.communecter.org](http://qa.communecter.org/)_
 Les modifications apportées par les développeurs sont d'abord misent en ligne à cette adresse. C'est une version indépendante de la version finale : toute modification ou ajout de votre part ne sera disponible qu'a cette adresse.
-Utilisez vos identifiants habituels pour vos connecter.
+
+**Utilisez vos identifiants habituels pour vos connecter.**
 
 # Rapporter un bug
 Plusieurs solutions s'offrent à vous pour faire part d'un bug aux développeurs : 
