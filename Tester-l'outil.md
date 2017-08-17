@@ -1,5 +1,14 @@
+# Introduction
+Pour discuter des bugs sur le chat c'est ici : [#co_bugs](https://chat.lescommuns.org/channel/co_bugs)
+Lorsque les développeurs modifient le code de Communecter ils ne l'ajoute pas à communecter.org directement mais passe passe par une étape de test.
+N'importe quel utilisateur peut participer au test de la plateforme.
+
+# Version bêta - _qa.communecter.org_
+Les modifications apportées par les développeurs sont d'abord misent en ligne à cette adresse. C'est une version indépendante de la version finale : toute modification ou ajout de votre part ne sera disponible qu'a cette adresse.
+Utilisez vos identifiants habituels pour vos connecter.
+
 # Rapporter un bug
-Un bug dans Communecter c'est rare mais ça arrive. Plusieurs solutions s'offrent à vous pour en faire part aux développeurs : 
+Plusieurs solutions s'offrent à vous pour faire part d'un bug aux développeurs : 
 ### Créer une "issue" sur [Github](https://github.com/pixelhumain/co2/issues)
 **Inscription nécessaire, mais rapide 🌞**
 ![](http://animateurmultimedia.fr/partage/Capture%20d%E2%80%99%C3%A9cran_2017-07-28_09-28-52.png)
