@@ -1,4 +1,8 @@
-L'évaluation est possible dans les organisations ou projets en Open Edition
+L'évaluation est possible dans les organisations ou projets 
+
+![](https://framapic.org/8iABxfg4HJ8A/NnZ2Hz8tYqaq.JPG)
+
+Si la fiche est en Open Edition tout le monde peut procéder à l'évaluation
 
 ![](https://framapic.org/CrFHYhSy3oq4/D87oUFw9x2Tr.jpg)
 
