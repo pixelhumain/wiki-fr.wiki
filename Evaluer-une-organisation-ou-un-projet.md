@@ -1,4 +1,4 @@
-L'évaluation est possible dans les organisations ou projets 
+L'évaluation est possible dans les organisations ou projets, en cliquant sur "Nos valeurs"
 
 ![](https://framapic.org/8iABxfg4HJ8A/NnZ2Hz8tYqaq.JPG)
 
