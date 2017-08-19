@@ -32,7 +32,9 @@
 * [[Sauvegardes du serveur Ubuntu]]
 
 ### Guide de l'utilisateur
-* [[Premiers pas]]
+* [[Premier pas]]
+* [[Les cartes]]
+* [[Evaluer une organisation ou un projet]]
 
 ### En cours de rédaction
 * [[Présentation simplifiée]]
