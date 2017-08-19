@@ -32,6 +32,7 @@
 * [[Sauvegardes du serveur Ubuntu]]
 
 ### Guide de l'utilisateur
+* [[Premiers pas]]
 
 ### En cours de rédaction
 * [[Présentation simplifiée]]
