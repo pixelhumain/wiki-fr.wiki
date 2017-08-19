@@ -31,6 +31,8 @@
 * [[Keycloak]]
 * [[Sauvegardes du serveur Ubuntu]]
 
+### Guide de l'utilisateur
+
 ### En cours de rédaction
 * [[Présentation simplifiée]]
 * [[Discussion]]
