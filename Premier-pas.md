@@ -2,5 +2,5 @@
 
 Rien de très compliqué : il faut aller sur http://communecter.org
 
-![](https://framapic.org/gallery#12Z5tRdyRhQe/vWiUkITLIIOv.JPG)
+![](https://framapic.org/12Z5tRdyRhQe/vWiUkITLIIOv.JPG)
 
