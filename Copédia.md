@@ -6,7 +6,7 @@ Dans Copédia, le but est de permettre à l'utilisateur d'avoir une autre vision
 
 Copédia permet en selectionnant un scope géographique (uniquement les villes pour le moment) de lister tous les arcticles Wikipédia en liens avec la page Wikipédia de la ville selectionné (tout liens hypertexte renvoyant vers une autre page Wikipédia).
 
-![Exemple lien Copédia](file:///home/damien/Images/Capture%20d'%C3%A9cran%20de%202017-08-21%2010-08-29.png)
+![Exemple lien Copédia](https://github.com/GrondinDam/co2/blob/copedia/docs/exemple_lien_copedia.png)
 
 Les liens Wikipédia listés sont ainsi catégorisés parmis 5 grands types : 
 
