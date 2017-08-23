@@ -32,7 +32,7 @@ For any city, We retreive main information available on Wikidata
 The process is the following : 
 
    * We choose a geographic scope (a country) to filter
-   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
+   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/wiki/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
 
 The convert system will interrogate the Wikidata API to get data in JSON. 
 
@@ -44,7 +44,7 @@ And convert this data in the pivot language named "PH onthology"
 
 `/ph/api/convert/wikipedia?url=https://www.wikidata.org/wiki/Special:EntityData/Q47045.json`
 
-**[Exemple Wikidata here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#exemple-wikidata-)**
+**[Exemple Wikidata here](https://github.com/pixelhumain/wiki/wiki/Doc-de-l'API#exemple-wikidata-)**
 
 Here are the mapping 
 
@@ -56,7 +56,7 @@ Here are the mapping
 | item.value             | url              |
 |itemDescription.value   | description      |
 
-* We'll want to contributing back any extra data we can offer with **[COpédia](https://github.com/pixelhumain/co2/wiki/Cop%C3%A9dia)** (coming soon) 
+* We'll want to contributing back any extra data we can offer with **[COpédia](https://github.com/pixelhumain/wiki/wiki/Cop%C3%A9dia)** (coming soon) 
 
 ### DBpedia
 * For any city, We retreive main information available on Wikipedia 
@@ -68,7 +68,7 @@ For any city, we retreive main information avaible on OSM
 The process is the following : 
 
    * We choose a geographic scope (a country) to filter
-   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
+   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/wiki/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
 
 The next exemple is all the OSM data of the city of Saint-Louis : 
 
@@ -84,9 +84,9 @@ Here are the mapping
 | type                   | type             |
 | tags.amenity           | tags.0           |
 
-**[Exemple OSM here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#exemple-openstreetmap-)**
+**[Exemple OSM here](https://github.com/pixelhumain/wiki/wiki/Doc-de-l'API#exemple-openstreetmap-)**
 
-* We'll want to contributin back any extra data we can offer with **[COSM](https://github.com/pixelhumain/co2/wiki/COSM)** (coming soon)
+* We'll want to contributin back any extra data we can offer with **[COSM](https://github.com/pixelhumain/wiki/wiki/COSM)** (coming soon)
 
 ### Data.gouv
 For any city, we retreive main information of the organizations placed in this city
@@ -94,7 +94,7 @@ For any city, we retreive main information of the organizations placed in this c
 The process is the following : 
 
    * We choose a geographic scope (a country) to filter
-   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
+   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/wiki/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
 
 The module will find all the organizations placed in the geographic scope filter and then extract all the data in the differents datasets available. 
 
@@ -112,7 +112,7 @@ Here are the mapping
 | item.value             | url              |
 | owner                  | creator          |
 
-**[Exemple Data.gouv here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#exemple-datagouv-)**
+**[Exemple Data.gouv here](https://github.com/pixelhumain/wiki/wiki/Doc-de-l'API#exemple-datagouv-)**
 
 ### Pôle emploi 
 For any city, we retreive all the job offer. (no exact localisation of the job place)
@@ -120,7 +120,7 @@ For any city, we retreive all the job offer. (no exact localisation of the job p
 The process is the following : 
 
    * We choose a geographic scope (a country) to filter
-   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
+   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/wiki/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
 
 To get data with the Pôle emploi's API, a token is needed. 
 
@@ -135,7 +135,7 @@ For any city, we retreive all the organizations and the association of the SIREN
 The process is the following : 
 
    * We choose a geographic scope (a country) to filter
-   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
+   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/wiki/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
 
 The next exemple will fetch all the data in the SIRENE database for the city of Saint-Louis.
 
@@ -152,7 +152,7 @@ Here are the mapping
 | fields.coordonnees.1   | geo.longitude    |
 | fields.libapen         | tags.0           |
 
-**[Exemple OpenDataSoft here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#exemple-opendatasoft-)**
+**[Exemple OpenDataSoft here](https://github.com/pixelhumain/wiki/wiki/Doc-de-l'API#exemple-opendatasoft-)**
 
 ### ScanR ( National Education ) 
 
@@ -161,7 +161,7 @@ For any city, we retreive main information from the national education of France
 The process is the following : 
 
    * We choose a geographic scope (a country) to filter
-   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
+   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/wiki/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
 
 The next exemple fetch all the actives research strutures of the city of Bordeaux : 
 
@@ -176,7 +176,7 @@ Here are the mapping :
 | fields.geolocalisation.0   | geo.latitude     |
 | fields.geolocalisation.1   | geo.longitude    |
 
-**[Exemple ScanR here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#exemple-scanr-)**
+**[Exemple ScanR here](https://github.com/pixelhumain/wiki/wiki/Doc-de-l'API#exemple-scanr-)**
 
 * Datasets used : 
     * Public or private research and development structures
@@ -189,7 +189,7 @@ For any city, we retreive the location of all buildings of La Poste
 The process is the following : 
 
    * We choose a geographic scope (a country) to filter
-   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
+   * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/wiki/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
 
 The next exemple will fetch all La Poste buildings localised in the city of Saint-Louis.
 
@@ -206,7 +206,7 @@ Here are the mapping
 | fields.latlong.1       | geo.longitude         |
 | fields.libapen         | tags.0                |
 
-**[Exemple Datanova here](https://github.com/pixelhumain/co2/wiki/Doc-de-l'API#exemple-datanova-)**
+**[Exemple Datanova here](https://github.com/pixelhumain/wiki/wiki/Doc-de-l'API#exemple-datanova-)**
 
 ## Smart Citizen (coming soon)
 * onclick : we'll show all SCK kits for a given city
