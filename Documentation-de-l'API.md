@@ -56,6 +56,7 @@ Nous prenons aussi en comptes les formats suivant :
 * SCHEMA  `/ph/communecter/data/get/type/organizations/format/schema`
 * PLP  `/ph/communecter/data/get/type/citoyens/format/plp`
 * RSS `/ph/api/news/get/format/rss`
+* JSONFEED `/ph/api/news/get/format/jsonfeed`
 * KML `/ph/api/event/get/format/kml`
 * GEOJSON `/ph/api/person/get/format/geojson`
 * CSV `/ph/api/person/get/format/csv`
@@ -102,7 +103,13 @@ GEOJSON
 
 CSV 
 
-*`[organizations]` Organisation
+* `[organizations]` Organisation
+
+RSS 
+* `[news]` news
+
+JSONFEED 
+* `[news]` news
 
 ## Les attributs
 
