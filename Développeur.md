@@ -5,7 +5,11 @@ Les développeurs sont les personnes qui ajoute du code dans la plateforme
 * Tibor (La Réunion)
 * Tango (Nouvelle Calédonie)
 * Raphael (La Réunion)
-* Clément (USA)
+* Clément (Amerique Latine)
+* Thomas (La Réunion)
+* Sylvain (La Réunion)
+* Damien (La Réunion)
+* Jean Daniel (La Réunion)
 
 # Actions d'un développeur
 
