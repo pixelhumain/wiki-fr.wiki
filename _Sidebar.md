@@ -1,5 +1,10 @@
 ![Logo de Communecter](https://framapic.org/uSICwrUabU1o/4g3pYLzOJ5JU.png)
 
+### Guide de l'utilisateur
+* [[Premier pas]]
+* [[Les cartes]]
+* [[Evaluer une organisation ou un projet]]
+
 ### 🙋 Contribuer au projet
 * [[Guide du contributeur]]
 * [[Utiliser les outils internes]]
@@ -30,11 +35,6 @@
 * [[HackMd]]
 * [[Keycloak]]
 * [[Sauvegardes du serveur Ubuntu]]
-
-### Guide de l'utilisateur
-* [[Premier pas]]
-* [[Les cartes]]
-* [[Evaluer une organisation ou un projet]]
 
 ### En cours de rédaction
 * [[Présentation simplifiée]]
