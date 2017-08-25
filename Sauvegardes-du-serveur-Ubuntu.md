@@ -1,6 +1,8 @@
 > Install et config des sauvegardes
 
-# HackMd
+# Sauvegardes locales
+
+## HackMd
 
 Noter l'ID du conteneur postgress :
 ```
@@ -33,7 +35,7 @@ et rajouter :
 @daily /var/www/backups/scripts/hackmd.sh
 ```
 
-# Owncloud (même procédure pour la sauvegarde MySQL et data)
+## Owncloud (même procédure pour la sauvegarde MySQL et data)
 Créer le fichier `/var/www/backups/scripts/pastel-backup.php` :
 ```php
 #!/usr/bin/php
@@ -134,3 +136,9 @@ Et le fichier `/var/www/backups/scripts/configs/nextcloud.php` :
 ```
 5 3  * *  * php /var/www/backups/scripts/pastel-backup.php config=nextcloud.php
 ```
+
+# Sauvegardes sur le serveur cloud Hubic
+
+* Créer un compte sur [Hubic](https://hubic.com) (nous utilisons le compte contact@openappecosystem.cc)
+* [Installer rclone](https://rclone.org/install/)
+* [Configurer rclone pour Hubic](https://rclone.org/hubic/)
