@@ -139,6 +139,13 @@ Et le fichier `/var/www/backups/scripts/configs/nextcloud.php` :
 
 # Sauvegardes sur le serveur cloud Hubic
 
-* Créer un compte sur [Hubic](https://hubic.com) (nous utilisons le compte contact@openappecosystem.cc)
-* [Installer rclone](https://rclone.org/install/)
-* [Configurer rclone pour Hubic](https://rclone.org/hubic/)
+1. Créer un compte sur [Hubic](https://hubic.com) (nous utilisons le compte contact@openappecosystem.cc)
+1. Créer un dossier "backups"
+1. [Installer rclone](https://rclone.org/install/)
+1. [Configurer rclone pour Hubic](https://rclone.org/hubic/)
+1. `sudo crontab -e` :
+```
+5 5  * *  * rclone copy /var/www/backups remote:default/backups
+```
+
+Article intéressant si on voulait crypter les sauvegardes : http://nogues.pro/blog/backup-hubic-duplicity-rsync.html
