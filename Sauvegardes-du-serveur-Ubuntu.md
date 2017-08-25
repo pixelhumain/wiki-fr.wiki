@@ -145,7 +145,7 @@ Et le fichier `/var/www/backups/scripts/configs/nextcloud.php` :
 1. [Configurer rclone pour Hubic](https://rclone.org/hubic/)
 1. `sudo crontab -e` :
 ```
-5 5  * *  * rclone copy /var/www/backups remote:default/backups
+5 5  * *  * rclone sync /var/www/backups remote:default/backups
 ```
 
 Article intéressant si on voulait crypter les sauvegardes : http://nogues.pro/blog/backup-hubic-duplicity-rsync.html
