@@ -141,9 +141,11 @@ Et le fichier `/var/www/backups/scripts/configs/nextcloud.php` :
 
 1. Créer un compte sur [Hubic](https://hubic.com) (nous utilisons le compte contact@openappecosystem.cc)
 1. Créer un dossier "backups"
+
+Sur le serveur, en tant qu'utilisateur root :
 1. [Installer rclone](https://rclone.org/install/)
 1. [Configurer rclone pour Hubic](https://rclone.org/hubic/)
-1. `sudo crontab -e` :
+1. `crontab -e` :
 ```
 5 5  * *  * rclone --checkers=1 sync /var/www/backups remote:default/backups
 ```
