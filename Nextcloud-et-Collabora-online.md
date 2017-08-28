@@ -1,7 +1,7 @@
 > Installation et configuration de Nextcloud et Collabora online.
 
 # Prérequis
-Ubuntu 16.04 server + LAMP
+Ubuntu 16.04 server + LAMP + `sudo apt install smbclient`
 
 # Installation de NextCloud
 
