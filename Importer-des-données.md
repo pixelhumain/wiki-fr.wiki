@@ -132,8 +132,10 @@ Le module d'import permet d'injecter par la suite ses données (préalablement c
 |                    |   Latitude / Longitude   |
 |                    |       Contact            |
 
-\* _Exemples : FR, EN, RE
+* _Exemples : FR, EN, RE
+
 ** NGO, Group, LocalBusiness ou GovernmentOrganization (Voir l'annexe pour la concordence)
+
 *** Si plusieurs tags, mettre un seul tags par colonne_
 
 
