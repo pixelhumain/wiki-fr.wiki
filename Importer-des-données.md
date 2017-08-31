@@ -87,10 +87,7 @@ Avant de pouvoir passer à l'étape suivante, il est impératif de :
 |     Ville     |           |  Code Pays  |  Code Pays  |
 |   Code Pays   |           |             |             |
 
-_*NGO = Association
-Group  = groupe informel
-LocalBusiness = Entreprise
-GovernmentOrganization = Service public_
+_*NGO = Association , Group  = groupe informel , LocalBusiness = Entreprise , GovernmentOrganization = Service public_
 
 
 ### Remarques
@@ -132,9 +129,9 @@ Le module d'import permet d'injecter par la suite ses données (préalablement c
 |                    |   Latitude / Longitude   |
 |                    |       Contact            |
 
-* _Exemples : FR, EN, RE
+\* _Exemples : FR, EN, RE
 
-** NGO, Group, LocalBusiness ou GovernmentOrganization (Voir l'annexe pour la concordence)
+** NGO, Group, LocalBusiness ou GovernmentOrganization (Voir l'annexe pour la concordance)
 
 *** Si plusieurs tags, mettre un seul tags par colonne_
 
