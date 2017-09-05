@@ -12,16 +12,18 @@ sudo apt install docker-compose
 
 ## Install
 
-Aller dans le répertoire où on veut l'installer (/var/www/docker) et :
 ```
-	sudo git clone https://github.com/hackmdio/docker-hackmd.git
-	cd docker-hackmd
-	sudo docker-compose up
+sudo su
+mkdir /var/www/docker
+cd /var/www/docker	
+git clone https://github.com/hackmdio/docker-hackmd.git
+cd docker-hackmd
+docker-compose up
 ```
 
 Lancement au démarrage de la machine :
 ```
-sudo docker-compose -f /var/www/docker/hackmd/docker-compose.yml up
+sudo docker-compose -f /var/www/docker/docker-hackmd/docker-compose.yml up
 ```
 
 Configurer le reverse proxy avec apache :
