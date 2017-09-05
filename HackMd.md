@@ -23,7 +23,11 @@ docker-compose up
 
 Lancement au démarrage de la machine :
 ```
-sudo docker-compose -f /var/www/docker/docker-hackmd/docker-compose.yml up
+sudo nano /etc/rc.local
+```
+Rajouter cette ligne :
+```
+docker-compose -f /var/www/docker/docker-hackmd/docker-compose.yml up &
 ```
 
 Configurer le reverse proxy avec apache :
