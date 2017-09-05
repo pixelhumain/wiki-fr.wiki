@@ -10,7 +10,7 @@ https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-o
 sudo apt install docker-compose
 ```
 
-## Install
+## Installation du docker
 
 ```
 sudo su
@@ -21,21 +21,21 @@ cd docker-hackmd
 docker-compose up
 ```
 
-Lancement au démarrage de la machine :
+## Configurer le reverse proxy avec apache :
+```
+ProxyPass / http://83.166.144.90:3000/
+ProxyPassReverse / http://83.166.144.90:3000/
+ProxyRequests Off
+ProxyPreserveHost Off
+```
+
+## Lancement au démarrage de la machine
 ```
 sudo nano /etc/rc.local
 ```
 Rajouter cette ligne :
 ```
 docker-compose -f /var/www/docker/docker-hackmd/docker-compose.yml up &
-```
-
-Configurer le reverse proxy avec apache :
-```
-ProxyPass / http://83.166.144.90:3000/
-ProxyPassReverse / http://83.166.144.90:3000/
-ProxyRequests Off
-ProxyPreserveHost Off
 ```
 
 # En vrac, ma tentative infructueuse d'install sans docker
