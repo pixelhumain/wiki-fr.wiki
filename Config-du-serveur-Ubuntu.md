@@ -40,25 +40,29 @@ https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-po
 # FTP
 http://blog.netgusto.com/solving-web-file-permissions-problem-once-and-for-all/
 ```
-sudo adduser web
-sudo apt-get -y install bindfs
-sudo mkdir -p /home/web/www
-sudo chown -Rf web:web /home/web/www
-sudo chmod -Rf 755 /home/web/www
-sudo nano /etc/fstab
+sudo su
+adduser web
+apt-get -y install bindfs
+mkdir -p /home/web/www
+chown web:web /home/web/www
+chmod 755 /home/web/www
+nano /etc/fstab
 	bindfs#/var/www /home/web/www fuse force-user=web,force-group=web,create-for-user=www-data,create-for-group=www-data,create-with-perms=0755,chgrp-ignore,chown-ignore,chmod-ignore 0 0
-sudo mount /home/web/www
+mount /home/web/www
+nano /etc/rc.local
+	mount /home/web/www
 ```
 
 https://www.digitalocean.com/community/tutorials/how-to-set-up-vsftpd-for-a-user-s-directory-on-ubuntu-16-04
 ```
-sudo apt-get update
-sudo apt-get install vsftpd
-sudo ufw allow 20/tcp
-sudo ufw allow 21/tcp
-sudo ufw allow 990/tcp
-sudo ufw allow 40000:50000/tcp
-sudo nano /etc/vsftpd.conf
+sudo su
+apt-get update
+apt-get install vsftpd
+ufw allow 20/tcp
+ufw allow 21/tcp
+ufw allow 990/tcp
+ufw allow 40000:50000/tcp
+nano /etc/vsftpd.conf
 ```
 décommmenter `write_enable=YES`et rajouter :
 `pasv_min_port=40000`
