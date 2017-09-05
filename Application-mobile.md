@@ -1,0 +1,1 @@
+Application actuellement disponible en version d'essai sur le Play Store : https://play.google.com/store/apps/details?id=org.communecter.mobile
