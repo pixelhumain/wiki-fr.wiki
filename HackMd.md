@@ -12,7 +12,7 @@ sudo apt install docker-compose
 
 ## Install
 
-Aller dans le répertoire où on veut l'installer (/var/www/docker/hackmd) et :
+Aller dans le répertoire où on veut l'installer (/var/www/docker) et :
 ```
 	sudo git clone https://github.com/hackmdio/docker-hackmd.git
 	cd docker-hackmd
