@@ -32,7 +32,7 @@ Si vous souhaitez éditer la documentation il faut vous inscrire sur github. C'e
 3. Modifiez le contenu et cliquez sur "Save Page".
 
 Votre modification sera affichée sur wiki.communecter.org après de la mise à jour automatique qui a lieu chaque nuit.
-> Pour mettre à jour manuellement [wiki.communecter.org](https://wiki.communecter.org/) il faut lancer le script sur [cette page](https://wiki.communecter.org/Github-Wiki-to-Gitbook/generate-gitbook-from-github.php) (le chargement prendra une dizaine de secondes).
+> Pour mettre à jour manuellement [wiki.communecter.org](https://wiki.communecter.org/) il faut lancer le script sur [cette page](http://wiki.communecter.org/git-wiki-to-gitbook/generate-gitbook.php) (le chargement prendra une dizaine de secondes).
 
 ## Markdown ?
 Markdown est le langage utilisé par github (et Communecter) pour mettre en forme du texte. Exemples : **\*\*Texte en gras\*\*** _\_Texte en italique\__.
