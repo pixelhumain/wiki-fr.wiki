@@ -5,4 +5,4 @@ Commencer par lire la page "[[Contribuer à ce Wiki]]"
 
 Si besoin : [Aide sur la génération de Gitbook](https://toolchain.gitbook.com)
 
-Installation et configuration : https://github.com/marc-fun/Github-Wiki-to-Gitbook
+Installation et configuration : https://gitlab.com/funkycram/git-wiki-to-gitbook
