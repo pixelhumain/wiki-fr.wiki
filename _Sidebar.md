@@ -4,7 +4,7 @@
 * [[Premier pas]]
 * [[Les cartes]]
 * [[Evaluer une organisation ou un projet]]
-* [[Discussion Décision Action]]
+* [[Espace coopératif]]
 * [[Application mobile]]
 
 ### 🙋 Contribuer au projet
