@@ -33,11 +33,15 @@ Ce sont les 3 étapes incontournables du processus de décision collective que n
     Rappel : la période d'amendement peut être désactivée par l'auteur de la proposition, afin de lancer directement la procédure de vote.
 
     3 - Voter : Lorsque la période d'amendement est terminée (ou désactivée), la période de vote commence.
-    Chaque membre peut alors donner son avis en votant :
+    Chaque membre peut alors donner son avis en votant
+
+![](http://dev.communecter.org/themes/CO2/assets/img/dda_help/vote.png)
 
 # Et après ?
 Lorsque la période de vote est terminée, la proposition est automatiquement fermée, puis transformée en résolution.
 Vous pouvez retrouver l'ensemble des résolutions adoptées ou refusées de chaque espace dans la section suivante :
+
+![](http://dev.communecter.org/themes/CO2/assets/img/dda_help/resolution.png)
 
 # Et les actions dans tout ça ?
 Les actions peuvent être créées librement dans chaque espace, en fonction de vos besoins.
