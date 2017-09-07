@@ -36,6 +36,7 @@
 * [[Gitbook à partir de GitHub Wiki]]
 * [[HackMd]]
 * [[Keycloak]]
+* [[Only Office]]
 * [[Sauvegardes du serveur Ubuntu]]
 
 ### En cours de rédaction
