@@ -11,7 +11,7 @@ Bien configurer le port dans `config.yml` :
 title: WikiJS
 host: 'https://wikijs.communecter.org'
 port: 3003
-``
+```
 
 Et le reverse proxy pour apache :
 ```
