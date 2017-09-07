@@ -6,6 +6,21 @@
 
 Installé en tant qu’utilisateur `ubuntu` en suivant la [doc officielle](https://docs.requarks.io/wiki/install)
 
+Bien configurer le port dans `config.yml` :
+```
+title: WikiJS
+host: 'https://wikijs.communecter.org'
+port: 3003
+``
+
+Et le reverse proxy pour apache :
+```
+        ProxyPass / http://83.166.144.90:3003/
+        ProxyPassReverse / http://83.166.144.90:3003/
+        ProxyRequests Off
+        ProxyPreserveHost Off
+```
+
 S'il y a un bug, la commande pour relancer le serveur est `node wiki reload`
 
 Remplacer les fichiers dans assets par ceux de [ce fichier zip](/uploads/technique/wiki-js.zip "Wiki Js")
