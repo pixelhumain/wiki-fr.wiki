@@ -25,6 +25,13 @@ sudo nano /etc/apache2/apache2.conf
 
 Rajouter à la fin du fichier : `ServerName 83.166.144.90`
 
+`nano /etc/php/x.x/apache2/php.ini` :
+```
+post_max_size = 50M
+upload_max_filesize = 50M
+max_file_uploads = 50
+```
+
 ## phpMyAdmin
 https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-12-04 : utiliser le même mdp pour phpMyAdmin que pour MySQL
 
