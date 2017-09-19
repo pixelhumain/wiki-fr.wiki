@@ -1,18 +1,17 @@
 Tu souhaites participer aux discussions des contributeurs de Communecter ? Tu es sur la bonne page :)
 
 ### Nous rejoindre
-[Clique ici](https://chat.communecter.org/home) et utilise les mêmes identifiants que sur communecter.org.
-> Tu peux également accéder à ce chat via l'interface de communecter.org.
+1. [Clique ici](https://chat.communecter.org/home) et utilise les mêmes identifiants que sur communecter.org.
+2. Accède à toutes les discussions en cliquant sur "Plus de canaux".
+3. Choisit un canal et clique sur "Rejoindre".
 
-Tu peux accéder à toutes nos discussions en cliquant sur "Plus de canaux".
-![plusdecanaux](https://framatalk.org/wkNVFmilj9)
+
+![plusdecanaux](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=617&a=true&file=Capture%2520d%25E2%2580%2599%25C3%25A9cran_2017-09-19_15-27-24.png&t=91b3FDwv6Srlo7e&scalingup=0)
 
 > Un canal = un sujet de discussion
-* Quand une personne est concernée par ce qu'on dit on le mentionne en tapant @[son nom] à l'intérieur du message.
+* Quand une personne est concernée par le message posté, on la mentionne en tapant @[son pseudo] à l'intérieur du message.
 
-Le canal se met en gras et un chiffre apparaît à côté des canaux où vous êtes mentionnés.
+Les canaux en gras avec un chiffre sont ceux où vous êtes mentionnés.
 
-Astuces
-Les icônes de droite permettent d'accéder à des fonctionnalités bien pratique : 
-* Un outil de recherche
-* Pour notifier tous les membres d'un canal tapez @all dans votre message
+### Astuces
+Les icônes de droite permettent d'accéder à des fonctionnalités bien pratique (outil de recherche, liste des fichiers envoyés, ...)
