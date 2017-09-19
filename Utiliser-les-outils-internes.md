@@ -1,4 +1,4 @@
-### [[RocketChat]] - _[chat.lescommuns.org](https://chat.lescommuns.org)_
+### [[Rocket.Chat]] - _[chat.communecter.org](https://chat.communecter.org/)_
 RocketChat est l'endroit où tous les contributeurs du projet se réunissent pour discuter et s'organiser.
 
 ### [[Nextcloud]] - _[cloud.communecter.org](https://cloud.communecter.org)_
