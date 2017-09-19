@@ -29,15 +29,7 @@
 * [[Interopérabilité]]
 * [[Changelog]]
 
-### Configuration des outils à usage interne
-* [[Config du serveur Ubuntu]]
-* [[Nextcloud et Collabora online]]
-* [[Wiki.js]]
-* [[Gitbook à partir de GitHub Wiki]]
-* [[HackMd]]
-* [[Keycloak]]
-* [[Only Office]]
-* [[Sauvegardes du serveur Ubuntu]]
+### [[Configuration des outils à usage interne]]
 
 ### En cours de rédaction
 * [[Présentation simplifiée]]
