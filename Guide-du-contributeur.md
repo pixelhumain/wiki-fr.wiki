@@ -9,22 +9,13 @@ Vous trouverez ci-dessous les différentes manières de contribuer. Les premièr
 > **C'est grâce à la contribution de chacun (aussi petite soit elle) que nous faisons grandir ce commun tous ensemble 👍.**
 
 ## Nous aider
-### [[Tester l'outil]]
-
-### [[Référencer des évènements, lieux ou organisations]]
-
-### [[Proposer des améliorations]]
-
-### [[Traduire la plateforme]]
-
-### [[Amener de nouveaux contributeurs]]
-
-### [[Contribuer à la documentation]]
-
-### [[Contribuer au code]]
-
-### [[Devenir ambassadeur]]
-
-### [[Trouver de l'argent]]
-
-### [[Faire de la communication]]
+- **[[Tester l'outil]]**
+- **[[Référencer des évènements, lieux ou organisations]]**
+- **[[Proposer des améliorations]]**
+- **[[Traduire la plateforme]]**
+- **[[Amener de nouveaux contributeurs]]**
+- **[[Contribuer à la documentation]]**
+- **[[Contribuer au code]]**
+- **[[Devenir ambassadeur]]**
+- **[[Trouver de l'argent]]**
+- **[[Faire de la communication]]**
