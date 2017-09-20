@@ -1,4 +1,4 @@
-Sur le schéma suivant, on peut voir une vue d'enssemble de tout le chantier sur l'intéropérabilité de Communecter avec divers sources.
+Sur le schéma suivant, on peut voir une vue d'ensemble de tout le chantier sur l'intéropérabilité de Communecter avec divers sources.
 
 ![Schéma explicatif de l'intéropérabilité de Communecter avec diverses sources](https://github.com/GrondinDam/co2/blob/copedia/docs/interop_schema.png)
 
