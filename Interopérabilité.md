@@ -12,11 +12,11 @@ A gauche on à la liste des sources extérieurs sur lesquelles on récupère les
 * Pôle Emploi
 * SCANR
 
-Au milieu, le processus de Convertion des données (détails sur la prochaine figure)
+Au milieu, le processus de Conversion des données (détails sur la prochaine figure)
 
 A droite, l'affichage des données converties sur le site de Communecter ainsi que des exemple d'usage deces données par des sites exterieurs.
 
-Le schéma suivant décrit en détail la convertion des données sémantiques.
+Le schéma suivant décrit en détail la conversion des données sémantiques.
 
 ![Détail dela convertion Sémantique](https://github.com/GrondinDam/co2/blob/copedia/docs/conversion_semantique.png)
 
