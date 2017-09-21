@@ -18,7 +18,6 @@ Ce document présente les changements notables pour chacune des versions de Comm
 * Loader infini lors d'une invitation par mail - [#402](https://github.com/pixelhumain/co2/issues/402)
 * Erreur 404 en cliquant sur "Organisation" à partir d'un profil - [#398](https://github.com/pixelhumain/co2/issues/398)
 * Changement de parenté dans le bandeau - [#320](https://github.com/pixelhumain/co2/issues/320)
-* [network] Logo non affiché - [#407](https://github.com/pixelhumain/co2/issues/407)
 * **Espace coopératif**
 * **Chat intégré**
 * **Création de dossier d'images**
@@ -26,7 +25,7 @@ Ce document présente les changements notables pour chacune des versions de Comm
 * **Gestionnaire de documents**
 * **Gestion des rôles au sein d'une organisation**
 * **Traduction anglaise**
-* Petits bugs - [#403](https://github.com/pixelhumain/co2/issues/403)
+* Petits bugs - [#403](https://github.com/pixelhumain/co2/issues/403), [#407](https://github.com/pixelhumain/co2/issues/407)
 
 ## 2017-08-11
 ### Fixed
