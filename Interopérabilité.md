@@ -1,6 +1,6 @@
 Sur le schéma suivant, on peut voir une vue d'ensemble de tout le chantier sur l'intéropérabilité de Communecter avec divers sources.
 
-![](https://cloud.communecter.org/remote.php/webdav/Communecter/Images-Wiki/interop_schema.png)
+![Schéma explicatif de l'intéropérabilité de Communecter avec diverses sources](https://github.com/GrondinDam/co2/raw/copedia/docs/interop_schema.png)
 
 A gauche on à la liste des sources extérieurs sur lesquelles on récupère les données : 
 * Wikidata
