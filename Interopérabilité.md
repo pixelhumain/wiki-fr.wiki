@@ -1,6 +1,6 @@
 Sur le schéma suivant, on peut voir une vue d'ensemble de tout le chantier sur l'intéropérabilité de Communecter avec divers sources.
 
-![Schéma explicatif de l'intéropérabilité de Communecter avec diverses sources](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1880&y=604&a=true&file=conversion_semantique.png&t=PQ6toLyCcXyBHiA&scalingup=0)
+![Schéma explicatif de l'intéropérabilité de Communecter avec diverses sources](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1880&y=604&a=true&file=interop_schema.png&t=jpxxWQJlRTduxRI&scalingup=0)
 
 A gauche on à la liste des sources extérieurs sur lesquelles on récupère les données : 
 * Wikidata
@@ -18,7 +18,7 @@ A droite, l'affichage des données converties sur le site de Communecter ainsi q
 
 Le schéma suivant décrit en détail la conversion des données sémantiques.
 
-![Détail dela convertion Sémantique](https://github.com/GrondinDam/co2/blob/copedia/docs/conversion_semantique.png)
+![Détail dela convertion Sémantique](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1880&y=604&a=true&file=conversion_semantique.png&t=PQ6toLyCcXyBHiA&scalingup=0)
 
 
 # We interoperate with 
