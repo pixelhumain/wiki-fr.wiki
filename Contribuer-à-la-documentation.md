@@ -51,6 +51,21 @@ Le sommaire dans la barre latérale de droite doit contenir des pages du wiki so
 ## Liens internes
 Dans l'ensemble du wiki, les liens internes doivent toujours être notés `[[Nom de la page]]` et jamais `[Nom de la page](https://github.com/pixelhumain/wiki/wiki/Nom-de-la-page)`.
 
+## Images
+Les images doivent être chargées sur [le cloud de communecter](https://cloud.communecter.org/index.php/apps/files/?dir=/Communecter/Guides%20and%20methods%20to%20rule%20the%20common/Ressources%20wiki&fileid=881).
+
+Il faut ensuite les partager publiquement en cliquant sur les 3 petits points à droite -> "détails" :
+
+![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1880&y=604&a=true&file=1.png&t=gyabO5FzAOEdkab&scalingup=0)
+
+Puis "partage" et cocher "partager par lien public" :
+
+![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1880&y=604&a=true&file=2.png&t=4CgnrUyoxYOeOIC&scalingup=0)
+
+Et enfin copier l'URL, la coller dans la barre d'adresses du navigateur et faire un clic droit sur l'image -> "copier l'adresse de l'image" :
+
+![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1880&y=604&a=true&file=3.png&t=f96ZjViMsV5jX4z&scalingup=0)
+
 ## Fonctionnement technique
 Un script automatique converti le wiki de Github vers un format interprété par [Gitbook](https://github.com/GitbookIO/gitbook). En savoir + : [[Gitbook à partir de GitHub Wiki]].
 
