@@ -66,6 +66,11 @@ Et enfin copier l'URL, la coller dans la barre d'adresses du navigateur et faire
 
 ![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1880&y=604&a=true&file=3.png&t=f96ZjViMsV5jX4z&scalingup=0)
 
+Reste plus qu'à coller cette URL dans la page du Wiki de Github en code markdown :
+```
+![texte alternatif](coller ici l'URL qu'on vient de copier)
+```
+
 ## Fonctionnement technique
 Un script automatique converti le wiki de Github vers un format interprété par [Gitbook](https://github.com/GitbookIO/gitbook). En savoir + : [[Gitbook à partir de GitHub Wiki]].
 
