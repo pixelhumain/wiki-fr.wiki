@@ -11,21 +11,7 @@ Ce document présente les changements notables pour chacune des versions de Comm
 * `Fixed` : corrections de bugs
 * `Security` : vulnérabilités
 
-## Unreleased
-* "Invalid date" lors du partage d'évènements - [#362](https://github.com/pixelhumain/co2/issues/362)
-* Code erreur incorrect à l'importation - [#360](https://github.com/pixelhumain/co2/issues/360)
-* Impossible de changer l'organisateur d'un projet - [#380](https://github.com/pixelhumain/co2/issues/380)
-* Loader infini lors d'une invitation par mail - [#402](https://github.com/pixelhumain/co2/issues/402)
-* Erreur 404 en cliquant sur "Organisation" à partir d'un profil - [#398](https://github.com/pixelhumain/co2/issues/398)
-* Changement de parenté dans le bandeau - [#320](https://github.com/pixelhumain/co2/issues/320)
-* **Espace coopératif**
-* **Chat intégré**
-* **Création de dossier d'images**
-* **Création de l'onglet librairie**
-* **Gestionnaire de documents**
-* **Gestion des rôles au sein d'une organisation**
-* **Traduction anglaise**
-* Petits bugs - [#403](https://github.com/pixelhumain/co2/issues/403), [#407](https://github.com/pixelhumain/co2/issues/407)
+**Lien : https://github.com/pixelhumain/co2/releases**
 
 ## 2017-08-11
 ### Fixed
