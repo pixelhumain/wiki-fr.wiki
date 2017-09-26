@@ -11,10 +11,4 @@ Ce document présente les changements notables pour chacune des versions de Comm
 * `Fixed` : corrections de bugs
 * `Security` : vulnérabilités
 
-**Lien : https://github.com/pixelhumain/co2/releases**
-
-## 2017-08-11
-### Fixed
-* Non-envoi d'emails (ex : mot de passe oublié) - [#359](https://github.com/pixelhumain/co2/issues/359) / [#367](https://github.com/pixelhumain/co2/issues/367)
-* Open Edition / Open Data absent si bannière -  [#364](https://github.com/pixelhumain/co2/issues/364)
-* Corrections orthographiques - [Chat #1](https://chat.lescommuns.org/channel/co_bugs?msg=B3AhKZJr2tksHLzXA)
+## Changelog : https://github.com/pixelhumain/co2/releases
