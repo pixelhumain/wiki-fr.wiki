@@ -72,7 +72,7 @@ Reste plus qu'à coller cette URL dans la page du Wiki de Github en code markdow
 ```
 
 ## Fonctionnement technique
-Un script automatique converti le wiki de Github vers un format interprété par [Gitbook](https://github.com/GitbookIO/gitbook). En savoir + : [[Gitbook à partir de GitHub Wiki]].
+Un script automatique converti le wiki de Github vers un format interprété par [Gitbook](https://github.com/GitbookIO/gitbook). En savoir + : [[Gitbook - configuration]].
 
 ## À faire
 Sujets a documenter :
