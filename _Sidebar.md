@@ -13,7 +13,7 @@
 * [[Tester l'outil]]
 * [[Contribuer à la documentation]]
 * [[Traduire la plateforme]]
-* [[Amener de nouveaux contributeur]]
+* [[Amener de nouveaux contributeurs]]
 * [[Contribuer au code]]
 * [[Trouver de l'argent]]
 * [[Référencer des évènements, lieux ou organisations]]
