@@ -5,6 +5,7 @@
 * [[Les cartes]]
 * [[Evaluer une organisation ou un projet]]
 * [[Espace coopératif]]
+* [[Chat de discussions]]
 * [[Application mobile]]
 
 ### 🙋 Contribuer au projet
