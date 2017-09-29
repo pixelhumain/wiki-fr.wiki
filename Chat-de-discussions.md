@@ -1,7 +1,10 @@
-Tu souhaites participer aux discussions des contributeurs de Communecter ? Tu es sur la bonne page :)
+Le chat permet de discuter entre membres d'une même communauté, d'échanger des fichiers et même de faire des visioconférences. Il est accessible en cliquant sur l’icône en haut à droite ou via chat.communecter.org.
 
-### Nous rejoindre
-1. [Clique ici](https://chat.communecter.org/home) et utilise les mêmes identifiants que sur communecter.org.
+
+
+> Utilisez les mêmes identifiants que sur communecter.org.
+
+
 2. Accède à toutes les discussions en cliquant sur "Plus de canaux".
 3. Choisit un canal et clique sur "Rejoindre".
 
