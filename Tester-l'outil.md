@@ -9,7 +9,7 @@ Les modifications apportées par les développeurs sont d'abord misent en ligne 
 
 **Utilisez vos identifiants habituels pour vos connecter.**
 
-# Rapporter un bug
+# Rapporter un bug ou proposer une amélioration
 Plusieurs solutions s'offrent à vous pour faire part d'un bug aux développeurs : 
 ### Créer une "issue" sur [Github](https://github.com/pixelhumain/co2/issues)
 **Inscription nécessaire, mais rapide 🌞**
