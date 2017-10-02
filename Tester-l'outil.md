@@ -1,8 +1,7 @@
 # Introduction
 Pour discuter des bugs sur le chat c'est ici : [#communecterTesteurs](https://chat.communecter.org/channel/communecterTesteurs)
 
-Lorsque les développeurs modifient le code de Communecter ils ne l'ajoutent pas à communecter.org directement mais passe par une étape de test.
-N'importe quel utilisateur peut participer au test de la plateforme.
+Lorsque les développeurs modifient le code de Communecter ils ne l'ajoutent pas à communecter.org directement mais passe par une étape de test à laquelle n'importe quel utilisateur peut participer.
 
 # Version bêta - _[qa.communecter.org](http://qa.communecter.org/)_
 Les modifications apportées par les développeurs sont d'abord misent en ligne à cette adresse. C'est une version indépendante de la version finale : toute modification ou ajout de votre part ne sera disponible qu'a cette adresse.
