@@ -1,5 +1,5 @@
 # Introduction
-Pour discuter des bugs sur le chat c'est ici : [#co_bugs](https://chat.lescommuns.org/channel/co_bugs)
+Pour discuter des bugs sur le chat c'est ici : [#communecterTesteurs](https://chat.communecter.org/channel/communecterTesteurs)
 
 Lorsque les développeurs modifient le code de Communecter ils ne l'ajoutent pas à communecter.org directement mais passe par une étape de test.
 N'importe quel utilisateur peut participer au test de la plateforme.
