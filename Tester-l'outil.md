@@ -8,8 +8,15 @@ Les modifications apportées par les développeurs sont d'abord misent en ligne 
 
 **Utilisez vos identifiants habituels pour vos connecter.**
 
+# Enregistrer une capture d'écran
+Tutoriels : [Windows](https://fr.wikihow.com/faire-une-capture-d%27%C3%A9cran-sous-Windows), [Linux](https://fr.wikihow.com/prendre-une-capture-d%E2%80%99%C3%A9cran-sous-Linux) et [Mac](https://support.apple.com/fr-fr/HT201361).
+
+Certains logiciels vous permettent de générer des gifs à partir de ce que vous voyez sur votre écran : [Peek (linux)](https://angristan.fr/peek-enregistrer-gif-linux/).
+
+
 # Rapporter un bug ou proposer une amélioration
-Plusieurs solutions s'offrent à vous pour faire part d'un bug aux développeurs : 
+Plusieurs solutions s'offrent à vous pour faire part d'un bug aux développeurs (voir ci-dessous par ordre de préférence).
+
 ### Créer une "issue" sur [Github](https://github.com/pixelhumain/co2/issues)
 **Inscription nécessaire, mais rapide 🌞**
 ![](http://animateurmultimedia.fr/partage/Capture%20d%E2%80%99%C3%A9cran_2017-07-28_09-28-52.png)
