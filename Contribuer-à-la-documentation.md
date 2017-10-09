@@ -5,7 +5,7 @@ La documentation est un pilier essentiel de tout projet open source.
 > Canal de discussion : [#co_doc_wiki](https://chat.lescommuns.org/channel/co_doc_wiki).
 
 ## Lire la documentation
-Deux liens différents permettent d'accéder à la documentation de Communecter :
+Deux liens différents permettent d'accéder à la documentation :
 * [github.com/pixelhumain/wiki/wiki](https://github.com/pixelhumain/wiki/wiki/)
 * [wiki.communecter.org](https://wiki.communecter.org/)
 
@@ -19,20 +19,20 @@ Si vous souhaitez éditer la documentation il faut vous inscrire sur github. C'e
 4. Ouvrez vos mails pour valider votre adresse
 
 ## Modifier une page
-1. Retrouver la page que vous souhaitez de modifier : [github.com/pixelhumain/wiki/wiki](https://github.com/pixelhumain/wiki/wiki/)
+1. Cliquez sur le bouton "Éditer"
+2. Cliquez sur "Save Page"
 
-> Astuce : en cliquant ici vous accéderez à un moteur de recherche.
+![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=617&a=true&file=Capture%2520d%25E2%2580%2599%25C3%25A9cran_2017-10-09_16-13-32.png&t=TmAChAkDzsiz4Bc&scalingup=0)
 
-> ![](https://hackmd.communecter.org/uploads/upload_ad5faf29148cbda87d7351250948e156.png)
 
-2. Cliquez sur le bouton d'édition en haut à droite.
-
-![](https://hackmd.communecter.org/uploads/upload_88a338b79888e6d8d422197ad40a2410.png)
-
-3. Modifiez le contenu et cliquez sur "Save Page".
 
 Votre modification sera affichée sur wiki.communecter.org après de la mise à jour automatique qui a lieu chaque nuit.
 > Pour mettre à jour manuellement [wiki.communecter.org](https://wiki.communecter.org/) il faut lancer le script sur [cette page](http://wiki.communecter.org/git-wiki-to-gitbook/generate-gitbook.php) (le chargement prendra une dizaine de secondes).
+
+## Créer une page
+1. Accédez au [wiki via Github](https://github.com/pixelhumain/wiki/wiki/)
+2. Cliquer sur "New Page" à côté du bouton "Edit".
+> Le nom des pages du wiki ne doit pas contenir de caractères spéciaux comme "?" ou "(" par exemple.
 
 ## Markdown ?
 Markdown est le langage utilisé par github (et Communecter) pour mettre en forme du texte. Exemples : **\*\*Texte en gras\*\*** _\_Texte en italique\__.
@@ -40,10 +40,6 @@ Markdown est le langage utilisé par github (et Communecter) pour mettre en form
 Il existe de nombreux guides pour débuter. En voici un : [pense-bête markedown](https://github.com/jamstatic/jamstatic-fr/wiki/Pense-b%C3%AAte-Markdown).
 
 > Si son usage vous fait peur, il existe des éditeurs visuels comme [StackEdit](https://stackedit.io/).
-
-## Créer une page
-Il suffit de cliquer sur "New Page" à côté du bouton "Edit".
-> Le nom des pages du wiki ne doit pas contenir de caractères spéciaux comme "?" ou "(" par exemple.
 
 ## Modifier le sommaire
 Le sommaire dans la barre latérale de droite doit contenir des pages du wiki sous forme de `[[liens internes]]` sans modification de majuscules ou minuscules par rapport au nom du fichier. [Il ne peut pas contenir de liens externes](https://github.com/GitbookIO/gitbook/issues/300).
