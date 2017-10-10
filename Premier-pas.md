@@ -1,3 +1,7 @@
+# Comprendre le projet
+[Vidéo de présentation](https://vimeo.com/133636468)
+[Communecter sur le site d'Open Atlas](http://open-atlas.org/communecter/)
+
 # Créer un compte sur Communecter 
 
 Rien de très compliqué : il faut aller sur http://communecter.org
