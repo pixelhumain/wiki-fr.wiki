@@ -94,7 +94,7 @@ Lancer le serveur et aller à l'adresse x.x.x.x:8081
     <https-listener name="https" socket-binding="https" security-realm="UndertowRealm"/>
 ```
 
-6- Configure WildFly proxy
+Configure WildFly proxy
 
     replace the following line `<http-listener name="default" socket-binding="http" redirect-socket="https"/>` with:
 ```
@@ -106,10 +106,10 @@ Lancer le serveur et aller à l'adresse x.x.x.x:8081
 ```
 Activate default HTTPS 443 port
 
-    Replace the following line <socket-binding name="https" port="{jboss.http.port:8443}"/> with:
-
+    Replace the following line `<socket-binding name="https" port="{jboss.http.port:8443}"/>` with:
+```
     <socket-binding name="https" port="443"/>
-
+```
 
 puis faire ça : http://www.keycloak.org/docs/latest/server_installation/topics/network/https.html
 
