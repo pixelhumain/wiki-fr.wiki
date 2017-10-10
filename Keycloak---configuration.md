@@ -72,10 +72,45 @@ Lancer le serveur et aller à l'adresse x.x.x.x:8081
 
 	cp keycloak.jks /var/www/keycloak/keycloak-xxx.Final/standalone/configuration
 
-5- Configurer le fichier standalone.conf :
-http://hudhaifa.com/blog/install-keycloak-on-ubuntu-server/ mais ne pas rajouter :
-`<https-listener name="https" socket-binding="https" security-realm="UndertowRealm"/>`
-et ne pas remplacer le port 8443 par 443
+5- Configure WildFly to accept HTTPS requests
+```
+    nano standalone/configuration/standalone.xml
+```
+    Add the following lines inside `<security-realms> ... </security-realms>`
+
+```
+    <security-realm name="UndertowRealm">
+        <server-identities>
+            <ssl>
+                <keystore path="keycloak.jks" relative-to="jboss.server.config.dir" keystore-password="{YOUR-JKS-PASSWORD}" />
+            </ssl>
+        </server-identities>
+    </security-realm>
+```
+
+    Add the following line inside `<subsystem xmlns="urn:jboss:domain:undertow:3.0"> ... </subsystem>`
+
+```
+    <https-listener name="https" socket-binding="https" security-realm="UndertowRealm"/>
+```
+
+6- Configure WildFly proxy
+
+    replace the following line `<http-listener name="default" socket-binding="http" redirect-socket="https"/>` with:
+```
+    <http-listener name="default" socket-binding="http" proxy-address-forwarding="true" redirect-socket="proxy-https" />
+```
+    Add the foloowing line inside `<socket-binding-group name="standard-sockets" default-interface="public" port-offset="${jboss.socket.binding.port-offset:0}"> ... </socket-binding-group>`
+```
+    <socket-binding name="proxy-https" port="443"/>
+```
+Activate default HTTPS 443 port
+
+    Replace the following line <socket-binding name="https" port="{jboss.http.port:8443}"/> with:
+
+    <socket-binding name="https" port="443"/>
+
+
 puis faire ça : http://www.keycloak.org/docs/latest/server_installation/topics/network/https.html
 
 6- Lancer le serveur et se connecter avec cette adresse : https://domaine.ext:8443
