@@ -76,7 +76,7 @@ Lancer le serveur et aller à l'adresse x.x.x.x:8081
 http://hudhaifa.com/blog/install-keycloak-on-ubuntu-server/ mais ne pas rajouter :
 `<https-listener name="https" socket-binding="https" security-realm="UndertowRealm"/>`
 et ne pas remplacer le port 8443 par 443
-puis faire ça : https://keycloak.gitbooks.io/documentation/server_installation/topics/network/https.html
+puis faire ça : http://www.keycloak.org/docs/latest/server_installation/topics/network/https.html
 
 6- Lancer le serveur et se connecter avec cette adresse : https://domaine.ext:8443
 
