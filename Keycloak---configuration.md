@@ -92,12 +92,6 @@ Si ça affiche cette erreur : `Problem binding to port 443: Could not bind to IP
     </security-realm>
 ```
 
-    Add the following line inside `<subsystem xmlns="urn:jboss:domain:undertow:3.0"> ... </subsystem>`
-
-```
-    <https-listener name="https" socket-binding="https" security-realm="UndertowRealm"/>
-```
-
 Configure WildFly proxy
 
     replace the following line `<http-listener name="default" socket-binding="http" redirect-socket="https"/>` with:
@@ -107,12 +101,6 @@ Configure WildFly proxy
     Add the foloowing line inside `<socket-binding-group name="standard-sockets" default-interface="public" port-offset="${jboss.socket.binding.port-offset:0}"> ... </socket-binding-group>`
 ```
     <socket-binding name="proxy-https" port="443"/>
-```
-Activate default HTTPS 443 port
-
-    Replace the following line `<socket-binding name="https" port="{jboss.http.port:8443}"/>` with:
-```
-    <socket-binding name="https" port="443"/>
 ```
 
 puis faire ça : http://www.keycloak.org/docs/latest/server_installation/topics/network/https.html
