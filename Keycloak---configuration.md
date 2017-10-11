@@ -23,7 +23,7 @@ rm *.zip
 
 Ajouter l’utilisateur admin :
 
-	bin/add-user-keycloak.sh -u marc
+	bin/add-user-keycloak.sh -u username
 
 Lancer le serveur :
 
