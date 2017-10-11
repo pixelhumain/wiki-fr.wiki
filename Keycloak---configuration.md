@@ -57,8 +57,12 @@ Lancer le serveur et aller à l'adresse x.x.x.x:8081
 # Configurer le SSL pour accéder au serveur en https
 1- Créer le cerficat SSL avec Lets’Encrypt et aller dans le dossier où sont stockés les fichiers :
 
+```
 	certbot certonly --standalone -d domaine.ext
 	cd /etc/letsencrypt/live/domaine.ext
+```
+Si ça affiche cette erreur : `Problem binding to port 443: Could not bind to IPv4 or IPv6.`
+`service apache stop` avant de faire le certbot puis `service apache2 start`
 
 2- Fusionner les clés publique, intermédiaire et privée dans un fichier pkcs12 (mettre le mot de passe « secret » lorsque demandé) :
 
