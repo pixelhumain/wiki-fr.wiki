@@ -184,7 +184,7 @@ Créer la base de données `keycloak` en `utf8_general_ci`, créer l'utilisateur
 
 Puis, avant de relancer le serveur, rajouter à nouveau un utilisateur admin (car il était enregistré dans l'ancienne BDD) :
 
-	bin/add-user-keycloak.sh -u marc
+	bin/add-user-keycloak.sh -u username
 # Lancer le serveur Widfly au démarrage de la machine
 ```
 sudo nano /etc/rc.local
