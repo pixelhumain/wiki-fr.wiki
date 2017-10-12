@@ -189,6 +189,10 @@ https://keycloak.gitbooks.io/documentation/getting_started/topics/secure-jboss-a
 	cd bin
 	./jboss-cli.sh --file=adapter-install-offline.cli
 
+# Add an IdP provider
+
+[Example with Facebook](https://symbiotics.co.za/keycloak-social-login-and-sso-solution/)
+
 # Liens à explorer
 
 * http://blog.keycloak.org/2015/04/running-keycloak-cluster-with-docker.html
