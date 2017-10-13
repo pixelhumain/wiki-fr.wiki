@@ -16,7 +16,7 @@ Voici quelques exemples de messages à envoyer pour faire connaître le projet.
 > Je vous contacte aujourd’hui car vous portez des valeurs qui m’interpellent : [Exemples : le partage, l'équité, la tolérance, la bienveillance, ...] me guident dans ma vie citoyenne et m’incitent à mettre mes compétences à leur service. C’est avec des acteurs-actrices comme vous que je souhaite collaborer, car il me semble que l’union fait la force et que c’est dans cet esprit que nous pourront augmenter notre pouvoir d’action. 
 > Je me suis donné comme mission de référencer des acteuricesacteurs, actrices, organisations ou projets influençant la transition socio-écologique. 
 > Pour leur donner plus de visibilité, je les cartographie grâce à l’outil Communecter, qui propose une carte interactive très efficace.
-> Je trouve la plateforme intéressante car elle présente les initiatives citoyennes à proximité (ou locales) et facilite ainsi la prise de contact, la transmission d’information et permet d’agrandir le champ d’aaction de ses utilisateurs.
+> Je trouve la plateforme intéressante car elle présente les initiatives citoyennes à proximité (ou locales) et facilite ainsi la prise de contact, la transmission d’information et permet d’agrandir le champ d’action de ses utilisateurs.
 > Ce réseau sociétal est libre, gratuit, sans publicité et protège vos données.
 > Le partage de données open source, la solidarité et l’intelligence collective composent sa raison d’être. 
 > Je me suis donc permis de vous ajouter sur ce réseau, car mon intuition me certifie que vous y trouverez votre place, ainsi que de bonnes raisons d’utiliser l’outil. Vos valeurs méritent d’être entendues, vos actions d’être partagées et soutenues. 
