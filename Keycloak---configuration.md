@@ -193,6 +193,52 @@ https://keycloak.gitbooks.io/documentation/getting_started/topics/secure-jboss-a
 
 [Example with Facebook](https://symbiotics.co.za/keycloak-social-login-and-sso-solution/)
 
+# Add a client
+
+Realm settings : Check the configuration for all tabs
+
+The Reaml X.509 Certificate can be found in Realm settings -> Keys -> Certificate
+
+## Wordpress OneLogin plugin
+
+> Change "master" with your Realm name if different, and 8443 with your custom port if different
+
+Click on "Go to the metadata of this SP" (top right) : download in a XML file
+
+In KeyCloak : add a new client
+
+- Select file : the XML file
+- Client Id : give any custom name
+- Save
+- Client protocol : SAML
+- Include AuthnStatement : ON
+- Sign Documents : ON
+- Signature Algorithm : RSA_SHA256
+- Canonicalization Method : EXCLUSIVE
+- Client Signature Required : ON
+- Force POST Binding : ON
+- Front Channel Logout : ON
+- Name ID Format : username
+- Valid Redirect URIs : https://wordpress_URL/wp-login.php?saml_acs
+- Fine Grain SAML Endpoint Configuration :
+    - Assertion Consumer Service POST Binding URL : https://wordpress_URL/wp-login.php?saml_acs
+    - Logout Service Redirect Binding URL : https://wordpress_URL/wp-login.php?saml_acs
+- Tab Mappers -> Roles list -> edit -> 
+    - SAML Attribute NameFormat : URI Reference
+    - Single Role Attribute : ON
+
+- IdP Identity id : https://URL:8443/auth/realms/master
+- Single Sign On Service Url : https://URL:8443/auth/realms/master/protocol/saml
+- X.509 Certificate : Keycloak -> Realm settings -> Keys -> Certificate
+- ROLE PRECEDENCE : Administrator : 1, Editor : 2, etc.
+- Service Provider Entity Id : Keycloak -> Client -> Client ID
+- Sign AuthnRequest : Checked
+- Sign LogoutRequest : Checked
+- Sign LogoutResponse : Checked
+- Service Provider X.509 Certificate & Service Provider Private Key : Keycloak -> Client -> Client Id -> SAML Keys -> Generate new keys
+- Signature Algorithm & Digest Algorithm: RSA_SHA256
+
+
 # Liens à explorer
 
 * http://blog.keycloak.org/2015/04/running-keycloak-cluster-with-docker.html
