@@ -203,11 +203,34 @@ The Reaml X.509 Certificate can be found in Realm settings -> Keys -> Certificat
 
 > Change "master" with your Realm name if different, and 8443 with your custom port if different
 
+In OneLogin settings :
+
+- IdP Identity id : https://URL:8443/auth/realms/master
+- Single Sign On Service Url : https://URL:8443/auth/realms/master/protocol/saml
+- X.509 Certificate : Keycloak -> Realm settings -> Keys -> Certificate
+- ATTRIBUTE MAPPING : 
+    - Username : username
+    - E-mail : email
+    - First Name : first_name
+    - Last Name : last_name
+    - Role : Role
+- ROLE PRECEDENCE : Administrator : 1, Editor : 2, etc.
+- Service Provider Entity Id : Keycloak -> Client -> Client ID
+- Sign AuthnRequest : Checked
+- Sign LogoutRequest : Checked
+- Sign LogoutResponse : Checked
+- NameIDFormat : ... SAML:2.0  ... persistent
+- Service Provider X.509 Certificate & Service Provider Private Key : put a temporary cerficificate
+- Signature Algorithm & Digest Algorithm: RSA_SHA256
+
 Click on "Go to the metadata of this SP" (top right) : download in a XML file
 
 In KeyCloak : add a new client
 
-- Select file : the XML file
+- Select file : the XML file and save
+
+If you need to configure manually :
+
 - Client Id : give any custom name
 - Save
 - Client protocol : SAML
@@ -218,25 +241,31 @@ In KeyCloak : add a new client
 - Client Signature Required : ON
 - Force POST Binding : ON
 - Front Channel Logout : ON
-- Name ID Format : username
+- Name ID Format : persistent
 - Valid Redirect URIs : https://wordpress_URL/wp-login.php?saml_acs
 - Fine Grain SAML Endpoint Configuration :
     - Assertion Consumer Service POST Binding URL : https://wordpress_URL/wp-login.php?saml_acs
-    - Logout Service Redirect Binding URL : https://wordpress_URL/wp-login.php?saml_acs
-- Tab Mappers -> Roles list -> edit -> 
-    - SAML Attribute NameFormat : URI Reference
-    - Single Role Attribute : ON
+    - Logout Service Redirect Binding URL : https://wordpress_URL/wp-login.php?saml_sls
 
-- IdP Identity id : https://URL:8443/auth/realms/master
-- Single Sign On Service Url : https://URL:8443/auth/realms/master/protocol/saml
-- X.509 Certificate : Keycloak -> Realm settings -> Keys -> Certificate
-- ROLE PRECEDENCE : Administrator : 1, Editor : 2, etc.
-- Service Provider Entity Id : Keycloak -> Client -> Client ID
-- Sign AuthnRequest : Checked
-- Sign LogoutRequest : Checked
-- Sign LogoutResponse : Checked
-- Service Provider X.509 Certificate & Service Provider Private Key : Keycloak -> Client -> Client Id -> SAML Keys -> Generate new keys
-- Signature Algorithm & Digest Algorithm: RSA_SHA256
+Tab Mappers
+
+- Roles list -> edit :
+    - Role attribute name : Role
+    - SAML Attribute NameFormat : unspecified
+    - Single Role Attribute : ON
+- Create :
+    - Name : username
+    - Mapper Type : User Property
+    - Property : username
+    - Friendly Name : username
+    - SAML Attribute Name : username
+    - SAML Attribute NameFormat : unspecified
+- Create again for : email, first_name, last_name
+
+
+Keycloak -> Client -> Client Id -> SAML Keys -> Generate new keys
+
+Copy values in Onelogin plugin -> Service Provider X.509 Certificate & Service Provider Private Key
 
 
 # Liens à explorer
