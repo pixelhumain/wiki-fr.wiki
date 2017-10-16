@@ -1,6 +1,6 @@
 # Une autre façon de voir Wikipédia ... 
 
-Accessible depuis l'url suivante : /co2/interoperability.copedia
+Accessible depuis l'url suivante : /co2/#interoperability.copedia
 
 Dans Copédia, le but est de permettre à l'utilisateur d'avoir une autre vision d'une page Wikipédia, de faciliter sa recherche et de la rendre plus intuitive. 
 
