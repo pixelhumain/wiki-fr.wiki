@@ -42,7 +42,7 @@ Il existe de nombreux guides pour débuter. En voici un : [pense-bête markedown
 > Si son usage vous fait peur, il existe des éditeurs visuels comme [StackEdit](https://stackedit.io/).
 
 ## Modifier le sommaire
-Le sommaire dans la barre latérale de droite doit contenir des pages du wiki sous forme de `[[liens internes]]` sans modification de majuscules ou minuscules par rapport au nom du fichier. [Il ne peut pas contenir de liens externes](https://github.com/GitbookIO/gitbook/issues/300).
+Le sommaire dans la barre latérale de droite doit contenir des pages du wiki sous forme de `[[liens internes]]`. [Il ne peut pas contenir de liens externes](https://github.com/GitbookIO/gitbook/issues/300).
 
 ## Liens internes
 Dans l'ensemble du wiki, les liens internes doivent toujours être notés `[[Nom de la page]]` et jamais `[Nom de la page](https://github.com/pixelhumain/wiki/wiki/Nom-de-la-page)`.
