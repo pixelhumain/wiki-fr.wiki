@@ -8,7 +8,7 @@
 * [[Chat de discussions]]
 * [[Application mobile]]
 
-### 🙋 Contribuer au projet
+### 🙋 Participer au projet
 * [[Guide du contributeur]]
 * [[Utiliser les outils internes]]
 * [[Tester l'outil]]
