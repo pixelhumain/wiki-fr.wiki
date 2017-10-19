@@ -1,8 +1,8 @@
 # Présentation
 
-> Référencer permet d'œuvrer pour la libre diffusion de la connaissance de nos territoires. Merci à vous !
+> Référencer permet d'œuvrer pour la libre diffusion de la connaissance de nos territoires. Remerciez-vous 👍 
 
-Le référencement consiste à ajouter de nouveaux éléments dans Communecter (par exemple, ajouter une organisation ou un évènement).
+Le référencement consiste à **ajouter de nouveaux éléments dans Communecter** (par exemple, ajouter une organisation ou un évènement).
 
 # Récolter
 Le but d'une récolte est d'avoir sous la main (en format papier ou numérique) les données indispensables au référencement. Par exemple, pour une organisation, il faut au minimum avoir : son nom, son type (asso, entreprise, groupe informel, ...) et sa ville.
@@ -31,4 +31,4 @@ Deux solutions existent pour importer vos données dans Communecter :
 * créer un à un chacun des éléments via votre compte utilisateur
 * utiliser [le module d'importation](https://github.com/pixelhumain/communecter/wiki/Importer-des-donn%C3%A9es)
 
-Le module d'import est à privilégié pour ajouter plus d'une quinzaine d'organisations, surtout si vos données sont déjà dans un tableau.
+Le module d'import est à privilégié pour ajouter beaucoup d'organisations (15 ou +), surtout si vos données sont sous forme de tableau.
