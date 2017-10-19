@@ -1,5 +1,6 @@
 ## Participer à Communecter
 > **C'est grâce à la contribution de chacun (aussi petite soit elle) que nous faisons grandir ce commun tous ensemble 👍.**
+
 Communecter a sans cesse besoin de bonnes volontés. Vous trouverez ci-dessous les différentes manières de contribuer. Les premières ne demandent pas de compétences particulières, alors n'hésitez surtout pas !
 - **[[Tester l'outil]]**
 - **[[Référencer des évènements, lieux ou organisations]]**
