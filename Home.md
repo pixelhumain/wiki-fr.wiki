@@ -19,5 +19,4 @@
 - [[Documentation de l'API]]
 - [[Interopérabilité]]
 - [[Changelog]]
-
-## [[Configuration des outils à usage interne]]
+- [[Configuration des outils à usage interne]]
