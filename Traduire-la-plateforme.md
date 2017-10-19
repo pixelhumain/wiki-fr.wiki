@@ -1,5 +1,6 @@
 Bienvenue dans l'espace de traduction de Communecter. La finalité de cette page est de rendre la plateforme accessible dans différentes langues.
-> La traduction ne nécessite aucunes compétences techniques préalable.
+
+> **La traduction ne nécessite aucunes compétences techniques préalable.**
 
 ## Démarche
 Chacun des fichiers ci-dessous contient une série de termes à traduire.
