@@ -4,6 +4,9 @@ N'ayez pas peur ! Le code est écrit de manière accessible afin que vous puissi
 Si vous êtes à l'aise avec les méthodes plus "standard" dans l'industrie, il est possible de coder de votre côté et de communiquer via l'API.
 
 # Liste des développeurs
+
+Communauté de développeurs : [chat.lescommuns.org/channel/co_dev_open](https://chat.lescommuns.org/channel/co_dev_open)
+
 * Tibor (La Réunion)
 * Tango (Nouvelle Calédonie)
 * Raphaël (La Réunion)
