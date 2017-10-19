@@ -1,4 +1,7 @@
 # Introduction
+
+> Rapporter un bug est une manière simple et efficace de faire avancer ce bien commun 👍 .
+
 Lorsque les développeurs modifient le code de Communecter ils ne l'ajoutent pas à communecter.org directement mais passe par une étape de test à laquelle n'importe quel utilisateur peut participer.
 
 La communauté de testeurs se trouve ici : [communecter.org/#communecterTesteurs](https://www.communecter.org/#communecterTesteurs)
