@@ -1,4 +1,5 @@
-**L'ambassadeur sensibilise les personnes de son territoire à l'utilisation de communecter.**
+# Introduction
+**L'ambassadeur sensibilise les personnes de son territoire à l'utilisation de Communecter.**
 
 # Mail type
 Voici quelques exemples de messages à envoyer pour faire connaître le projet.
