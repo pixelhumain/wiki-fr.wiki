@@ -1,5 +1,8 @@
 # Présentation
-Le référencement consiste à ajouter de nouveaux éléments dans Communecter (par exemple, ajouter une organisation ou un évènement). Cette page vous sera utile si vous souhaitez aider les utilisateurs de Communecter à connaître les initiatives proches de chez eux.
+
+> Référencer permet d'œuvrer pour la libre diffusion de la connaissance de nos territoires. Merci à vous !
+
+Le référencement consiste à ajouter de nouveaux éléments dans Communecter (par exemple, ajouter une organisation ou un évènement).
 
 # Récolter
 Le but d'une récolte est d'avoir sous la main (en format papier ou numérique) les données indispensables au référencement. Par exemple, pour une organisation, il faut au minimum avoir : son nom, son type (asso, entreprise, groupe informel, ...) et sa ville.
