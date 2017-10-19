@@ -8,8 +8,8 @@ Communauté autour de la documentation : **[communecter.org/#documentationCommun
 
 ## Lire la documentation
 Deux liens différents permettent d'accéder à la documentation :
-* [github.com/pixelhumain/wiki/wiki](https://github.com/pixelhumain/wiki/wiki/)
-* [wiki.communecter.org](https://wiki.communecter.org/)
+* **[github.com/pixelhumain/wiki/wiki](https://github.com/pixelhumain/wiki/wiki/)**
+* **[wiki.communecter.org](https://wiki.communecter.org/)**
 
 > Même si les sites sont différents, le contenu est identique.
 
