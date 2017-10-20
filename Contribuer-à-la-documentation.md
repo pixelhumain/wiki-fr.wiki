@@ -1,3 +1,5 @@
+# Contribuer à la documentation
+
 ## Introduction
 
 **La documentation est un pilier essentiel de tout projet open source. En contribuant vous permettez de rendre la plateforme plus facile d'accès. Merci à vous 👍.**
