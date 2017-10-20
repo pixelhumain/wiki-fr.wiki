@@ -52,7 +52,7 @@ Le sommaire dans la barre latérale de droite doit contenir des pages du wiki so
 
 Le \# titre de 1er niveau doit systématiquement apparaître en début de page et indique le nom de la page.
 
-Les \\## et \\### peuvent être utilisés comme on le souhaite après dans la page.
+Les \#\# et \#\#\# peuvent être utilisés comme on le souhaite après dans la page.
 
 ## Liens internes
 Dans l'ensemble du wiki, les liens internes doivent toujours être notés `[[Nom de la page]]` et jamais `[Nom de la page](https://github.com/pixelhumain/wiki/wiki/Nom-de-la-page)`.
