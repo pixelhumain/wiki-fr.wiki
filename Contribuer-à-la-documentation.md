@@ -34,7 +34,7 @@ Votre modification sera affichée sur wiki.communecter.org après de la mise à 
 ## Créer une page
 1. Accédez au [wiki via Github](https://github.com/pixelhumain/wiki/wiki/)
 2. Cliquer sur "New Page" à côté du bouton "Edit".
-> Le nom des pages du wiki ne doit pas contenir de caractères spéciaux comme "?" ou "(" par exemple.
+> Le nom des pages du wiki ne doit pas contenir de caractères spéciaux comme "?" ou "(" ou ":" par exemple.
 
 ## Markdown ?
 Markdown est le langage utilisé par github (et Communecter) pour mettre en forme du texte. Exemples : **\*\*Texte en gras\*\*** _\_Texte en italique\__.
@@ -45,6 +45,12 @@ Il existe de nombreux guides pour débuter. En voici un : [pense-bête markedown
 
 ## Modifier le sommaire
 Le sommaire dans la barre latérale de droite doit contenir des pages du wiki sous forme de `[[liens internes]]`. [Il ne peut pas contenir de liens externes](https://github.com/GitbookIO/gitbook/issues/300).
+
+## Titres
+
+Le \# titre de 1er niveau doit systématiquement apparaître en début de page et indique le nom de la page.
+
+Les \\## et \\### peuvent être utilisés comme on le souhaite après dans la page.
 
 ## Liens internes
 Dans l'ensemble du wiki, les liens internes doivent toujours être notés `[[Nom de la page]]` et jamais `[Nom de la page](https://github.com/pixelhumain/wiki/wiki/Nom-de-la-page)`.
