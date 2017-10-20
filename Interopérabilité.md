@@ -1,8 +1,7 @@
-Sur le schéma suivant, on peut voir une vue d'ensemble de tout le chantier sur l'intéropérabilité de Communecter avec divers sources.
+## Vue d'ensemble du chantier sur l’interopérabilité
+![Schéma explicatif de l’interopérabilité de Communecter avec diverses sources](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1880&y=604&a=true&file=interop_schema.png&t=jpxxWQJlRTduxRI&scalingup=0)
 
-![Schéma explicatif de l'intéropérabilité de Communecter avec diverses sources](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1880&y=604&a=true&file=interop_schema.png&t=jpxxWQJlRTduxRI&scalingup=0)
-
-A gauche on à la liste des sources extérieurs sur lesquelles on récupère les données : 
+À gauche, la liste des sources extérieurs sur lesquelles on récupère les données :
 * Wikidata
 * Wikipédia 
 * OpenStreetMap
@@ -12,12 +11,11 @@ A gauche on à la liste des sources extérieurs sur lesquelles on récupère les
 * Pôle Emploi
 * SCANR
 
-Au milieu, le processus de Conversion des données (détails sur la prochaine figure)
+Au milieu, le processus de Conversion des données (détails sur le prochain schéma)
 
-A droite, l'affichage des données converties sur le site de Communecter ainsi que des exemple d'usage deces données par des sites exterieurs.
+A droite, l'affichage des données converties sur le site de Communecter ainsi que des exemple d'usage de ces données par des sites extérieurs.
 
-Le schéma suivant décrit en détail la conversion des données sémantiques.
-
+## Conversion des données sémantiques
 ![Détail dela convertion Sémantique](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1880&y=604&a=true&file=conversion_semantique.png&t=PQ6toLyCcXyBHiA&scalingup=0)
 
 
@@ -66,7 +64,6 @@ Here are the mapping
 For any city, we retreive main information avaible on OSM
 
 The process is the following : 
-
    * We choose a geographic scope (a country) to filter
    * We call our own semantic convert system (**[doc avaible here](https://github.com/pixelhumain/wiki/wiki/Doc-de-l'API#convert--r%C3%A9cup%C3%A9rer-des-donn%C3%A9es-en-onthologie-ph)**) : 
 
