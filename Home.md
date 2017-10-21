@@ -2,8 +2,9 @@
 
 (!-- Consulter ce wiki en lecture seule sur [wiki.communecter.org](http://wiki.communecter.org). --)
 
-# [Présentation vidéo](https://vimeo.com/133636468)
-# [[Guide du contributeur]]
+**[Présentation vidéo](https://vimeo.com/133636468)**
+
+**[[Guide du contributeur]]**
 
 ## Liens très utiles
 - [Chat de discussion](https://chat.lescommuns.org/)
@@ -11,7 +12,7 @@
 - [Partage de fichiers](https://chat.lescommuns.org/)
 - [Suivi des projets](https://wekan.indie.host/b/CBcoopTTHYETvRX5E/communecter)
 
-# Documentation technique
+## Documentation technique
 - [[Installer Communecter sur un Raspberry Pi]]
 - [[Importer des données]]
 - [[Network - Créer une carte]]
