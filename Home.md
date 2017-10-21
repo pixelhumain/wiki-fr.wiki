@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki de [Communecter](https://www.communecter.org/) !
+# Bienvenue sur le wiki de [Communecter](https://www.communecter.org/fr) !
 
 (!-- Consulter ce wiki en lecture seule sur [wiki.communecter.org](http://wiki.communecter.org). --)
 
