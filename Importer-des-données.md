@@ -129,7 +129,7 @@ Le module d'import permet d'injecter par la suite ses données (préalablement c
 |                    |   Latitude / Longitude   |
 |                    |       Contact            |
 
-\* _Exemples : FR, EN, RE
+\* _Exemples : FR, EN, RE. Liste complète [ici](https://www.iso.org/obp/ui/fr/#search/code/).
 
 ** NGO, Group, LocalBusiness ou GovernmentOrganization (Voir l'annexe pour la concordance)
 
