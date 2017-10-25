@@ -1,8 +1,15 @@
+# Traduire la plateforme
+
+## Introduction
 Bienvenue dans l'espace de traduction de Communecter. La finalité de cette page est de rendre la plateforme accessible dans différentes langues.
 
 > **La traduction ne nécessite aucunes compétences techniques préalable.**
 
-## Démarche
+## Avant-propos
+Si vous souhaitez pouvoir modifier directement les fichiers de traduction manifestez-vous sur [le chat](https://chat.lescommuns.org/channel/co_translate) et on vous donnera les droits.
+Sinon vous pouvez copier/coller le fichier sur votre ordinateur et nous envoyer le fichier.
+
+## Traduire
 Chacun des fichiers ci-dessous contient une série de termes à traduire.
 En l'ouvrant vous allez trouver cette structure : `"Hello"=>"Bonjour"` (exemple pour une traduction française).
 Pour qu'il soit en espagnol, voici la transformation à effectuer : `"Hello"=>"Hola"`
@@ -10,33 +17,34 @@ Pour qu'il soit en espagnol, voici la transformation à effectuer : `"Hello"=>"H
 Si vous tombez sur ce cas : `{who} is following {where}" => "{who} suit {where}"`
 Il suffit de garder le `{who}` et le `{where}` et de traduire le reste. Dans cet exemple `{who}` représente la personne faisant l'action et `{where}` représente la personne suivie.
 
-## Liste des pages de traduction
-|       Espagnol       |       Allemand       |
-|:--------------------:|:--------------------:|
-|    [[common_es]]*    |    [[common_de]]*    |
-| [[activityList_es]]* | [[activityList_de]]* |
-|   [[category_es]]*   |   [[category_de]]*   |
-|     [[chart_es]]*    |     [[chart_de]]*    |
-|    [[comment_es]]    |    [[comment_de]]    |
-|    [[document_es]]   |    [[document_de]]   |
-|     [[email_es]]     |     [[email_de]]     |
-|     [[event_es]]     |     [[event_de]]     |
-|     [[form_est]]*    |     [[form_de]]*     |
-|     [[home_es]]*     |     [[home_de]]*     |
-|      [[jobs_es]]     |      [[jobs_de]]     |
-|    [[loader_es]]*    |    [[loader_de]]*    |
-|     [[login_es]]*    |     [[login_de]]*    |
-|     [[mail_es]]*     |     [[mail_de]]*     |
-|      [[news_es]]     |      [[news_de]]     |
-| [[notification_es]]* | [[notification_de]]* |
-|    [[openData_est]]  |    [[openData_de]]   |
-|  [[organization_es]] |  [[organization_de]] |
-|     [[person_es]]    |     [[person_de]]    |
-|    [[project_es]]    |    [[project_de]]    |
-|     [[rooms_es]]*    |     [[rooms_de]]*    |
-|    [[survey_es]]*    |    [[survey_de]]*    |
-|   [[translate_es]]*  |   [[translate_de]]*  |
+## Fichiers
 
-Merci de votre contribution !
-
-> La visualisation n'est pas très ragoutante. Pour avoir une jolie tabulation, il suffit de passer en mode édition.
+| Nom de fichier | Description | Français                                                                                               | Espagnol                                                                                                | Allemand                                                                                                |
+|----------------|-------------|---------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
+| KCFinderWidget |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/KCFinderWidget.php) | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/KCFinderWidget.php) | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/KCFinderWidget.php) |
+| activityList   |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/activityList.php)   | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/activityList.php)   | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/activityList.php)   |
+| category       |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/category.php)       | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/category.php)       | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/category.php)       |
+| chart          |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/chart.php)          | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/chart.php)          | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/chart.php)          |
+| comment        |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/comment.php)        | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/comment.php)        | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/comment.php)        |
+| common         |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/common.php)         | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/common.php)         | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/common.php)         |
+| cooperation    |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/cooperation.php)    | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/cooperation.php)    | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/cooperation.php)    |
+| docs           |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/docs.php)           | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/docs.php)           | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/docs.php)           |
+| document       |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/document.php)       | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/document.php)       | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/document.php)       |
+| email          |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/email.php)          | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/email.php)          | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/email.php)          |
+| event          |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/event.php)          | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/event.php)          | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/event.php)          |
+| form           |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/form.php)           | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/form.php)           | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/form.php)           |
+| home           |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/home.php)           | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/home.php)           | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/home.php)           |
+| jobs           |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/jobs.php)           | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/jobs.php)           | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/jobs.php)           |
+| loader         |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/loader.php)         | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/loader.php)         | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/loader.php)         |
+| login          |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/login.php)          | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/login.php)          | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/login.php)          |
+| mail           |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/mail.php)           | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/mail.php)           | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/mail.php)           |
+| need           |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/need.php)           | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/need.php)           | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/need.php)           |
+| news           |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/news.php)           | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/news.php)           | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/news.php)           |
+| notification   |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/notification.php)   | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/notification.php)   | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/notification.php)   |
+| openData       |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/openData.php)       | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/openData.php)       | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/openData.php)       |
+| organization   |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/organization.php)   | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/organization.php)   | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/organization.php)   |
+| person         |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/person.php)         | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/person.php)         | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/person.php)         |
+| project        |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/project.php)        | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/project.php)        | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/project.php)        |
+| rooms          |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/rooms.php)          | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/rooms.php)          | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/rooms.php)          |
+| survey         |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/survey.php)         | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/survey.php)         | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/survey.php)         |
+| translate      |             | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/fr/translate.php)      | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/es/translate.php)      | [#](https://github.com/pixelhumain/pixelhumain/blob/master/ph/protected/messages/de/translate.php)      |
