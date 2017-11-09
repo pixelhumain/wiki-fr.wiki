@@ -1,12 +1,8 @@
-# Comprendre le projet
-* [Vidéo de présentation](https://vimeo.com/133636468)
-* [Communecter présenté par Open Atlas](http://open-atlas.org/communecter/)
+> Vous ne connaissez pas du tout Communecter ? Nous vous invitons à regarder la [vidéo de présentation](https://vimeo.com/133636468) ou lire [la présentation du projet sur openatlas.co](http://open-atlas.org/communecter/) :).
 
-# Créer un compte sur Communecter 
-
-Rien de très compliqué : il faut aller sur http://communecter.org
-
-![](https://framapic.org/12Z5tRdyRhQe/vWiUkITLIIOv.JPG)
+# Quelques astuces pour démarrer
+1 - Se créer un compte via la [page d'accueil](https://www.communecter.org/)
+2 - Indiquez la ville où vous vivez dans la partie COMMUNEXION
 
 # Open Édition
 * Activé : tous les utilisateurs ont la possibilité de contribuer
