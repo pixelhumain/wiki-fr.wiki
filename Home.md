@@ -1,23 +1,5 @@
-# Bienvenue sur le wiki de [Communecter](https://www.communecter.org/fr) !
+> Construisons en commun le futur de nos territoires.
 
-(!-- Consulter ce wiki en lecture seule sur [wiki.communecter.org](http://wiki.communecter.org). --)
+## Communecter est un réseau sociétal libre
 
-**[Présentation vidéo](https://vimeo.com/133636468)**
-
-**[[Guide du contributeur]]**
-
-## Liens très utiles
-- [Chat de discussion](https://chat.lescommuns.org/)
-- [Github](https://github.com/pixelhumain/co2)
-- [Partage de fichiers](https://chat.lescommuns.org/)
-- [Suivi des projets](https://wekan.indie.host/b/CBcoopTTHYETvRX5E/communecter)
-
-## Documentation technique
-- [[Installer Communecter sur un Raspberry Pi]]
-- [[Importer des données]]
-- [[Network - Créer une carte]]
-- [[Créer une application ou un élément]]
-- [[Documentation de l'API]]
-- [[Interopérabilité]]
-- [[Changelog]]
-- [[Configuration des outils à usage interne]]
+Ce projet est porté par l'association à but non lucatif [Open Atlas](openatlas.co), et une communauté de contributeurs répartie dans le monde entier.
