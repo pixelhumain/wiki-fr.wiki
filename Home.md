@@ -1,4 +1,4 @@
-> Construisons en commun le futur de nos territoires.
+> **Construisons en commun le futur de nos territoires.**
 
 ## Communecter est un réseau sociétal libre
 
