@@ -2,4 +2,4 @@
 
 ## [Communecter](https://www.communecter.org) est un réseau sociétal libre
 
-C'est un projet porté par l'association à but non lucratif [Open Atlas](openatlas.co), et une communauté de contributeur·ice·s répartie dans le monde entier.
+C'est un projet porté par l'association à but non lucratif [Open Atlas](openatlas.co), et une communauté de contributeur·ice·s bénévoles répartis dans le monde entier.
