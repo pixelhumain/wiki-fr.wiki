@@ -2,7 +2,10 @@
 
 # Quelques astuces pour démarrer
 1. Se créer un compte via la [page d'accueil](https://www.communecter.org/)
-2. Indiquez la ville où vous vivez dans la partie COMMUNEXION
+2. Compléter votre profil en cliquant sur votre pseudo en haut à droitre
+3. Suivez les personnes et organisations que vous aimez
+4. Rejoignez les organisations dont vous faites partie, demandez à en être administrateur si vous y êtes impliqué
+![rejoindre](https://cloud.communecter.org/index.php/s/9T0rw6g6jqElYli/download)
 
-# Liens utiles pour démarrer
+# Liens utiles pour débuter
 [Communecter pour les nuls](https://www.communecter.org/#page.type.organizations.id.59bac8e940bb4e7872da291a) est LA page que vous devriez suivre. Nous y publions des astuces et des tutos bien pratique.
