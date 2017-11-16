@@ -31,7 +31,7 @@ Si vous souhaitez éditer la documentation il faut vous inscrire sur github. C'e
 
 
 Votre modification sera affichée sur wiki.communecter.org après de la mise à jour automatique qui a lieu chaque nuit.
-> Pour mettre à jour manuellement [wiki.communecter.org](https://wiki.communecter.org/) il faut lancer le script sur [cette page](http://wiki.communecter.org/fr/update-gitbook.php) (le chargement prendra une dizaine de secondes).
+> Pour mettre à jour manuellement [wiki.communecter.org](https://wiki.communecter.org/) il faut lancer le script sur [cette page](https://wiki.communecter.org/fr/update-gitbook.php) (le chargement prendra une dizaine de secondes).
 
 ## Créer une page
 1. Accédez au [wiki via Github](https://github.com/pixelhumain/wiki/wiki/)
