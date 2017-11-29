@@ -15,3 +15,6 @@ _[wekan.communecter.org](https://wekan.communecter.org)_ - Gestion de projet kan
 
 **[[GitBook]]** -
 _[wiki.communecter.org](https://wiki.communecter.org)_ - Documentation
+
+**[Dialoguea]]** -
+_[dialoguea.co.tools](https://dialoguea.co.tools)_ - Plateforme de débat
