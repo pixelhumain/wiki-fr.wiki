@@ -149,7 +149,7 @@ Pour une adresse en France, Communecter va vérifier l'existance de l'adresse da
 
 Si avec la combinaison rue+CP+Ville+Pays, l'adresse ne donne pas de résultat via les 3 géocodeur, on refait une recherche avec seulement CP+Ville+Pays, si toujours pas de résultat l'import remonte une erreur.
 
-## Ontologie PH <a id="ontologie"></a>
+## Ontologie Pixel Humain <a id="ontologie"></a>
 ```json
 {
     "\_id" : ObjectId("STRING"),
@@ -163,8 +163,8 @@ Si avec la combinaison rue+CP+Ville+Pays, l'adresse ne donne pas de résultat vi
         "codeInsee" : "STRING",
         "streetAddress" : "STRING",
         "addressCountry" : "STRING",
-    "regionName": "Nord-Pas-de-Calais-Picardie",
-    "depName": "NORD"
+    "regionName": "STRING",
+    "depName": "STRING"
     },
     "addresses" : [
         "address"
