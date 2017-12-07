@@ -27,14 +27,14 @@
 # Technique
 | Date     | Visio                                                                                                    |
 |----------|----------------------------------------------------------------------------------------------------------|
-| 24/07/15 | [Dev Team Weekly](https://www.youtube.com/watch?v=6cN5maryHGU)                                           |
-| 10/08/15 | [Dev Team Weekly #2](https://www.youtube.com/watch?v=LiX9NjM4bbc)                                        |
-| 29/07/17 | [Présentation pour nouveaux développeurs](https://www.youtube.com/watch?v=2rkE69—LxM)                    |
 | 01/08/17 | [Vocabulary, translation and interoperabilty, OCDB et COPI](https://www.youtube.com/watch?v=9Yb5bomm-QE) |
+| 29/07/17 | [Présentation pour nouveaux développeurs](https://www.youtube.com/watch?v=2rkE69—LxM)                    |
+| 10/08/15 | [Dev Team Weekly #2](https://www.youtube.com/watch?v=LiX9NjM4bbc)                                        |
+| 24/07/15 | [Dev Team Weekly](https://www.youtube.com/watch?v=6cN5maryHGU)                                           |
 
 # Présentations
 | Date     | Visio                                                                                       |
 |----------|---------------------------------------------------------------------------------------------|
-| 24/08/15 | [Territoire connecté et Tourisme Collaboratif](https://www.youtube.com/watch?v=7c_fiFnuRHE) |
-| 03/05/16 | [Démo du site](https://www.youtube.com/watch?v=0VKR0oCLV2U)                                 |
 | 17/12/16 | [Communecter sur un écran tactile](https://www.youtube.com/watch?v=kWcW1dJKEHI)             |
+| 03/05/16 | [Démo du site](https://www.youtube.com/watch?v=0VKR0oCLV2U)                                 |
+| 24/08/15 | [Territoire connecté et Tourisme Collaboratif](https://www.youtube.com/watch?v=7c_fiFnuRHE) |
