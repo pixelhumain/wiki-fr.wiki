@@ -2,7 +2,7 @@
 
 # Quelques astuces pour démarrer
 1. Créer un compte via la [page d'accueil](https://www.communecter.org/)
-2. Compléter votre profil en cliquant sur votre pseudo en haut à droite
+2. Compléter votre profil en cliquant sur votre pseudo en haut à droite puis sur "À propos"
 3. Suivez les personnes et organisations que vous aimez
 4. Rejoignez les organisations dont vous faites partie, demandez à en être administrateur si vous y êtes impliqué
 
