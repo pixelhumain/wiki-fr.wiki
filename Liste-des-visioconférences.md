@@ -1,7 +1,8 @@
 # Pixel Humain
 | Date     | Visio                                                                                                 |
 |----------|-------------------------------------------------------------------------------------------------------|
-| 02/11/17 | [Rencontre avec Sebastian de Gogogocarto](https://www.youtube.com/watch?v=P9h_hyJrg0o)                |
+| 19/10/17 | [Évolution des sites internets de l'écosystème pixel humain](https://youtu.be/K6oKpFTQQ1o) ([version courte](https://youtu.be/BYa_d-HO-PE))               |
+| 02/11/17 | [Rencontre avec Sebastian de Gogogocarto](https://www.youtube.com/watch?v=P9h_hyJrg0o) ([version courte](https://youtu.be/IPD-euec9uI))                |
 | 19/10/17 | [Point sur la communication de Communecter](https://www.youtube.com/watch?v=jGgZj3h0lrw)              |
 | 26/06/17 | [Trouvons le WHY de Communecter](https://www.youtube.com/watch?v=yoKz3fppfII)                         |
 
