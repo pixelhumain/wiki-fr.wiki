@@ -35,6 +35,7 @@
 # Présentations
 | Date     | Visio                                                                                       |
 |----------|---------------------------------------------------------------------------------------------|
+| 16/11/17 | [Intéropérabilité (RGR2017)](https://www.facebook.com/communecter/videos/1610509862340879/) |
 | 17/12/16 | [Communecter sur un écran tactile](https://www.youtube.com/watch?v=kWcW1dJKEHI)             |
 | 03/05/16 | [Démo du site](https://www.youtube.com/watch?v=0VKR0oCLV2U)                                 |
 | 24/08/15 | [Territoire connecté et Tourisme Collaboratif](https://www.youtube.com/watch?v=7c_fiFnuRHE) |
