@@ -8,7 +8,7 @@ Voici quelques exemples de network : [Tiers-Lieux des Hauts de France](http://ha
 > Voir le canal de discussion : [marque blanche](https://chat.lescommuns.org/channel/marqueblanche) si vous avez besoin d'un coup de main.
 
 ## Introduction
-> Ce tuto existe aussi en vidéo : https://youtu.be/OOnEnxjhr-I
+> Ce tuto existe aussi [en vidéo](https://youtu.be/OOnEnxjhr-I)
 
 L’adresse d’une carte commence par `https://www.communecter.org/network/default/index?src=` suivi d'un lien vers un fichier JSON contenant les différents paramètres de la carte (nom, filtres, limites géographiques, etc.). Ce fichier peut être hébergé sur votre site ou sur un site tierce (pour ce tuto nous utiliserons [Gist](https://gist.github.com/)).
 
