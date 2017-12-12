@@ -36,6 +36,24 @@
 | Date     | Visio                                                                                       |
 |----------|---------------------------------------------------------------------------------------------|
 | 16/11/17 | [Intéropérabilité (RGR2017)](https://www.facebook.com/communecter/videos/1610509862340879/) |
+| 20/09/17 | [Communecter aux biennales](https://www.youtube.com/watch?v=QJ4BdSwDnsg)                    |
 | 17/12/16 | [Communecter sur un écran tactile](https://www.youtube.com/watch?v=kWcW1dJKEHI)             |
-| 03/05/16 | [Démo du site](https://www.youtube.com/watch?v=0VKR0oCLV2U)                                 |
+| 07/04/16 | [Interview Accropolis](https://www.youtube.com/watch?v=Ymqd53YP6DM&t=2s)                    |
+| 01/10/16 | [Et toi, tes Communecté ?](https://vimeo.com/161594058)                                     |
+| 04/04/16 | [DO-it Yourself Démocratie](https://www.youtube.com/watch?v=7-SBXj5VrZ8)                    |
+| 30/10/15 | [Interview Loca'Terre](https://vimeo.com/147290335)                                         |
+| 15/09/15 | [Interview technopole de la réunion](https://www.youtube.com/watch?v=SvK7B3UL71Y)           |
 | 24/08/15 | [Territoire connecté et Tourisme Collaboratif](https://www.youtube.com/watch?v=7c_fiFnuRHE) |
+| 04/09/13 | [Pixel Humain : réseau sociétal libre](https://vimeo.com/73771864) ([version courte](https://vimeo.com/74212373))   |
+
+# Tutoriels
+| Date     | Visio                                                                                       |
+|----------|---------------------------------------------------------------------------------------------|
+| 05/05/17 | [Créer une carte](https://www.youtube.com/watch?v=OOnEnxjhr-I)                              |
+| 24/02/17 | [Tuto carte (modifier une fiche)](https://www.youtube.com/watch?v=fqt_fkV0Mfo)              |
+| 24/02/17 | [Tuto carte (ajout d'une organisation)](https://www.youtube.com/watch?v=DTuzy7bWo-0)        |
+| 24/02/17 | [Tuto carte (création d'un compte)](https://www.youtube.com/watch?v=hK5JaYYj0KA)            |
+| 24/02/17 | [Tuto carte (description de l'interface)](https://www.youtube.com/watch?v=XcuYgWg5zj0)      |
+| 08/07/16 | [Prise en main de Communecter](https://www.youtube.com/watch?v=ik5swBa5qco&t=3s)            |
+| 21/06/16 | [Service d'Aide Communecter (SAC)](https://www.youtube.com/watch?v=66m1hm3A2ic&t=25s)       |
+| 03/05/16 | [Démo du site](https://www.youtube.com/watch?v=0VKR0oCLV2U)                                 |
