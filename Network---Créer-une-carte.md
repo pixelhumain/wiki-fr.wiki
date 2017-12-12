@@ -25,6 +25,10 @@ Pour commencer, le plus simple est de copier une configuration existante puis de
 1. Cliquez sur Raw (en haut à droite de votre code)
 1. Ouvrez un nouvel onglet pour ouvrir l'URL suivante : `https://www.communecter.org/network/default/index?src=LienDuRAW`
 
+## Astuces
+* Si vous ne souhaitait pas que l'URL change à chaque modification des paramètres, utilisez ce format d'URL : `https://gist.github.com/[votre_pseudo_gist]/[id_du_gist]/raw/[nom_du_fichier]`
+* Utilisez [frama.link](http://frama.link/) pour raccourcir vos URL
+
 ## Intégrer la carte
 En ajoutant le code suivant dans une page de vos pages, vos utilisateurs pourront utiliser la carte sans quitter votre site.
 ```HTML
