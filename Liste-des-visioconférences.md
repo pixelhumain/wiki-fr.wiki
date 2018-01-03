@@ -1,3 +1,5 @@
+_Traduction anglaise: [List of videoconferences](https://github.com/pixelhumain/wiki-en/wiki/List-of-videoconferences)_
+
 # Pixel Humain
 | Date     | Visio                                                                                                 |
 |----------|-------------------------------------------------------------------------------------------------------|
