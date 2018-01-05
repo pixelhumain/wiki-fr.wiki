@@ -150,6 +150,11 @@ Pour une adresse en France, Communecter va vérifier l'existance de l'adresse da
 Si avec la combinaison rue+CP+Ville+Pays, l'adresse ne donne pas de résultat via les 3 géocodeur, on refait une recherche avec seulement CP+Ville+Pays, si toujours pas de résultat l'import remonte une erreur.
 
 ## Ontologie Pixel Humain <a id="ontologie"></a>
+Dans le module Recherche de Communecter il y a des **thématiques** (ex : déchets, économie, citoyenneté, ...) regroupant tous les éléments ayant un **tag** parmi la liste de tags associé à la thématique en question.
+Par exemple quand on clique sur "Biodiversité" on y trouve les éléments ayant pour tag #biodiversite bien sûr, mais aussi #environnement ou #ecologie.
+
+Cette liste est aujourd'hui définie par les développeurs.
+
 ```json
 {
     "\_id" : ObjectId("STRING"),
