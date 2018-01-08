@@ -34,8 +34,6 @@ L'auteur définit également la durée de la procédure de vote, plus ou moins l
 > **L'auteur d'une proposition peut activer ou désactiver la procédure d'amendement**, selon la nécessité ou non de celle-ci.
 Un amendement est une modification, soumise au vote, dont le but est de corriger, compléter ou annuler tout ou une partie de la proposition en cours de délibération.
 
-> Actuellement, il est seulement possible de compléter la proposition par ajout d'information. La modification, et suppression, ne sont pas encore disponibles.
-
 Tous les membres de votre organisation peuvent proposer des amendements aux propositions. Chaque amendement est soumis au vote.
 Lorsque la période d'amendement est achevée, les amendements validés par le vote sont automatiquement ajoutés à la proposition originale, et la période de vote commence.
 
