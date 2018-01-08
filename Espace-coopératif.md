@@ -1,18 +1,23 @@
 # A quoi ça sert ?
-L'espace coopératif peut être considéré comme un outil de gestion de projet collaboratif, permettant de mettre en place une forme de gouvernance transparente et horizontale.
+**L'espace coopératif peut être considéré comme un outil de gestion de projet collaboratif, permettant de mettre en place une forme de gouvernance transparente et horizontale.**
 
 C'est un outil d'aide à la décision, qui vous permettra de prendre des décisions collectives, en concertation avec l'ensemble des membres de votre organisation.
 Il vous permettra également de gérer les différentes actions (tâches) à réaliser dans le cadre de votre activité, et d'attribuer ces actions à vos membres.
 
 # Comment ça marche ?
-Parce que chaque organisation est différente, vous commencerez par créer des espaces thématiques en fonction de vos besoins.
-Par exemple, si vous gérez un club sportif, vous pourrez créer un espace nommé "Utilisation du bugdet du club", dans lequel vos adhérents pourront faire leurs propositions en lien avec ce thème.
+Parce que chaque organisation est différente, vous commencerez par créer des **espaces thématiques** en fonction de vos besoins.
 
-Chaque espace ainsi créé peut recevoir des propositions et des actions, en lien avec le thème de l'espace.
+Chaque espace ainsi créé peut recevoir des **propositions** et des **actions**, en lien avec le thème de l'espace.
+
+> Par exemple, si vous gérez un club sportif, vous pourrez créer un espace nommé "Utilisation du bugdet du club", dans lequel vos adhérents pourront faire leurs propositions en lien avec ce thème.
+
+Il est possible de **restreindre l'accès** à vos espaces : définissez des rôles dans la page `Membres` de votre organisation et remplissez cette zone à la création de votre espace.
+
+![](https://i.imgur.com/ROnylOjl.png)
+
 
 # C'est parti !
-Créez votre premier espace coopératif, en cliquant sur le bouton Créer un nouvel espace
-(Vous retrouverez ce bouton dans le menu situé à gauche de votre écran)
+
 
 Votre nouvel espace s'affichera dans le menu de gauche, et vous pourrez immédiatement faire votre première proposition en cliquant sur le bouton
 
