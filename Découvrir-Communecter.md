@@ -1,6 +1,6 @@
-# Présentations de Communecter
+# Découvrir Communecter
 
-# Présentations
+## Liste de présentations
 - [Communecter sur le site d'Open Atlas](http://open-atlas.org/communecter/)
 - [Liste des fonctionnalités](https://chat.lescommuns.org/group/co_design?msg=N4g5BnZtLCeLj8R9h)
 - [Présentations vidéos](https://wiki.communecter.org/fr/liste-des-visioconf%C3%A9rences.html)
