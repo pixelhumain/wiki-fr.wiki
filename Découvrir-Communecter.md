@@ -1,0 +1,8 @@
+# Présentations de Communecter
+- [Communecter sur le site d'Open Atlas](http://open-atlas.org/communecter/)
+- [Liste des fonctionnalités](https://chat.lescommuns.org/group/co_design?msg=N4g5BnZtLCeLj8R9h)
+- [Présentations vidéos](https://wiki.communecter.org/fr/liste-des-visioconf%C3%A9rences.html)
+- [Pourquoi et comment partager votre connaissance du territoire ?](https://hackmd.io/p/HJEqz8Abz)
+- Nos réponses à certains appels à projets ([en cours d'écriture](https://hackmd.communecter.org/s/ryMwLN-zG#))
+- Diaporama ([en cours d'écriture](https://docs.google.com/presentation/d/1dHu6mYsgIs2e3cGSoB_IMQWKzRamTQZHXBV960WohQA/edit#slide=id.g238bc4833c_0_25))
+- Document texte ([en cours d'écriture](https://docs.google.com/document/d/1Jh8GKXc9OfBcquZQ2Ce7vtEi3B_iflrMUoFCIvTobck/edit))
