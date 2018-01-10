@@ -1,6 +1,7 @@
 ![Logo de Communecter](https://framapic.org/uSICwrUabU1o/4g3pYLzOJ5JU.png)
 
 ### 📗 Guide utilisateur
+* [[Découvrir Communecter]]
 * [[Premiers pas]]
 * [[Les cartes]]
 * [[Evaluer une organisation ou un projet]]
