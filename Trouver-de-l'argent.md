@@ -22,6 +22,6 @@ Le projet Communecter possède un plan de financement social afin d’assurer la
 * Appels à projets
 * Prestation de services auprès de nos partenaires
 * Financement participatif
-* Les cotisations des adhérents à l’association OPEN-­ATLAS
+* Les cotisations des adhérents à l’association Open Atlas
 * Des dons publics et privés défiscalisables
 * Licence de réciprocité : une contribution définie dans le [code social](https://docs.google.com/document/d/1k1XmVgh4e5vKQozFxxEzYBL_0uWISbJCX9m0cZUhvp4) permettra à tous les partenaires d’être rétribué pour sa contribution, ou inversement de rétribuer la plateforme pour son usage
