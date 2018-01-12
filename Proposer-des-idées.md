@@ -1,13 +1,17 @@
 # Proposer des idées
 > À compléter : Comment une idée est retenue ? Quelle priorisation ?
 
-## DDA
-Le DDA permettrait de construire collectivement les nouvelles fonctionnalités de communecter. De mettre en ligne une idée, de discuter sur cette dernière pour faire en sorte qu'elle soit bonne et qu'on la mette dans la roadmap des développeurs.
+## Liste de propositions
+- **[Le salon Améliorations de l'espace coopératif de Communecter](https://www.communecter.org/#communecter.view.coop.room.59f5f87340bb4e03217f0087)** est le lieu où vous pouvez proposer des améliorations.
+- Le label [Enhancement sur github](https://github.com/pixelhumain/co2/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) est également utilisé pour proposer des idées.
 
-Liste des fonctionnalités à ajouter dans le DDA : 
-* Traitement de texte collaboratif où l'on peut commenter des parties de texte bien précise pour mettre des commentaires (framapad a ses fonctionnalités, à voir si l'on peut l'intégrer dans le DDA)
-* Pouvoir alpaguer des communecteurs pour qu'ils donnent leur avis sur l'idée que tu as eu.
+## Propositions spontannées
+> Même si ce n'est pas le contexte idéal pour proposer une idée, il arrive que des propositions se fasse au cours de discussions. En savoir + : [[Discussion]].
 
-# Liste de propositions
+### Général
 * [[Le type LIEU]]
 * [Mettre un cache pour les messages en cours d'écriture](https://www.communecter.org/#page.type.news.id.5a5785ce40bb4e5c1e370f64)
+
+## Espace Coopératif
+* Traitement de texte collaboratif où l'on peut commenter des parties de texte bien précise pour mettre des commentaires (framapad a ses fonctionnalités, à voir si l'on peut l'intégrer dans le DDA)
+* Pouvoir alpaguer des communecteurs pour qu'ils donnent leur avis sur l'idée que tu as eu.
