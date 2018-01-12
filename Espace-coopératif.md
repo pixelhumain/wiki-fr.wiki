@@ -17,11 +17,13 @@ Il est possible de **restreindre l'accès** à vos espaces : définissez des rô
 
 
 # C'est parti !
-![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=611&a=true&file=Capture%2520d%25E2%2580%2599%25C3%25A9cran_2018-01-08_10-38-09.png&t=zqlYmAMnoS7hSv2&scalingup=0)
 
 - 1 - Créer un nouvel espace
 - 2 - Ajouter une proposition
-- 3 - Invitez à voter.
+- 3 - Invitez à voter
+
+![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=611&a=true&file=Capture%2520d%25E2%2580%2599%25C3%25A9cran_2018-01-08_10-38-09.png&t=zqlYmAMnoS7hSv2&scalingup=0)
+
 
 > En partageant l'URL de votre navigateur les personnes pouvant voter arriveront directement sur la proposition.
 
