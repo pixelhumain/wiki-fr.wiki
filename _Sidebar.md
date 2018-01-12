@@ -19,6 +19,7 @@
 * [[Contribuer au code]]
 * [[Trouver de l'argent]]
 * [[Référencer des évènements, lieux ou organisations]]
+* [[Organiser une cartopartie]]
 * [[Faire de la communication]]
 * [[Devenir ambassadeur]]
 
