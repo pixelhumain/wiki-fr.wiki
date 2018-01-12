@@ -1,3 +1,7 @@
+# Liste des channels
+
+> Vous pouvez accéder à la liste complète et actualisée en cliquant sur "Plus de canaux" en bas à gauche des channels auxquels vous participez déjà.
+
 * [Accueil](https://chat.lescommuns.org/channel/co_accueil) : Le chat général pour communecter
 * [API](https://chat.lescommuns.org/channel/co_api_semantique) : Spécialisé dans l'API et l'utilisation de cette dernière
 * [Bus](https://chat.lescommuns.org/channel/co_bus) : Détail du projet de Bus Communecter (AFNIC)
