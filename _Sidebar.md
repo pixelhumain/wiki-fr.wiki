@@ -34,15 +34,5 @@
 * [[Créer une application ou un élément]]
 * [[Documentation de l'API]]
 * [[Interopérabilité]]
-* [[Copédia]]
 * [[Changelog]]
 * [[Configuration des outils à usage interne]]
-
-### En cours de rédaction
-* [[Présentation simplifiée]]
-* [[Discussion]]
-* [[Liste de tous les channels]]
-* [[Comment prendre des décisions]]
-* [[Méthode basée sur l'action]]
-* [[Le type LIEU]]
-* [[Idées]]
