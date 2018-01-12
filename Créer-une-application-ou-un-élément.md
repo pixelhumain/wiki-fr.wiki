@@ -1,5 +1,6 @@
-# Définition
+# Créer une application ou un élément
 
+## Définition
 CO2 est le nom du module correspondant à la 2nd version du module Communecter (www.communecter.org).
 Le module CO2 fait parti du projet PixelHumain, au même titre que d'autres modules développés au sein de PixelHumain ([qu'est qu'un module ?](http://www.yiiframework.com/doc/guide/1.1/en/basics.module)).
 
