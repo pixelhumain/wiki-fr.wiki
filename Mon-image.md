@@ -1,1 +1,0 @@
-![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1109&y=340&a=true&file=1IMAGETEST.jpg&t=oyebCUCiHnstUlG&scalingup=0)
