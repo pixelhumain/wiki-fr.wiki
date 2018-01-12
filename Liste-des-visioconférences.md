@@ -11,7 +11,6 @@ _Traduction anglaise: [List of videoconferences](https://github.com/pixelhumain/
 # Rencontres
 | Date     | Visio                                                                                                 |
 |----------|-------------------------------------------------------------------------------------------------------|
-| 11/01/18 | [UdN - projet Jardinier·e·s du Nous](https://www.youtube.com/watch?v=pvLIDrMbyXw)                     |
 | 14/07/17 | [Rencontre avec l’Assemblée des communs de Lille](https://www.youtube.com/watch?v=KFAazejZLeY)        |
 | 27/07/16 | [Construire un commun](https://www.youtube.com/watch?v=DZUF6Ej7GTI)                                   |
 | 05/07/16 | [Nova Ideo – Open Source](https://www.youtube.com/watch?v=OLyOo1Snm18)                                |
