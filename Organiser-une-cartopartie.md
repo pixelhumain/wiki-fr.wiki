@@ -1,4 +1,4 @@
-# Cartoparties
+# Organiser une cartopartie
 ## Notes de la réunion du 7 juin
 Pour notre première cartopartie nous avons décider de cartographier les restaurateurs de Saint-Louis.
 Voici la liste des données que nous souhaitons récolter et les questions que nous voulons poser aux commerçants :
