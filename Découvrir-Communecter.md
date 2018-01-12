@@ -12,7 +12,7 @@
 ## Quelques définitions
 * **Communecter** : réseau social citoyen qui est le cœur du projet
 * **Pixel Humain** : communauté autour du projet
-* **Comobi** : application Android qui permet d'accéder aux événements de Communecter sur smartphone ([télécharger](https://play.google.com/store/apps/details?id=org.communecter.mobile))
+* **CoMobi** : application Android qui permet d'accéder aux événements de Communecter sur smartphone ([télécharger](https://play.google.com/store/apps/details?id=org.communecter.mobile))
 * **Open Atlas** : association (basée à La Réunion) qui porte juridiquement le projet ([site](http://open-atlas.org/))
 * **Network** : carte thématique basée sur des données présentes dans Communecter
 ([en savoir plus](https://github.com/pixelhumain/communecter/wiki/Network))
