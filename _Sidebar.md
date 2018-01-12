@@ -13,6 +13,7 @@
 * [[Guide du contributeur]]
 * [[Utiliser les outils internes]]
 * [[Tester l'outil]]
+* [[Proposer des idées]]
 * [[Contribuer à la documentation]]
 * [[Traduire la plateforme]]
 * [[Amener de nouveaux contributeurs]]
@@ -27,7 +28,7 @@
 ### 👨‍👧‍👧 Communauté
 * [[Liste des visioconférences]]
 * [[Comment prendre des décisions]]
-* [[Dicussion]]
+* [[Discussion]]
 
 ### 🔧 Documentation technique
 * [[Installer Communecter sur un Raspberry Pi]]
