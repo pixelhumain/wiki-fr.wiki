@@ -10,7 +10,6 @@
 - Document texte ([en cours d'écriture](https://docs.google.com/document/d/1Jh8GKXc9OfBcquZQ2Ce7vtEi3B_iflrMUoFCIvTobck/edit))
 
 ## Quelques définitions
-## Quelques définitions
 * **Communecter** : réseau social citoyen qui est le coeur du projet
 * **Comobi** : applicaton web (pour Android) qui permet d'accéder aux événements de Communecter sur smartphone
 * **Network** : carte thématique basée sur des données présentes dans Communecter
