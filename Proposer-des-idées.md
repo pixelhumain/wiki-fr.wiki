@@ -1,7 +1,7 @@
 # Proposer des idées
 > À compléter : Comment une idée est retenue ? Quelle priorisation ?
 
-## Liste de propositions
+## Partager une idée
 - **[Le salon Améliorations de l'espace coopératif de Communecter](https://www.communecter.org/#communecter.view.coop.room.59f5f87340bb4e03217f0087)** est le lieu où vous pouvez proposer des améliorations.
 - Le [label enhancement sur github](https://github.com/pixelhumain/co2/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) est également utilisé pour proposer des idées.
 
