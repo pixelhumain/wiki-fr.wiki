@@ -22,6 +22,9 @@
 * [[Faire de la communication]]
 * [[Devenir ambassadeur]]
 
+### 👨‍👧‍👧 Communauté
+* [[Liste des visioconférences]]
+
 ### 🔧 Documentation technique
 * [[Installer Communecter sur un Raspberry Pi]]
 * [[Importer des données]]
