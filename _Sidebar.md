@@ -34,6 +34,7 @@
 * [[Créer une application ou un élément]]
 * [[Documentation de l'API]]
 * [[Interopérabilité]]
+* [[Copédia]]
 * [[Changelog]]
 * [[Configuration des outils à usage interne]]
 
