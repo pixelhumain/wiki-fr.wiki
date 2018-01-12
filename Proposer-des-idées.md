@@ -1,5 +1,5 @@
-# Prise de décision
-Comment une idée est retenue ? Quelle priorisation ?
+# Proposer des idées
+> À compléter : Comment une idée est retenue ? Quelle priorisation ?
 
 ## DDA
 Le DDA permettrait de construire collectivement les nouvelles fonctionnalités de communecter. De mettre en ligne une idée, de discuter sur cette dernière pour faire en sorte qu'elle soit bonne et qu'on la mette dans la roadmap des développeurs.
