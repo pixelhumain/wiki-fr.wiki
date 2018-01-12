@@ -10,7 +10,7 @@ Communauté de développeurs : [chat.lescommuns.org/channel/co_dev_open](https:/
 * Tibor (La Réunion)
 * Tango (Nouvelle Calédonie)
 * Raphaël (La Réunion)
-* Clément (USA)
+* Clément (Amérique latine)
 * Thomas (La Réunion)
 
 # Ressources pour débuter
