@@ -21,6 +21,7 @@
 * [[Référencer des évènements, lieux ou organisations]]
 * [[Organiser une cartopartie]]
 * [[Faire de la communication]]
+* [[Contacter d'autres organisations]]
 * [[Devenir ambassadeur]]
 
 ### 👨‍👧‍👧 Communauté
