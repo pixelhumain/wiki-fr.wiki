@@ -25,6 +25,7 @@
 
 ### 👨‍👧‍👧 Communauté
 * [[Liste des visioconférences]]
+* [[Comment prendre des décisions]]
 
 ### 🔧 Documentation technique
 * [[Installer Communecter sur un Raspberry Pi]]
