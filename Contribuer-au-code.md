@@ -19,3 +19,4 @@ Communauté de développeurs : [chat.lescommuns.org/channel/co_dev_open](https:/
 * [[Documentation de l'API]]
 * [Fonctionnement PHP](https://docs.google.com/drawings/d/1nSlaLy6ce7CWxvkXUbwIEYNVTeL6f35qm0CqoBjlvR0/edit?usp=sharing)
 * [Chat des développeurs](https://chat.lescommuns.org/channel/co_dev_open)
+* [Pense-bête de commandes GIT](https://gist.github.com/aquelito/8596717)
