@@ -12,6 +12,9 @@
 * [[Le type LIEU]]
 * [Mettre un cache pour les messages en cours d'écriture](https://www.communecter.org/#page.type.news.id.5a5785ce40bb4e5c1e370f64)
 
+## Cartographie
+* [pouvoir cartographier des friches et des espaces dans communecter, même si ce sont des objets qui sont des surfaces plutôt que des points](https://chat.lescommuns.org/channel/co_scrum?msg=S67oSJbzqFNnP9HtD)
+
 ## Espace Coopératif
 * Traitement de texte collaboratif où l'on peut commenter des parties de texte bien précise pour mettre des commentaires (framapad a ses fonctionnalités, à voir si l'on peut l'intégrer dans le DDA)
 * Pouvoir alpaguer des communecteurs pour qu'ils donnent leur avis sur l'idée que tu as eu.
