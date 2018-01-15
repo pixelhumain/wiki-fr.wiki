@@ -12,6 +12,9 @@
 * [[Le type LIEU]]
 * [Mettre un cache pour les messages en cours d'écriture](https://www.communecter.org/#page.type.news.id.5a5785ce40bb4e5c1e370f64)
 
+## Érgonomie
+* Mettre une image par défaut pour les bannières et photos de profil.
+
 ## Cartographie
 * [pouvoir cartographier des friches et des espaces dans communecter, même si ce sont des objets qui sont des surfaces plutôt que des points](https://chat.lescommuns.org/channel/co_scrum?msg=S67oSJbzqFNnP9HtD)
 
