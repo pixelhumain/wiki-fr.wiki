@@ -14,6 +14,7 @@
 
 ## Érgonomie
 * Mettre une image par défaut pour les bannières et photos de profil.
+* [Rajouter un bouton "éditer" assez visible par exemple pas loin de "édition libre"](https://chat.lescommuns.org/channel/co_amelioration?msg=6qrPSnyx55ZXTzCfB)
 
 ## Cartographie
 * [pouvoir cartographier des friches et des espaces dans communecter, même si ce sont des objets qui sont des surfaces plutôt que des points](https://chat.lescommuns.org/channel/co_scrum?msg=S67oSJbzqFNnP9HtD)
