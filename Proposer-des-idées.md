@@ -1,10 +1,13 @@
 # Proposer des idées
-> À compléter : Comment une idée est retenue ? Quelle priorisation ?
+> À définir : Comment une idée est retenue ? Quelle priorisation ?
 
 ## Partager une idée
 - **[Le salon Améliorations de l'espace coopératif de Communecter](https://www.communecter.org/#communecter.view.coop.room.59f5f87340bb4e03217f0087)** est le lieu où vous pouvez proposer des améliorations.
-- Le [label enhancement sur github](https://github.com/pixelhumain/co2/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) est également utilisé pour proposer des idées.
-- La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelhumain/co2/master/docs/roadmap.org) vous donnera un aperçu des idées qui sont en cours d'intégration dans Communecter.
+- Vous pouvez utiliser le [label enhancement sur github](https://github.com/pixelhumain/co2/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) pour proposer des idées.
+
+## Selection des idées
+- Les idées proposées dans l' [[Espace coopératif]] sont soumises au vote.
+La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelhumain/co2/master/docs/roadmap.org) vous donnera un aperçu des idées qui sont en cours d'intégration dans Communecter.
 
 ## Propositions spontannées
 > Même si ce n'est pas le contexte idéal pour proposer une idée, il arrive que des propositions se fasse au cours de discussions. En savoir + : [[Discussion]].
@@ -13,13 +16,13 @@
 * [[Le type LIEU]]
 * [Mettre un cache pour les messages en cours d'écriture](https://www.communecter.org/#page.type.news.id.5a5785ce40bb4e5c1e370f64)
 
-## Érgonomie
+### Érgonomie
 * Mettre une image par défaut pour les bannières et photos de profil.
 * [Rajouter un bouton "éditer" assez visible par exemple pas loin de "édition libre"](https://chat.lescommuns.org/channel/co_amelioration?msg=6qrPSnyx55ZXTzCfB)
 
-## Cartographie
+### Cartographie
 * [pouvoir cartographier des friches et des espaces dans communecter, même si ce sont des objets qui sont des surfaces plutôt que des points](https://chat.lescommuns.org/channel/co_scrum?msg=S67oSJbzqFNnP9HtD)
 
-## Espace Coopératif
+### Espace Coopératif
 * Traitement de texte collaboratif où l'on peut commenter des parties de texte bien précise pour mettre des commentaires (framapad a ses fonctionnalités, à voir si l'on peut l'intégrer dans le DDA)
 * Pouvoir alpaguer des communecteurs pour qu'ils donnent leur avis sur l'idée que tu as eu.
