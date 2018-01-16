@@ -67,3 +67,4 @@ Un script automatique converti le wiki de Github vers un format interprété par
 
 ## Ressources
 - [Pourquoi la documentation compte ?](https://www.youtube.com/watch?v=2EJGIudYcnM) - Sarah Haïm-Lubczanski - PHP Tour Lyon 2014
+- [Comment écrire une documentation logicielle](https://fr.wikihow.com/%C3%A9crire-une-documentation-logicielle) - WikiHow
