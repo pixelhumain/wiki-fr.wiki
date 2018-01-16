@@ -1,5 +1,5 @@
 # Organiser une visioconférence
-> Une [[Liste des visioconférences]] recense les vidéos de nos anciennes visio.
+> La [[Liste des visioconférences]] recense les vidéos de nos anciennes visio.
 ## Avant
 - Framadate : attention aux décalages horaires
 - Créer doc collaboratif (doc type ci-dessous) pour que chacun puisse mettre les points à aborder
