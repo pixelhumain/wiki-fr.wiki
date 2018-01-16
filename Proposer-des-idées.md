@@ -6,8 +6,8 @@
 - Vous pouvez utiliser le [label enhancement sur github](https://github.com/pixelhumain/co2/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) pour proposer des idées.
 
 ## Selection des idées
-- Les idées proposées dans l' [[Espace coopératif]] sont soumises au vote.
-La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelhumain/co2/master/docs/roadmap.org) vous donnera un aperçu des idées qui sont en cours d'intégration dans Communecter.
+Les idées proposées dans l' [[Espace coopératif]] sont soumises au vote.
+La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelhumain/co2/master/docs/roadmap.org) vous donnera un aperçu des idées retenues.
 
 ## Propositions spontannées
 > Même si ce n'est pas le contexte idéal pour proposer une idée, il arrive que des propositions se fasse au cours de discussions. En savoir + : [[Discussion]].
