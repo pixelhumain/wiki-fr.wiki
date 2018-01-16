@@ -1,6 +1,6 @@
 # Liste des visioconférences
 _Traduction anglaise: [List of videoconferences](https://github.com/pixelhumain/wiki-en/wiki/List-of-videoconferences)_
-> Vous souhaitez [[Organiser une visioconférences]] ?
+> Vous souhaitez [[Organiser une visioconférence]] ?
 
 # Pixel Humain
 | Date     | Visio                                                                                                 |
