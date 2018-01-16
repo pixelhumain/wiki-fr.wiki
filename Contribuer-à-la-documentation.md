@@ -6,7 +6,7 @@
 
 > Documenter ne nécessite aucune compétence technique particulière.
 
-Communauté autour de la documentation : **[communecter.org/#documentationCommunecter](https://www.communecter.org/#documentationCommunecter)**
+Communauté autour de la documentation : **[communecter.org/#documentationCommunecter](https://www.communecter.org/#page.type.organizations.id.59e888b940bb4e1a3c19e0fd)**
 
 ## Lire la documentation
 Deux liens différents permettent d'accéder à la documentation :
@@ -65,10 +65,5 @@ Les images doivent être partagée via [le cloud de communecter](https://cloud.c
 ## Fonctionnement technique
 Un script automatique converti le wiki de Github vers un format interprété par [Gitbook](https://github.com/GitbookIO/gitbook). En savoir + : [[Gitbook - configuration]].
 
-## À faire
-Sujets a documenter :
-* Qui sommes-nous ?
-* Guide utilisateur
-* Foire Aux Questions
-* Installer Communecter chez soi
-* Docker Communecter (https://github.com/pixelhumain/docker)
+## Ressources
+- [Pourquoi la documentation compte ?](https://www.youtube.com/watch?v=2EJGIudYcnM) - Sarah Haïm-Lubczanski - PHP Tour Lyon 2014
