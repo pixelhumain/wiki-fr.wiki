@@ -27,6 +27,7 @@
 
 ### 👨‍👧‍👧 Communauté
 * [[Liste des visioconférences]]
+* [[Organiser une visioconférence]]
 * [[Comment prendre des décisions]]
 * [[Discussion]]
 
