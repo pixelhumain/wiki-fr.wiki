@@ -4,6 +4,7 @@
 ## Partager une idée
 - **[Le salon Améliorations de l'espace coopératif de Communecter](https://www.communecter.org/#communecter.view.coop.room.59f5f87340bb4e03217f0087)** est le lieu où vous pouvez proposer des améliorations.
 - Le [label enhancement sur github](https://github.com/pixelhumain/co2/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) est également utilisé pour proposer des idées.
+- La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelhumain/co2/master/docs/roadmap.org) vous donnera un aperçu des idées qui sont en cours d'intégration dans Communecter.
 
 ## Propositions spontannées
 > Même si ce n'est pas le contexte idéal pour proposer une idée, il arrive que des propositions se fasse au cours de discussions. En savoir + : [[Discussion]].
