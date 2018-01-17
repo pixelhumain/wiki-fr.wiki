@@ -1,3 +1,4 @@
+# Guide du contributeur
 ## Participer à Communecter
 > **C'est grâce à la contribution de chacun (aussi petite soit elle) que nous faisons grandir ce commun tous ensemble 👍.**
 
