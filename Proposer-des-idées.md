@@ -19,6 +19,7 @@ La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelh
 ### Érgonomie
 * Mettre une image par défaut pour les bannières et photos de profil.
 * [Rajouter un bouton "éditer" assez visible par exemple pas loin de "édition libre"](https://chat.lescommuns.org/channel/co_amelioration?msg=6qrPSnyx55ZXTzCfB)
+* Une présentation interactive étape par étape comme [intro.js](http://introjs.com/), [Shepherd](http://github.hubspot.com/shepherd/docs/welcome/) ou [Bootstrap Tour](http://bootstraptour.com/)
 
 ### Cartographie
 * [pouvoir cartographier des friches et des espaces dans communecter, même si ce sont des objets qui sont des surfaces plutôt que des points](https://chat.lescommuns.org/channel/co_scrum?msg=S67oSJbzqFNnP9HtD)
