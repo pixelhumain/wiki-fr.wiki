@@ -1,3 +1,5 @@
+# Faire de la communication
+
 > Quelques exemples de chantier : créer des images, écrire un communiqué de presse ou tout _simplement_ faire une publication percutante sur les réseaux sociaux.
 
 ### Plateformes utilisées
