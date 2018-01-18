@@ -24,8 +24,8 @@ Pour les organisations il faudra au minima le nom, le type (par ex: entreprise),
 #### Remarques
 * Nous vous conseillons d'utiliser LibreOffice
 * Sauvegardez toujours votre fichier en .csv
-* Privilégier les points virgules et les guillemets comme séparateurs
-* Vérifier bien que vous n'avez pas mis de saut à la ligne dans les cellules
+* Privilégier les points virgules et les guillemets comme séparateurs (Enregistrer sous / Éditer les paramètres du filtre)
+* Vérifier bien que vous n'avez pas mis de saut à la ligne dans les cellules (Ctrl-H / Autres options -> Expressions régulières / Rechercher `\n` et Remplacer par un espace / Tout remplacer)
 
 ### Méthode 2 : Fichier json
 1. Choisissez et téléchargez un de ces fichiers selon ce que vous souhaitez importer : organisation, citoyen, évènement, projet
