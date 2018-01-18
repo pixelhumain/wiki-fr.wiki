@@ -1,5 +1,5 @@
-# Get : Récupérer des informations
-
+# Documentation de l'API
+## Get : Récupérer des informations
 Depuis l'API vous avez la possibilité de récupérer différentes informations en provenance de Communecter :
  
 * `[citoyens]` Citoyen
@@ -15,10 +15,9 @@ Depuis l'API vous avez la possibilité de récupérer différentes informations 
 
 Exemple : `/ph/communecter/data/get/type/organizations/`
 
-Pour voir la description du résultat aller dans la rubrique [["Les attributs"|https://github.com/pixelhumain/communecter/wiki/5---Doc-de-l'API#les-attributs]]
+Pour voir la description du résultat aller dans la rubrique "Les attributs".
 
 ## Paramétrer la recherche
-
 Vous avez la possibilité d'ajouter des paramètres pour peaufiner votre recherche : 
 * `[id]` Identifiant
 * `[tags]` Tags
@@ -26,7 +25,6 @@ Vous avez la possibilité d'ajouter des paramètres pour peaufiner votre recherc
 * `[format]` Format
 
 ### Récupérer une entité via son identifiant
-
 `/ph/communecter/data/get/type/(projects || citoyens || organizations || events || news)/id/[id_entity]`
 
 Exemple : `/ph/communecter/data/get/type/organizations/id/57186ed894ef47210d7b242d`
@@ -44,12 +42,10 @@ Exemple :
 
 
 ### Rechercher par Insee
- 
 Si vous connaissez le code Insee de votre commune, vous pouvez faire une recherche via ce code Insee.
 Exemple : `/ph/communecter/data/get/type/organizations/insee/33402`
 
 ## Formats
-
 L'API prend en compte différents formats pour le résultat. Par défaut, c'est le format que propose Communecter.
 Nous prenons aussi en comptes les formats suivant : 
 
