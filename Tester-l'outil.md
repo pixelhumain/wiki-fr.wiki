@@ -1,3 +1,5 @@
+_Traduction anglaise: [Testing the tool](https://github.com/pixelhumain/wiki-en/wiki/Testing-the-tool)_
+
 # Tester l'outil
 ## Introduction
 
