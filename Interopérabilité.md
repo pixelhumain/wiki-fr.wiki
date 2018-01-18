@@ -1,3 +1,5 @@
+_Traduction anglaise: [Interoperability](https://github.com/pixelhumain/wiki-en/wiki/Interoperability)_
+
 # Introduction
 > À fusionner avec [[COSM]] et [[Copédia]].
 
