@@ -1,3 +1,5 @@
+_Traduction anglaise: [The maps](https://github.com/pixelhumain/wiki-en/wiki/The-maps)_
+
 # Utilisation des cartes
 ## Sur Communecter
 
