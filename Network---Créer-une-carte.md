@@ -1,3 +1,4 @@
+# Créer une carte
 ## Présentation
 Un network est une carte exploitant la base de donnée de Communecter. Il permet d'afficher tous les points correspondant à un tag (par exemple : #AMAP, #Culture, #Energie, ...) sur un périmètre défini.
 
