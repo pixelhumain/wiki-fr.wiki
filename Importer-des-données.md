@@ -1,36 +1,37 @@
-# Présentation
+# Importer des données
+## Présentation
 Le module d'importation de données permet de créer des dizaines d'éléments (organisation, évènement, ...) de manière automatisée. C'est un outil efficace si vous avez, par exemple, un listing d'associations que vous souhaitez référencer dans Communecter.
 > Pour effectuer toutes ces actions il vous faudra le statut d'Admin Public. Demandez le sur [le canal #co_dev_open du chat](https://chat.lescommuns.org/channel/co_dev_open).
 
-# Résumé
+## Résumé
 1. Télécharger le [fichier type](https://cloud.communecter.org/index.php/s/jDlap5Qx7grdZdn)
 1. Remplir et sauvegarder votre tableau
 1. Utilisez le [convertisseur](https://www.communecter.org/#adminpublic.createfile) pour obtenir votre json
 2. Laissez vous guider :smile:
 
-# Méthodologie détaillée
-## 1 - Agréger les données
+## Méthodologie détaillée
+### 1 - Agréger les données
 La première étape consiste à organiser les données en votre possession (par exemple la liste des associations de votre commune) pour qu'elles soient interprétables par le module d'import.
 
 Pour cela, vous pouvez les mettres dans un tableau ou remplir un fichier json. Dans tous les cas on ne peut importer qu'un seul type d'élément à la fois (Organisations, Citoyens, Événements, ou Projets).
 
 Pour les organisations il faudra au minima le nom, le type (par ex: entreprise), la ville, le code postal et le pays de chacune des organisations.
 
-### Méthode 1 : Tableau
+#### Méthode 1 : Tableau
 1. Choisissez et téléchargez un de ces fichiers selon ce que vous souhaitez importer : [organisation](https://cloud.communecter.org/index.php/s/jDlap5Qx7grdZdn/download), citoyen, évènement, projet
 1. Remplissez le tableau : une ligne = un élément
 2. Sauvegarder
 
-#### Remarques
+##### Remarques
 * Nous vous conseillons d'utiliser LibreOffice
 * Sauvegardez toujours votre fichier en .csv
 * Privilégier les points virgules et les guillemets comme séparateurs (Enregistrer sous / Éditer les paramètres du filtre)
 * Vérifier bien que vous n'avez pas mis de saut de ligne dans les cellules (Ctrl-H / Autres options -> Expressions régulières / Rechercher `\n` et Remplacer par un espace / Tout remplacer)
 
-### Méthode 2 : Fichier json
+#### Méthode 2 : Fichier json
 1. Choisissez et téléchargez un de ces fichiers selon ce que vous souhaitez importer : organisation, citoyen, évènement, projet
 
-## 2 - Convertir
+### 2 - Convertir
 1. Accédez à l'interface "Admin Public" de Communecter en haut à droite.
 ![](/uploads/upload_8bc0090d564ed1ed1a99c3cb08295361.png)
 2. Cliquez sur "Convertisseur"
@@ -45,7 +46,7 @@ Pour les organisations il faudra au minima le nom, le type (par ex: entreprise),
 ![](/uploads/upload_509211d4e624370cc7c0161b61bd7ddb.png)
 6. Cliquez sur "Étape suivante"
 
-### Remarques
+#### Remarques
 Pour les fichiers JSON, le champ "Path to Elements" indique où se trouve la données pertinentes.
 
 Pour le code JSON suivant, la donnée pertinente se trouve dans le tableau "features". Dans ce cas de figure, il faut donc mettre "features" dans le champ "Path to Element".
@@ -67,7 +68,7 @@ Pour le code JSON suivant, la donnée pertinente se trouve dans le tableau "feat
 }
 ```
 
-## 3 - Création du mapping
+### 3 - Création du mapping
 _Dans cette étape, on va réaliser ce qu'on appelle un mapping. C'est à dire renseigné à quel champ de l'[onthologie PH](#ontologie) correspond tel ou tel champ des données du fichier source._
 
 1. Dans la colonne de gauche (Source) : sélectionnez toutes les branches du fichier source.
@@ -77,7 +78,7 @@ Avant de pouvoir passer à l'étape suivante, il est impératif de :
 * faire au moins une assignation dans le mapping
 * avoir renseigné la `key` dans le champ adéquat
 
-### Champs obligatoires selon le type d'élément
+#### Champs obligatoires selon le type d'élément
 
 | Organisations |  Citoyens |  Évènements |   Projets   |
 |:-------------:|:---------:|:-----------:|:-----------:|
@@ -90,17 +91,17 @@ Avant de pouvoir passer à l'étape suivante, il est impératif de :
 _*NGO = Association , Group  = groupe informel , LocalBusiness = Entreprise , GovernmentOrganization = Service public_
 
 
-### Remarques
+#### Remarques
 * On ajoute une ligne simplement en cliquant sur la bouton "Ajouter" dans la troisième colonne.
 * On supprime une ligne en cliquant sur la croix rouge qui apparaît dans la troisième colonne lors d'un ajout de ligne.
 * On peut à tout moment sauvegarder le mapping actuel en cliquant sur le bouton "Save Mapping". (si lors de l'étape 1, on avait sélectionné un mapping enregistré, les boutons "Update Mapping" et "Delete Mapping" apparaissent. Bouton qui permettent respectivement de modifier ou de supprimer un mapping existant).
 * Si on clique sur le bouton étape précédente, le mapping reste enregistré jusqu'au nouveau rafraîchissement de la page.
 * La checkbox `Test` permet de tester la conversion et donc de visualiser les données qui sont bien converties ainsi que les données qui sont rejetée avec le message d'erreur qui décrit le pourquoi du rejet.
 
-## 4 - Injecter des données 
+### 4 - Injecter des données 
 Le module d'import permet d'injecter par la suite ses données (préalablement convertie au format PH grâce aux convertisseur de données du module d'import) dans communecter. Seul le format JSON est autorisé.
 
-### Remarques
+#### Remarques
 * Une organisation ne doit apparaître qu'une seule fois dans le fichier
 * Avant de mettre un organisme, vérifier qu'il n'existe pas sur communecter.org
 * NE pas mettre formations/projets/ qui peuvent être regroupés dans une seule organisation.
@@ -116,7 +117,7 @@ Le module d'import permet d'injecter par la suite ses données (préalablement c
     * Email du contact
 
 
-### Informations obligatoires et optionnelles
+#### Informations obligatoires et optionnelles
 |     Obligatoire    |         Optionnel        |
 |:------------------:|:------------------------:|
 | Nom de l'organisme |       Téléphones         |
@@ -136,15 +137,15 @@ Le module d'import permet d'injecter par la suite ses données (préalablement c
 *** Si plusieurs tags, mettre un seul tags par colonne_
 
 
-# Annexes
-## Les Types
-### Organisations
+## Annexes
+### Les Types
+#### Organisations
 * NGO = Association
 * Group = Groupe informel
 * LocalBusiness = Entreprise
 * GovernmentOrganization = Service public
 
-## Format des adresses
+### Format des adresses
 Pour une adresse en France, Communecter va vérifier l'existance de l'adresse dans l'ordre suivant : [DataGouv](https://adresse.data.gouv.fr/), [Nominatim](https://nominatim.openstreetmap.org/), puis [Googlemaps](https://maps.google.fr).
 
 Si avec la combinaison rue+CP+Ville+Pays, l'adresse ne donne pas de résultat via les 3 géocodeur, on refait une recherche avec seulement CP+Ville+Pays, si toujours pas de résultat l'import remonte une erreur.
@@ -261,7 +262,7 @@ Cette liste est aujourd'hui définie par les développeurs.
 }
 ```
 
-## Codes erreur
+### Codes erreur
 ```php
 "001" => "L'entité n'a pas de nom",
 	// Partie concernant l'adresse
