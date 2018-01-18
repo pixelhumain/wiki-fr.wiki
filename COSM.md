@@ -1,3 +1,5 @@
+_Traduction anglaise: [COSM](https://github.com/pixelhumain/wiki-en/wiki/COSM)_
+
 ## Contribuez à OSM 
 
 COSM a pour but donner à l'utilisateur une meilleur visibilité des éléments OSM d'un territoire, de pouvoir contribuez a enrichir les tags OSM d'un OSM. 
