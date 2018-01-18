@@ -286,8 +286,8 @@ Par défaut si on ne met pas de paramsFiltres , les tags dans un même block agi
 * `tags` : ...
 
 ### `add`
-#### `organization`
-#### `person`
+Permet aux utilisateur·ice·s d'ajouter des éléments directement par la carte (bouton `+` en bas à gauche). Valeurs possibles : `event` et/ou `organization`.
+
 ### `result`
 #### `displayImage`
 #### `displayType`
