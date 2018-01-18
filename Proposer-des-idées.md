@@ -12,9 +12,10 @@ La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelh
 ## Propositions spontannées
 > Même si ce n'est pas le contexte idéal pour proposer une idée, il arrive que des propositions se fasse au cours de discussions. En savoir + : [[Discussion]].
 
-### Général
+### Fonctionnalités
 * [[Le type LIEU]]
 * [Mettre un cache pour les messages en cours d'écriture](https://www.communecter.org/#page.type.news.id.5a5785ce40bb4e5c1e370f64)
+* Pouvoir proposer des modifications d'un élément
 
 ### Érgonomie
 * Mettre une image par défaut pour les bannières et photos de profil.
