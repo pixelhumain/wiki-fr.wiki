@@ -1,3 +1,5 @@
+_Traduction anglaise: [Contribute to the documentation](https://github.com/pixelhumain/wiki-en/wiki/Contribute-to-the-documentation)_
+
 # Contribuer à la documentation
 ## Introduction
 
