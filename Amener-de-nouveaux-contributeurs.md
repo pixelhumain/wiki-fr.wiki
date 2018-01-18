@@ -1,3 +1,5 @@
+_Traduction anglaise: [Bringing new contributors](https://github.com/pixelhumain/wiki-en/wiki/Bringing-new-contributors)_
+
 *Page parente : [[Rôles]]*
 
 * [Liste des créateurices de lien](https://github.com/pixelhumain/co2/wiki/créateurice-de-liens#liste-des-créateurice-de-liens)
