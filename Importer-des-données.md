@@ -1,3 +1,5 @@
+_Traduction anglaise: [Importing data](https://github.com/pixelhumain/wiki-en/wiki/Importing-data)_
+
 # Importer des données
 ## Présentation
 Le module d'importation de données permet de créer des dizaines d'éléments (organisation, évènement, ...) de manière automatisée. C'est un outil efficace si vous avez, par exemple, un listing d'associations que vous souhaitez référencer dans Communecter.
