@@ -1,3 +1,5 @@
+_Traduction anglaise: [Become an ambassador](https://github.com/pixelhumain/wiki-en/wiki/Become-an-ambassador)_
+
 # Introduction
 **L'ambassadeur sensibilise les personnes de son territoire à l'utilisation de Communecter.**
 
