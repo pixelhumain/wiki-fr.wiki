@@ -1,6 +1,7 @@
 # Découvrir Communecter
 
 ## Liste de présentations
+- [Introduction à Communecter en 4 images](https://framaslides.org/share/5a575dc2f26550.93105445)
 - [Communecter sur le site d'Open Atlas](http://open-atlas.org/communecter/)
 - [Liste des fonctionnalités](https://chat.lescommuns.org/group/co_design?msg=N4g5BnZtLCeLj8R9h)
 - [Présentations vidéos](https://wiki.communecter.org/fr/liste-des-visioconf%C3%A9rences.html)
