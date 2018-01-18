@@ -8,7 +8,10 @@
 3. Suivez les personnes et organisations que vous aimez
 4. Rejoignez les organisations dont vous faites partie, demandez à en être administrateur si vous y êtes impliqué
 
-## Aller plus loin
+## Liens utiles pour débuter
+[Communecter pour les nuls](https://www.communecter.org/#page.type.organizations.id.59bac8e940bb4e7872da291a) est LA page que vous devriez suivre. Nous y publions des astuces et des tutos bien pratique.
+
+## Aller plus loin (faire venir sa communauté)
 Communecter vous sera particulièrerement utile si votre écosystème y est présent. La communauté dans laquelle vous êtes impliquée n'est pas encore sur Communecter ? Voici une proposition de plan d'action : 
 
 1. Créez et compléter le profil de votre groupe
@@ -16,6 +19,3 @@ Communecter vous sera particulièrerement utile si votre écosystème y est pré
 3. Commencez à référencer vos projets et/ou évènements à venir si vous en avez
 4. Postez un petit message d'arrivée sur le Live 😃
 4. Expérimentez le [[Chat de discussions]] et l' [[Espace coopératif]]
-
-## Liens utiles pour débuter
-[Communecter pour les nuls](https://www.communecter.org/#page.type.organizations.id.59bac8e940bb4e7872da291a) est LA page que vous devriez suivre. Nous y publions des astuces et des tutos bien pratique.
