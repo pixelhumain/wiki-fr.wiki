@@ -1,3 +1,5 @@
+_Traduction anglaise: [Home](https://github.com/pixelhumain/wiki-en/wiki)_
+
 # Accueil
 > **Construisons en commun le futur de nos territoires.**
 
