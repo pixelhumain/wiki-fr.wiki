@@ -1,3 +1,5 @@
+_Traduction anglaise: [Translate the platform](https://github.com/pixelhumain/wiki-en/wiki/Translate-the-platform)_
+
 # Traduire la plateforme
 
 ## Introduction
