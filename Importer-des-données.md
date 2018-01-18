@@ -134,7 +134,7 @@ Le module d'import permet d'injecter par la suite ses données (préalablement c
 
 ** NGO, Group, LocalBusiness ou GovernmentOrganization (Voir l'annexe pour la concordance)
 
-*** Si plusieurs tags, mettre un seul tags par colonne_
+*** Si plusieurs tags, mettre un seul tags par colonne
 
 
 ## Annexes
