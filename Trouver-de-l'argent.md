@@ -1,3 +1,5 @@
+_Traduction anglaise: [Find money](https://github.com/pixelhumain/wiki-en/wiki/Find-money)_
+
 # Trouver de l'argent
 ## Introduction
 Aujourd'hui, Communecter n'est pas maintenable exclusivement par une équipe bénévole. Pour pouvoir continuer à améliorer la plateforme nous surveillons les appels à projets et proposons divers partenariats.
