@@ -1,3 +1,5 @@
+_Traduction anglaise: [References of events, places or organizations](https://github.com/pixelhumain/wiki-en/wiki/References-of-events%2C-places-or-organizations)_
+
 # Présentation
 
 > Référencer permet d'œuvrer pour la libre diffusion de la connaissance de nos territoires. Remerciez-vous 👍 
