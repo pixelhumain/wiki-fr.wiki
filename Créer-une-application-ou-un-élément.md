@@ -1,3 +1,5 @@
+_Traduction anglaise: [Create an application or item](https://github.com/pixelhumain/wiki-en/wiki/Create-an-application-or-item)_
+
 # Créer une application ou un élément
 
 ## Définition
