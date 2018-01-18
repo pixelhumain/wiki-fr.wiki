@@ -1,3 +1,5 @@
+_Traduction anglaise: [Contributing to the code](https://github.com/pixelhumain/wiki-en/wiki/Contributing-to-the-code)_
+
 # Introduction
 
 N'ayez pas peur ! Le code est écrit de manière accessible afin que vous puissiez y contribuer facilement.
