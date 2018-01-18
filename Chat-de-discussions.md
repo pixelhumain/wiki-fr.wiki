@@ -1,3 +1,5 @@
+# Chat de discussions
+## Présentation
 Le chat permet de discuter entre membres d'une même communauté, d'échanger des fichiers et même de faire des visioconférences. Il est accessible en cliquant sur l’icône en haut à droite.
 
 > L'accès au chat peut également se faire via [chat.communecter.org](https://chat.communecter.org/).
