@@ -1,3 +1,5 @@
+_Traduction anglaise: [Copedia](https://github.com/pixelhumain/wiki-en/wiki/Copedia)_
+
 # Une autre façon de voir Wikipédia ... 
 
 Accessible depuis l'url suivante : /co2/#interoperability.copedia
