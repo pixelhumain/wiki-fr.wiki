@@ -1,5 +1,13 @@
 # Utilisation des cartes
-> Pour la création de carte, [voir la page Network](https://github.com/pixelhumain/communecter/wiki/Network)
+## Sur Communecter
+
+Toutes les informations affichée dans Communecter peuvent être affichées sous forme de carte grâce au bouton bleu en haut à droite.
+
+### Exemples
+![](https://i.imgur.com/jF1R4Zn.png)
+
+## Sur une carte extérieure
+> Pour créer une carte et l'intégrer sur votre site, voir la page [[Network - Créer une carte]].
 
 ### Découverte de l’interface de navigation
 *En vidéo : https://youtu.be/XcuYgWg5zj0*
