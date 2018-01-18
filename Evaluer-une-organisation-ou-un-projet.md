@@ -1,3 +1,6 @@
+_Traduction anglaise: [Evaluate an organization or project](https://github.com/pixelhumain/wiki-en/wiki/Evaluate-an-organization-or-project)_
+
+
 # Évaluer une organisation ou un projet
 ## Présentation
 Ces formulaires (accessibles sur **Nos valeurs**) permettent de donner un aperçu de la gestion et de la vie de votre organisation.
