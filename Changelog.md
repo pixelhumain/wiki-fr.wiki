@@ -1,3 +1,5 @@
+_Traduction anglaise: [Changelog](https://github.com/pixelhumain/wiki-en/wiki/Changelog)_
+
 Ce document présente les changements notables pour chacune des versions de Communecter.
 
 > Le format est basé sur [Tenez un Changelog](http://keepachangelog.com/fr)
