@@ -1,6 +1,6 @@
 # Évaluer une organisation ou un projet
 ## Présentation
-Ces formulaires (accessibles sur **Nos valeurs**) permettent de donner un aperçu de l'organisation, la gestion et la vie de votre organisation.
+Ces formulaires (accessibles sur **Nos valeurs**) permettent de donner un aperçu de la gestion et de la vie de votre organisation.
 
 > **Si la fiche est en Open Édition tout le monde peut procéder à l'évaluation.**
 
