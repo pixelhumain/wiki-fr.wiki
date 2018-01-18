@@ -1,3 +1,5 @@
+_Traduction anglaise: [Documentation of the API](https://github.com/pixelhumain/wiki-en/wiki/Documentation-of-the-API)_
+
 # Documentation de l'API
 ## Get : Récupérer des informations
 Depuis l'API vous avez la possibilité de récupérer différentes informations en provenance de Communecter :
