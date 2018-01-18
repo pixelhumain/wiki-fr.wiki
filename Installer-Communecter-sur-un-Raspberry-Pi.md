@@ -1,3 +1,5 @@
+_Traduction anglaise: [Installing Communecter on a Raspberry Pi](https://github.com/pixelhumain/wiki-en/wiki/Installing-Communecter-on-a-Raspberry-Pi)_
+
 > Une instance de Communecter installée sur une Raspberry Pi
 
 ### Features
