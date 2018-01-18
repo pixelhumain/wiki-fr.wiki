@@ -1,3 +1,5 @@
+_Traduction anglaise: [Contributor's Guide](https://github.com/pixelhumain/wiki-en/wiki/Contributor's-Guide)_
+
 # Guide du contributeur
 ## Participer à Communecter
 > **C'est grâce à la contribution de chacun (aussi petite soit elle) que nous faisons grandir ce commun tous ensemble 👍.**
