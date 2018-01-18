@@ -1,3 +1,5 @@
+_Traduction anglaise: [Network Create a Map](https://github.com/pixelhumain/wiki-en/wiki/Network---Create-a-Map)_
+
 # Créer une carte
 ## Présentation
 Un network est une carte exploitant la base de donnée de Communecter. Il permet d'afficher tous les points correspondant à un tag (par exemple : #AMAP, #Culture, #Energie, ...) sur un périmètre défini.
