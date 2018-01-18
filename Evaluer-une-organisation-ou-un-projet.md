@@ -6,13 +6,15 @@ Ces formulaires (accessibles sur **Nos valeurs**) permettent de donner un aperç
 
 ![](https://framapic.org/8PA59dREdVi1/w9ItSruQ48Y4.png)
 
-## Communs
-![](https://framapic.org/1ILPQcv2QKbr/iiZzdJZPv8T2.png)
+## Évaluer votre organisation comme un bien commun
+![](https://framapic.org/aBMaENqTCFLx/UJgzVz8l64Qm.png)
 
-Définir une organisation comme un commun signifie qu'elle gère une ou plusieurs ressources de manière ouverte et transparente sans se l'approprier.
+Définir une organisation comme un commun signifie qu'elle gère une ou plusieurs ressources de manière ouverte et transparente sans se l'approprier. [En savoir +](https://fr.wikipedia.org/wiki/Bien_commun).
 > Si vous n'êtes pas sûr que votre organisation soit un commun, ou que vous ne connaissez pas ce terme, ce formulaire vous permettra d'appliquer facilement ce concept à votre groupe.
 
 ## Libre
-Vous êtes libre de mettre en avant n'importe quel aspect de votre organisation.
+Ce formulaire vous permet de mettre en avant n'importe quel aspect de votre organisation.
 
-![](https://i.imgur.com/lP9LQ0E.png)
+> Vous pouvez supprimer les rubriques par défaut et en créer autant que vous voulez.
+
+![](https://framapic.org/ljNDdUTDaF6v/tlv8vDqhnBDn.png)
