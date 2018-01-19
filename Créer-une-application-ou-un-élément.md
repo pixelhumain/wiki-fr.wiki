@@ -1,6 +1,5 @@
-_Traduction anglaise: [Create an application or item](https://github.com/pixelhumain/wiki-en/wiki/Create-an-application-or-item)_
-
 # Créer une application ou un élément
+_Traduction anglaise: [Create an application or item](https://github.com/pixelhumain/wiki-en/wiki/Create-an-application-or-item)_
 
 ## Définition
 CO2 est le nom du module correspondant à la 2nd version du module Communecter (www.communecter.org).
