@@ -1,6 +1,6 @@
+# Chat de discussions
 _Traduction anglaise: [Chat discussions](https://github.com/pixelhumain/wiki-en/wiki/Chat-discussions)_
 
-# Chat de discussions
 ## Présentation
 Le chat permet de discuter entre membres d'une même communauté, d'échanger des fichiers et même de faire des visioconférences. Il est accessible en cliquant sur l’icône en haut à droite.
 
