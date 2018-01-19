@@ -1,6 +1,6 @@
+# Contribuer à la documentation
 _Traduction anglaise: [Contribute to the documentation](https://github.com/pixelhumain/wiki-en/wiki/Contribute-to-the-documentation)_
 
-# Contribuer à la documentation
 ## Introduction
 
 **La documentation est un pilier essentiel de tout projet open source. En contribuant vous permettez de rendre la plateforme plus facile d'accès. Merci à vous 👍.**
