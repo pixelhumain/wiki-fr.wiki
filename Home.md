@@ -1,6 +1,6 @@
-_Traduction anglaise: [Home](https://github.com/pixelhumain/wiki-en/wiki)_
-
 # Accueil
+
+_Traduction anglaise: [Home](https://github.com/pixelhumain/wiki-en/wiki)_
 > **Construisons en commun le futur de nos territoires.**
 
 ## [Communecter](https://www.communecter.org) est un réseau sociétal libre
