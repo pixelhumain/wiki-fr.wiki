@@ -1,6 +1,5 @@
-_Traduction anglaise: [Use internal tools](https://github.com/pixelhumain/wiki-en/wiki/Use-internal-tools)_
-
 # Utiliser les outils internes
+_Traduction anglaise: [Use internal tools](https://github.com/pixelhumain/wiki-en/wiki/Use-internal-tools)_
 
 **[[Rocket.Chat]]** -
 _[chat.communecter.org](https://chat.communecter.org)_ - Pour discuter et s'organiser
