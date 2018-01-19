@@ -1,6 +1,5 @@
-_Traduction anglaise: [Translate the platform](https://github.com/pixelhumain/wiki-en/wiki/Translate-the-platform)_
-
 # Traduire la plateforme
+_Traduction anglaise: [Translate the platform](https://github.com/pixelhumain/wiki-en/wiki/Translate-the-platform)_
 
 ## Introduction
 Bienvenue dans l'espace de traduction de Communecter. La finalité de cette page est de rendre la plateforme accessible dans différentes langues.
