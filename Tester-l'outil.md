@@ -1,8 +1,7 @@
+# Tester l'outil
 _Traduction anglaise: [Testing the tool](https://github.com/pixelhumain/wiki-en/wiki/Testing-the-tool)_
 
-# Tester l'outil
 ## Introduction
-
 > **Rapporter un bug est une manière simple et efficace de faire avancer ce bien commun 👍 .**
 
 Lorsque les développeurs modifient le code de Communecter ils ne l'ajoutent pas à communecter.org directement mais passe par une étape de test à laquelle n'importe quel utilisateur peut participer.
