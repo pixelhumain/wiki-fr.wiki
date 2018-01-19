@@ -1,6 +1,6 @@
+# Utilisation des cartes
 _Traduction anglaise: [The maps](https://github.com/pixelhumain/wiki-en/wiki/The-maps)_
 
-# Utilisation des cartes
 ## Sur Communecter
 
 Toutes les informations affichée dans Communecter peuvent être affichées sous forme de carte grâce au bouton bleu en haut à droite.
