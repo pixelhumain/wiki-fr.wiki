@@ -1,6 +1,6 @@
+# Espace coopératif
 _Traduction anglaise: [Cooperative space](https://github.com/pixelhumain/wiki-en/wiki/Cooperative-space)_
 
-# Espace coopératif
 ## A quoi ça sert ?
 > **L'espace coopératif peut être considéré comme un outil de gestion de projet collaboratif, permettant de mettre en place une forme de gouvernance transparente et horizontale.**
 
