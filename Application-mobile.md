@@ -1,6 +1,6 @@
+# Application mobile
 _Traduction anglaise: [Mobile app](https://github.com/pixelhumain/wiki-en/wiki/Mobile-app)_
 
-# Application mobile
 ## Android
 Application actuellement disponible en version d'essai sur le Play Store : https://play.google.com/store/apps/details?id=org.communecter.mobile
 
