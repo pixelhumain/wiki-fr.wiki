@@ -1,5 +1,5 @@
-_Traduction anglaise: [First step](https://github.com/pixelhumain/wiki-en/wiki/First-step)_
 # Premiers pas
+_Traduction anglaise: [First step](https://github.com/pixelhumain/wiki-en/wiki/First-step)_
 
 > Vous ne connaissez pas du tout Communecter ? Nous vous invitons à regarder la [vidéo de présentation](https://vimeo.com/133636468) ou lire [la présentation du projet sur openatlas.co](http://open-atlas.org/communecter/) :).
 
