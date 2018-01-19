@@ -13,7 +13,7 @@
 * [[Guide du contributeur]]
 * [[Utiliser les outils internes]]
 * [[Tester l'outil]]
-* [[Proposer des idées]]
+* [[Proposer des améliorations]]
 * [[Contribuer à la documentation]]
 * [[Traduire la plateforme]]
 * [[Amener de nouveaux contributeurs]]
