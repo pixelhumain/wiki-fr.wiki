@@ -1,4 +1,4 @@
-# Proposer des idées
+# Proposer des améliorations
 > À définir : Comment une idée est retenue ? Quelle priorisation ?
 
 ## Partager une idée
