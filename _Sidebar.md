@@ -1,6 +1,6 @@
 ![Logo de Communecter](https://framapic.org/uSICwrUabU1o/4g3pYLzOJ5JU.png)
 
-### 📗 Guide utilisateur
+### 📗   Guide utilisateur
 * [[Découvrir Communecter]]
 * [[Premiers pas]]
 * [[Les cartes]]
@@ -9,7 +9,7 @@
 * [[Chat de discussions]]
 * [[Application mobile]]
 
-### 🙋 Participer au projet
+### 🙋   Participer au projet
 * [[Guide du contributeur]]
 * [[Utiliser les outils internes]]
 * [[Tester l'outil]]
@@ -25,13 +25,13 @@
 * [[Contacter d'autres organisations]]
 * [[Devenir ambassadeur]]
 
-### 👨‍👧‍👧 Communauté
+### 👨‍👧‍👧   Communauté
 * [[Liste des visioconférences]]
 * [[Organiser une visioconférence]]
 * [[Comment prendre des décisions]]
 * [[Discussion]]
 
-### 🔧 Documentation technique
+### 🔧   Documentation technique
 * [[Installer Communecter sur un Raspberry Pi]]
 * [[Importer des données]]
 * [[Network - Créer une carte]]
