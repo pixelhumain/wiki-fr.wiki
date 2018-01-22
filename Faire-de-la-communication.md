@@ -12,4 +12,5 @@ _Traduction anglaise: [Communicate the project](https://github.com/pixelhumain/w
 * [Vimeo](https://vimeo.com/user20626453)
 
 ### Ressources
-Communication spéciale évènement : https://framaslides.org/share/59ca4fb47906b0.73386068
+* Communication spéciale évènement : https://framaslides.org/share/59ca4fb47906b0.73386068
+* Screenshots du site : https://cloud.communecter.org/index.php/s/cu9MKHDuE9sogeU
