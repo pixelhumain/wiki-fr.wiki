@@ -13,9 +13,9 @@ Depuis l'API vous avez la possibilité de récupérer différentes informations 
 
 ## Récupérer toutes les entités
 
-`/ph/communecter/data/get/type/[projects || citoyens || organizations || events || needs || news]`
+`/api/[project || person || organization || event || need || news]/get/`
 
-Exemple : `/ph/communecter/data/get/type/organizations/`
+Exemple : `/api/organization/get/`
 
 Pour voir la description du résultat aller dans la rubrique "Les attributs".
 
