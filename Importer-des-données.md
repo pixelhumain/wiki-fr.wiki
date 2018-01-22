@@ -35,17 +35,17 @@ Pour les organisations il faudra au minima le nom, le type (par ex: entreprise),
 
 ### 2 - Convertir
 1. Accédez à l'interface "Admin Public" de Communecter en haut à droite.
-![](/uploads/upload_8bc0090d564ed1ed1a99c3cb08295361.png)
+![](https://hackmd.communecter.org/uploads/upload_8bc0090d564ed1ed1a99c3cb08295361.png)
 2. Cliquez sur "Convertisseur"
 3. Choisissez le type d'*élément* que vous souhaitez importer
-![](/uploads/upload_5150ab8b2ad4e86c20d639d4ca636a27.png)
+![](https://hackmd.communecter.org/uploads/upload_5150ab8b2ad4e86c20d639d4ca636a27.png)
 4. Choisissez la *source*
-![](/uploads/upload_67f7ec3519798fa358365f0533b8c135.png)
+![](https://hackmd.communecter.org/uploads/upload_67f7ec3519798fa358365f0533b8c135.png)
 * `URL` : lien vers un fichier JSON disponible en ligne
 * `FILE` : fichier CSV ou JSON présent sur votre ordinateur
 > 5. [OPTIONNEL] Choisissez le bon *lien* (le mapping)
 > _Utile si le fichier est déjà formaté convenablement avec les colonnes dans le bon ordre, correspondant aux types d'éléments présents dans le fichier._
-![](/uploads/upload_509211d4e624370cc7c0161b61bd7ddb.png)
+![](https://hackmd.communecter.org/uploads/upload_509211d4e624370cc7c0161b61bd7ddb.png)
 6. Cliquez sur "Étape suivante"
 
 #### Remarques
