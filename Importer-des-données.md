@@ -44,7 +44,7 @@ Pour les organisations il faudra au minima le nom, le type (par ex: entreprise),
 * `URL` : lien vers un fichier JSON disponible en ligne
 * `FILE` : fichier CSV ou JSON présent sur votre ordinateur
 5. [OPTIONNEL] Choisissez le bon *lien* (le mapping)
-> _Utile si le fichier est déjà formaté convenablement avec les colonnes dans le bon ordre, correspondant aux types d'éléments présents dans le fichier._
+_Utile si le fichier est déjà formaté convenablement avec les colonnes dans le bon ordre, correspondant aux types d'éléments présents dans le fichier._
 ![](https://hackmd.communecter.org/uploads/upload_509211d4e624370cc7c0161b61bd7ddb.png)
 6. Cliquez sur "Étape suivante"
 
