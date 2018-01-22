@@ -23,6 +23,7 @@ Pour commencer, le plus simple est de copier une configuration existante puis de
 
 ## Créer une carte personnalisée
 > Nouveau : il sera bientôt possible de générer une carte via un simple formulaire directement depuis l'interface de Communecter.
+
 1. Copiez l'exemple de configuration ci-dessous dans un nouveau Gist : http://gist.github.com/
 1. Cliquez sur Raw (en haut à droite de votre code)
 1. Ouvrez un nouvel onglet pour ouvrir l'URL suivante : `https://www.communecter.org/network/default/index?src=LienDuRAW`
