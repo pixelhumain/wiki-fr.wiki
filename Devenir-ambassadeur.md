@@ -2,7 +2,14 @@
 _Traduction anglaise: [Become an ambassador](https://github.com/pixelhumain/wiki-en/wiki/Become-an-ambassador)_
 
 ## Introduction
-**L'ambassadeur sensibilise les personnes de son territoire à l'utilisation de Communecter.**
+> Le canal des ambassadeur·ice·s est sur le chat des communs : **[co_ambassadeurs](https://chat.lescommuns.org/channel/co_ambassadeurs)**
+
+Les ambassadeur·ice·s locaux développent l'usage de Communecter sur leur territoire. Quelques exemples d'actions :
+- Faire une présentation de l'outil : 
+  - dans une association
+  - à des élu·e·s
+- Représenter Communecter lors d'un évènement (festival, salon, ...)
+- [[Organiser une cartopartie]]
 
 ## Mail type
 Voici quelques exemples de messages à envoyer pour faire connaître le projet.
