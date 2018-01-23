@@ -1,4 +1,5 @@
 # Découvrir Communecter
+_Traduction anglaise: [Discover Communecter](https://github.com/pixelhumain/wiki-en/wiki/Discover-Communecter)_
 
 ## Liste de présentations
 - [Introduction à Communecter en 4 images](https://framaslides.org/share/5a575dc2f26550.93105445)
