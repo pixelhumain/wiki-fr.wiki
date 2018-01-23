@@ -21,7 +21,7 @@ Les développeurs peuvent aussi créer de nouvelles applications à volonté.
 Il convient bien évidemment de remplacer "#nomdelapplication" par le nom de votre application, les titres ect ...
 Pour l'icône, choisir un nom parmi cette liste : http://fontawesome.io/icons/
 
-```
+```JSON
 "#nomdelapplication": {
             "inMenu" : true, 
             "useHeader" : true, 
@@ -41,7 +41,7 @@ Pour l'icône, choisir un nom parmi cette liste : http://fontawesome.io/icons/
 
 Ouvrir le fichier /modules/co2/controllers/AppController.php et rajouter par exemple : 
 
-``` 
+```PHP
   public function actionNomdelapplication(){
     CO2Stat::incNbLoad("co2-nomdelapplication");
     echo $this->renderPartial("nomdelapplication", array(), true);
@@ -53,7 +53,7 @@ Ouvrir le fichier /modules/co2/controllers/AppController.php et rajouter par exe
 Dans /modules/co2/components/CommunecterController.php, il faut ajouter votre lien dans l'array "app" : 
 (l'array app se situe environ à la ligne 460 du fichier)
 
-```
+```PHP
 "app" => array(
       "nomdelapplication" => array('href' => "/ph/communecter/app/nomdelapplication", "public" => true),
 ), 
@@ -92,7 +92,7 @@ Ce dossier contiendra l'ensemble de la logique métier.
 A l'intérieur de ce dossier, créer les actions dont vous avez besoin. IndexAction est l'action par défaut.
 Pour créer une action, créer un fichier comme "/modules/citizenToolKit/controllers/nomdelelement/IndexAction.php" qui contiendra par exemple :
 
-```
+```PHP
 <?php
 class IndexAction extends CAction
 {
@@ -111,7 +111,7 @@ class IndexAction extends CAction
 }
 ```
 Et le fichier "/modules/citizenToolKit/controllers/nomdelelement/AutreAction.php"
-```
+```PHP
 class AutreAction extends CAction
 {
     public function run()
@@ -130,7 +130,7 @@ etc
 
 Créer le fichier /modules/citizenToolKit/models/nomdelelement.php
 
-```
+```PHP
 <?php 
 class Nomdelelement {
 
@@ -151,7 +151,7 @@ class Nomdelelement {
 C'est lui qui sera appelé en premier et qui redigirera vers le controller du module CitizenToolKit.
 Créer le fichier /modules/co2/controllers/NomdelelementController.php et le remplir comme dans l'exemple suivant : 
 
-``` 
+```PHP
 <?php
 /**
  * NomdelelementController.php
@@ -186,7 +186,7 @@ L'array retourné par la fonction actions() contient l'essemble des pages qui se
 
 Dans /modules/co2/components/CommunecterController.php, il faut créer les liens vers les actions (qui afficheront les sous pages) dans l'array $pages :
 
-```
+```PHP
 "nomdelelement" => array(
   "index"   => array("href" => "/ph/communecter/nomdelelement/index", "public" => true),
   "autre"   => array("href" => "/ph/communecter/nomdelelement/autre", "public" => true)
