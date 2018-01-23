@@ -5,13 +5,13 @@
 Pour obtenir un compte il suffit d'en faire la demande sur le [canal #co_doc_wiki](https://chat.lescommuns.org/channel/co_doc_wiki). Nous vous communiquerons rapidement un identifiant et un mot de passe que vous serez libre de modifier par la suite.
 
 Une fois connecté nous vous invitons à compléter votre profil dans votre espace personnel et de vous ajouter dans le groupe "Contributeurs" pour que les 
-![](/uploads/upload_89c9d0ed9d594bc6a54ea5f959df0ffe.png)
+![](https://hackmd.communecter.org/uploads/upload_89c9d0ed9d594bc6a54ea5f959df0ffe.png)
 
 ## Usages
 Par défaut vous avez accès à un certains nombre d'informations partagées (dossier "Communecter", groupes de contacts "Écosystème, etc.). Par contre, *si vous créer des fichiers ou des contacts en dehors de ces zones personne d'autres y aura accès*.
 
 Si vous souhaitez, par exemple, rendre accessible un fichier que vous avez créer en dehors d'un dossier partagé, cliquez ici : 
-![](/uploads/upload_39d6cfed23291cce09dc3d5fb4499836.png)
+![](https://hackmd.communecter.org/uploads/upload_39d6cfed23291cce09dc3d5fb4499836.png)
 
 Vous pourrez alors choisir de créer un lien de partage, ou de le rendre accessible au groupe.
 
