@@ -44,6 +44,7 @@ En ajoutant le code suivant dans une page de vos pages, vos utilisateurs pourron
 
 ## Exemple de configuration
 > Retrouvez d'autres exemples [ici](https://github.com/pixelhumain/pixelhumain/tree/master/ph/themes/network/views/layouts/params).
+
 ```JSON
 {
     "name" : "Communs",
