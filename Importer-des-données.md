@@ -52,7 +52,7 @@ _Utile si le fichier est déjà formaté convenablement avec les colonnes dans l
 Pour les fichiers JSON, le champ "Path to Elements" indique où se trouve la données pertinentes.
 
 Pour le code JSON suivant, la donnée pertinente se trouve dans le tableau "features". Dans ce cas de figure, il faut donc mettre "features" dans le champ "Path to Element".
-```json
+```JSON
 {
 	"type": "FeatureCollection",
 	"features": [{
@@ -158,7 +158,7 @@ Par exemple quand on clique sur "Biodiversité" on y trouve les éléments ayant
 
 Cette liste est aujourd'hui définie par les développeurs.
 
-```json
+```JSON
 {
     "\_id" : ObjectId("STRING"),
     "name" : "STRING",
@@ -265,8 +265,8 @@ Cette liste est aujourd'hui définie par les développeurs.
 ```
 
 ### Codes erreur
-```php
-"001" => "L'entité n'a pas de nom",
+```PHP
+	"001" => "L'entité n'a pas de nom",
 	// Partie concernant l'adresse
 	"100" => "L'entité n'a aucune informations l'adresse.",
 	"101" => "L'entité n'a pas de code postal.",
@@ -290,7 +290,6 @@ Cette liste est aujourd'hui définie par les développeurs.
 	"170" => "Incohérence entre la géolocalisation et le code postal. Vérifier l'adresse et la géolocalisation",
 	"171" => "L'INSEE du fichier et celui retourné par la géolocalisation n'est pas le même.",
 	"172" => "Le code postal du fichier et celui retourné par la géolocalisation n'est pas le même.",
-
 
 	"201" => "Le nom est obligatoire.",
 	"202" => "Le surnom est obligatoire.",
