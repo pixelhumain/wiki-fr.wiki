@@ -17,6 +17,7 @@ Quelques exemples d'actions :
 - [Tom](https://www.communecter.org/#page.type.citoyens.id.57e5256640bb4eff07c4c9d6) (La Possession)
 - [Julien](https://www.communecter.org/#page.type.citoyens.id.56ad340cdd04528b3dd37405) (Lille)
 - [Yvon](https://www.communecter.org/#page.type.citoyens.id.5a549f0c40bb4e4f3c370f6c) (Vannes)
+- [Nicolas](https://www.communecter.org/#page.type.citoyens.id.57b03b6440bb4e39698a6a21) (Lyon)
 
 ## Mail type
 Voici quelques exemples de messages à envoyer pour faire connaître le projet.
