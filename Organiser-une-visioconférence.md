@@ -22,16 +22,14 @@
 - Timecode dans la description de la vidéo
 - Transcrire les taches dans l'espace co
 
-
 # Intitulé de la visioconférence
 Date : [lien vers le framadate]
-Document de la dernière session : [lien]
-
 Lien vers la visio : [URL du hangout]
 
 ## Liens utiles
-- [Lien 1]
+- Document de la dernière session : [lien 1]
 - [Lien 2]
+- [Lien 3]
 
 ## Rôles à pourvoir
 Lancer la visio :
