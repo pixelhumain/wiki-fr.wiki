@@ -1,7 +1,6 @@
 ![Logo de Communecter](https://framapic.org/uSICwrUabU1o/4g3pYLzOJ5JU.png)
 
 ### 🙋 - Participer au projet
-* [[Guide du contributeur]]
 * [[Utiliser les outils internes]]
 * [[Tester l'outil]]
 * [[Proposer des améliorations]]
