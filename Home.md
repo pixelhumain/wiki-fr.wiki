@@ -13,16 +13,18 @@ Le réseau sociétal libre [Communecter](https://www.communecter.org) est un pro
 _Traduction anglaise: [Contributor's Guide](https://github.com/pixelhumain/wiki-en/wiki/Contributor's-Guide)_
 
 Communecter a sans cesse besoin de bonnes volontés. Vous trouverez ci-dessous les différentes manières de contribuer. La plupart ne demandent pas de compétences particulières, alors n'hésitez pas !
-- **[[Tester l'outil]]**
-- **[[Référencer des évènements, lieux ou organisations]]**
-- **[[Proposer des améliorations]]**
-- **[[Traduire la plateforme]]**
-- **[[Amener de nouveaux contributeurs]]**
-- **[[Contribuer à la documentation]]**
-- **[[Contribuer au code]]**
-- **[[Devenir ambassadeur]]**
-- **[[Trouver de l'argent]]**
-- **[[Faire de la communication]]**
+* **[[Tester l'outil]]**
+* **[[Proposer des améliorations]]**
+* **[[Contribuer à la documentation]]**
+* **[[Traduire la plateforme]]**
+* **[[Amener de nouveaux contributeurs]]**
+* **[[Contribuer au code]]**
+* **[[Trouver de l'argent]]**
+* **[[Référencer des évènements, lieux ou organisations]]**
+* **[[Organiser une cartopartie]]**
+* **[[Faire de la communication]]**
+* **[[Contacter d'autres organisations]]**
+* **[[Devenir ambassadeur]]**
 
 Pour s'organiser nous avons mis en place divers outils qui ont chacun une fonction précise. RocketChat nous permet de discuter, Nextcloud de partager des ressources, HackMD nous aide à écrire la documentation collaborativement, etc... En savoir + : **[[Utiliser les outils internes]]**.
 
