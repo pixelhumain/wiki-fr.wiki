@@ -1,9 +1,8 @@
 # Accueil
 
 _Traduction anglaise: [Home](https://github.com/pixelhumain/wiki-en/wiki)_
-> **Construisons en commun le futur de nos territoires.**
 
-## Bienvenue
+## Construisons en commun le futur de nos territoires
 
 Le réseau sociétal libre [Communecter](https://www.communecter.org) est un projet porté par l'association à but non lucratif [Open Atlas](http://open-atlas.org/), et une communauté de contributeur·ice·s bénévoles répartie dans le monde entier.
 
