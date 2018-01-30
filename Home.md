@@ -3,16 +3,14 @@
 _Traduction anglaise: [Home](https://github.com/pixelhumain/wiki-en/wiki)_
 > **Construisons en commun le futur de nos territoires.**
 
-## [Communecter](https://www.communecter.org) est un réseau sociétal libre
+## Bienvenue
 
-C'est un projet porté par l'association à but non lucratif [Open Atlas](http://open-atlas.org/), et une communauté de contributeur·ice·s bénévoles répartis dans le monde entier.
+Le réseau sociétal libre [Communecter](https://www.communecter.org) est un projet porté par l'association à but non lucratif [Open Atlas](http://open-atlas.org/), et une communauté de contributeur·ice·s bénévoles répartie dans le monde entier.
 
-Que vous soyez venu pour **[apprendre à vous servir de la plateforme](https://wiki.communecter.org/fr/premiers-pas.html)**, **[devenir contributeur·ice](https://wiki.communecter.org/fr/guide-du-contributeur.html)** ou accéder à **la documentation technique** vous êtes au bon endroit 😄.
+> La documentation technique se trouve sur **[co.tools](http://co.tools/)**.
 
-# Guide du contributeur
+## Guide du contributeur
 _Traduction anglaise: [Contributor's Guide](https://github.com/pixelhumain/wiki-en/wiki/Contributor's-Guide)_
-
-> **C'est grâce à la contribution de chacun (aussi petite soit elle) que nous faisons grandir ce commun tous ensemble 👍.**
 
 Communecter a sans cesse besoin de bonnes volontés. Vous trouverez ci-dessous les différentes manières de contribuer. La plupart ne demandent pas de compétences particulières, alors n'hésitez pas !
 - **[[Tester l'outil]]**
