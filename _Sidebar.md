@@ -1,14 +1,5 @@
 ![Logo de Communecter](https://framapic.org/uSICwrUabU1o/4g3pYLzOJ5JU.png)
 
-### 📗 - Guide utilisateur
-* [[Découvrir Communecter]]
-* [[Premiers pas]]
-* [[Les cartes]]
-* [[Evaluer une organisation ou un projet]]
-* [[Espace coopératif]]
-* [[Chat de discussions]]
-* [[Application mobile]]
-
 ### 🙋 - Participer au projet
 * [[Guide du contributeur]]
 * [[Utiliser les outils internes]]
@@ -31,12 +22,18 @@
 * [[Comment prendre des décisions]]
 * [[Discussion]]
 
+### 📗 - Guide utilisateur
+* [[Découvrir Communecter]]
+* [[Premiers pas]]
+* [[Les cartes]]
+* [[Evaluer une organisation ou un projet]]
+* [[Espace coopératif]]
+* [[Chat de discussions]]
+* [[Application mobile]]
+
 ### 🔧 - Documentation technique
-* [[Installer Communecter sur un Raspberry Pi]]
+* [[Accueil technique]]
 * [[Importer des données]]
 * [[Network - Créer une carte]]
-* [[Créer une application ou un élément]]
-* [[Documentation de l'API]]
-* [[Interopérabilité]]
 * [[Changelog]]
 * [[Configuration des outils à usage interne]]
