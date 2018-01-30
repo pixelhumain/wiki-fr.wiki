@@ -31,9 +31,9 @@
 * [[Chat de discussions]]
 * [[Application mobile]]
 
-### 🔧 - Documentation technique
-* [[Accueil technique]]
 * [[Importer des données]]
 * [[Network - Créer une carte]]
 * [[Changelog]]
 * [[Configuration des outils à usage interne]]
+
+### 🔧 - [Documentation technique](http://co.tools/)
