@@ -30,7 +30,6 @@
 * [[Espace coopératif]]
 * [[Chat de discussions]]
 * [[Application mobile]]
-
 * [[Importer des données]]
 * [[Network - Créer une carte]]
 * [[Changelog]]
