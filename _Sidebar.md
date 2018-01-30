@@ -1,7 +1,6 @@
 ![Logo de Communecter](https://framapic.org/uSICwrUabU1o/4g3pYLzOJ5JU.png)
 
 ### 🙋 - Participer au projet
-* [[Utiliser les outils internes]]
 * [[Tester l'outil]]
 * [[Proposer des améliorations]]
 * [[Contribuer à la documentation]]
@@ -16,6 +15,7 @@
 * [[Devenir ambassadeur]]
 
 ### 👨‍👧‍👧 - Communauté
+* [[Utiliser les outils internes]]
 * [[Liste des visioconférences]]
 * [[Organiser une visioconférence]]
 * [[Comment prendre des décisions]]
