@@ -21,6 +21,11 @@ La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelh
 * Mettre une image par défaut pour les bannières et photos de profil.
 * [Rajouter un bouton "éditer" assez visible par exemple pas loin de "édition libre"](https://chat.lescommuns.org/channel/co_amelioration?msg=6qrPSnyx55ZXTzCfB)
 * Une présentation interactive étape par étape comme [intro.js](http://introjs.com/), [Shepherd](http://github.hubspot.com/shepherd/docs/welcome/) ou [Bootstrap Tour](http://bootstraptour.com/)
+* ne pas affiché les `https://www.` pour les URL (réseaux sociaux, site, ...) <-- valable partout dans :communecter: 
+* supprimer le fax
+* supprimer "afficher la description" en dessous du header
+* Tags cliquables
+* Pour les réseaux sociaux, mettre le nom du réseau plutôt que l'URL
 
 ### Cartographie
 * [Pouvoir cartographier des friches et des espaces dans communecter, même si ce sont des objets qui sont des surfaces plutôt que des points](https://chat.lescommuns.org/channel/co_scrum?msg=S67oSJbzqFNnP9HtD)
