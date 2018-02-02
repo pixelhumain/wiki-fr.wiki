@@ -20,7 +20,7 @@ La méthode actuelle consiste à ouvrir un Google Docs dans [le dossier "Demande
 ### Dossiers déposés
 | Date limite | Intitulé | Notre réponse | État |
 |-------------|--------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|----------------------------|
-| 31/01/18 | [ShareIT.io](https://docs.google.com/document/d/10BMqKl2NIs7NGJRTmtMzrNM0_2vCIXHgKjVltFX8QYw/edit?usp=sharing) | [Document](https://docs.google.com/document/d/1BGXTafKx3p3dG7LH2hbSIZrYT2U05OZbxOQpb6rOv2o/edit) | Déposé (réponse le 28/02) |
+| 31/01/18 | [ShareIT.io](http://share-it.io/) | [Document](https://docs.google.com/document/d/10BMqKl2NIs7NGJRTmtMzrNM0_2vCIXHgKjVltFX8QYw/edit?usp=sharing) | Déposé (réponse le 28/02) |
 | 22/09/17 | [Concours Projets Outre-mer](https://www.assisesdesoutremer.fr/project/concours-projets-outre-mer/collect/depot-des-projets) | [Document](https://docs.google.com/document/d/1BGXTafKx3p3dG7LH2hbSIZrYT2U05OZbxOQpb6rOv2o/edit) | Déposé (votes en mars) |
 | 17/01/18 | [Innovation publique et démocratique (ville de Paris)](https://www.paris.fr/actualites/appel-a-projets-innovation-publique-et-democratique-5289) | [Document](https://docs.google.com/document/d/1vTry4B_UhdjbrzE4-2ntM5Zp6aB2GIGYZqNofrJEtKE/edit) | Déposé |
 | 27/10/17 | [SocialConnect](https://entrepreneur-interet-general.etalab.gouv.fr/defi/2017/09/26/socialconnect/) | [Document](https://docs.google.com/document/d/1x0rEzCyQabTpfQFQijzAEq2oTcdiFDiWUuLTqD_1RFw/edit) | Refusé après pré-selection |
