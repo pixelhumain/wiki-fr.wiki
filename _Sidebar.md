@@ -15,6 +15,7 @@
 * [[Devenir ambassadeur]]
 
 ### 👨‍👧‍👧 - Communauté
+* [[Modèle économique]]
 * [[Utiliser les outils internes]]
 * [[Liste des visioconférences]]
 * [[Organiser une visioconférence]]
