@@ -6,7 +6,7 @@ Le module d'importation de données permet de créer des dizaines d'éléments (
 > Pour effectuer toutes ces actions il vous faudra le statut d'Admin Public. Demandez le sur [le canal #co_dev_open du chat](https://chat.lescommuns.org/channel/co_dev_open).
 
 ## Résumé
-1. Télécharger le [fichier type](https://cloud.communecter.org/index.php/s/jDlap5Qx7grdZdn/download)
+1. Télécharger le [fichier type](https://cloud.communecter.org/index.php/s/dUB74CeIDNcUKe9/download)
 1. Remplir et sauvegarder votre tableau
 1. Utilisez le [convertisseur](https://www.communecter.org/#adminpublic.createfile) pour obtenir votre json
 2. Laissez vous guider :smile:
