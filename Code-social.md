@@ -1,7 +1,9 @@
 # Code social de Communecter
 
 ## Avant-propos
-> 
+Ce travail a été réalisé début 2016 par [Maïa](https://www.communecter.org/#page.type.citoyens.id.56744d4edd045264697b23d1).
+
+> Un travail de mise à jour est en cours.
 
 ## Introduction
 Le “#CodeSocial” de Communecter présente les différents fondements, principes et modèles qui fondent nos actions, sur les plans social et Humain, économique, écologique, technologique, juridique et financier, artistique et culturel.
