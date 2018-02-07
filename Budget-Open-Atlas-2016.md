@@ -1,4 +1,5 @@
-# Budget Open Atlas 2016
+# Budget 2016
+
 ## Contributions
 | Qui ?                 | Montant |
 |-----------------------|---------|
@@ -46,6 +47,7 @@
 
 ## Janvier
 Solde : **17 643,94 €**
+
 | Date     | Objet                                                                 | Montant   | Type                      | Qui ?          |
 |----------|-----------------------------------------------------------------------|-----------|---------------------------|----------------|
 | 19/01/16 | frais bancaire                                                        | -3,90€    | frais                     | banque         |
@@ -55,6 +57,7 @@ Solde : **17 643,94 €**
 
 ## Février
 Solde : **14 423,04 €**
+
 | Date     | Objet                                                | Montant   | Type                      | Qui ?           |
 |----------|------------------------------------------------------|-----------|---------------------------|-----------------|
 | 04/02/16 | paiement de chéque : salaire sitti janvier           | -520,80€  | salaire                   | Sitti           |
@@ -64,6 +67,7 @@ Solde : **14 423,04 €**
 
 ## Mars
 Solde : **11 083,34 €**
+
 | Date     | Objet                                                                     | Montant   | Type                          | Qui ?           |
 |----------|---------------------------------------------------------------------------|-----------|-------------------------------|-----------------|
 | 01/03/16 | virement : Edith Pasquier graphisme                                       | -217,00€  | graphisme communecter         | Edith Pasquier  |
@@ -77,6 +81,7 @@ Solde : **11 083,34 €**
 
 ## Avril
 Solde : **8 706,86 €**
+
 | Date     | Objet                                                          | Montant   | Type                          | Qui ?                |
 |----------|----------------------------------------------------------------|-----------|-------------------------------|----------------------|
 | 01/04/16 | paiement de chéque : cotisation médecine au travail INTERMETRA | -101,45€  | médcine au travail            | INTERMETRA           |
@@ -92,6 +97,7 @@ Solde : **8 706,86 €**
 
 ## Mai
 Solde : **57 784,36 €**
+
 | Date     | Objet                                                  | Montant   | Type                          | Qui ?                 |
 |----------|--------------------------------------------------------|-----------|-------------------------------|-----------------------|
 | 03/05/16 | virement : Goguet Tristan développement communecter    | -4000,00€ | développement communecter     | Goguet Tristan        |
@@ -107,6 +113,7 @@ Solde : **57 784,36 €**
 
 ## Juin
 Solde : **70 929,26 €**
+
 | Date     | Objet                                               | Montant   | Type                          | Qui ?           |
 |----------|-----------------------------------------------------|-----------|-------------------------------|-----------------|
 | 02/06/16 | virement OVH sas                                    | -39,03€   | hébergement                   | OVH sas         |
@@ -119,6 +126,7 @@ Solde : **70 929,26 €**
 
 ## Juillet
 Solde : **60 981,65 €**
+
 | Date     | Objet                                     | Montant   | Type                          | Qui ?                 |
 |----------|-------------------------------------------|-----------|-------------------------------|-----------------------|
 | 01/07/16 | Damiens Clement développement communecter | -2000,00€ | développement communecter     | Damiens Clement       |
@@ -135,6 +143,7 @@ Solde : **60 981,65 €**
 
 ## Août
 Solde : **69 452,37 €**
+
 | Date     | Objet                       | Montant   | Type                          | Qui ?            |
 |----------|-----------------------------|-----------|-------------------------------|------------------|
 | 03/08/16 | virement : Goguet Tristant  | -4000,00€ | développement communecter     | Goguet Tristan   |
@@ -155,6 +164,7 @@ Solde : **69 452,37 €**
 
 ## Octobre
 Solde : **59 284,12 €**
+
 | Date     | Objet                             | Montant   | Type                                                 | Qui ?           |
 |----------|-----------------------------------|-----------|------------------------------------------------------|-----------------|
 | 04/10/16 | virement : Raphaël riviére        | -895,90€  | développement communecter                            | Raphaël Riviére |
