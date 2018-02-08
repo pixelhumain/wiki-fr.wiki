@@ -22,7 +22,7 @@ Certains logiciels vous permettent de générer des gifs à partir de ce que vou
 ## Rapporter un bug ou proposer une amélioration
 Plusieurs solutions s'offrent à vous pour faire part d'un bug aux développeurs (ci-dessous par ordre de préférence).
 
-### Laissez un message **[ici](https://www.communecter.org/#cobugs).
+### Laissez un message **[ici](https://www.communecter.org/#cobugs)**.
 
 ### Créer une "issue" sur [Github](https://github.com/pixelhumain/co2/issues)
 **Inscription nécessaire, mais rapide 🌞**
