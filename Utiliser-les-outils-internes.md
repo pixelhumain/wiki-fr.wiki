@@ -1,6 +1,8 @@
 # Utiliser les outils internes
 _Traduction anglaise: [Use internal tools](https://github.com/pixelhumain/wiki-en/wiki/Use-internal-tools)_
 
+> Le chat des communs est un outil que Communecter utilise pour s'organiser qui a été mis en place par la communauté des assemblées des communs. [En savoir +](http://wiki.lescommuns.org/wiki/Chat_des_communs).
+
 **[[Rocket.Chat]]** -
 _[chat.communecter.org](https://chat.communecter.org)_ - Pour discuter et s'organiser
 
