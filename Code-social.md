@@ -3,6 +3,9 @@
 ## Avant-propos
 Ce travail a été réalisé début 2016 par [Maïa](https://www.communecter.org/#page.type.citoyens.id.56744d4edd045264697b23d1).
 
+## Ressources
+* [Modelier un code social](http://contributivecommons.org/modeliser-code-social/)
+
 > Un travail de mise à jour est en cours.
 
 ## Introduction
