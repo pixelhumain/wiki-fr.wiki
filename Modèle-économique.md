@@ -17,3 +17,4 @@ Le projet Communecter possède un plan de financement social afin d’assurer la
 
 ## Bilans financiers
 * Budget 2016 ([détail](https://wiki.communecter.org/fr/budget-open-atlas-2016.html))
+* Budget 2015 ([bilan](https://cloud.communecter.org/index.php/s/0EMYZNR8OuVpT1R), [compte de résultats](https://cloud.communecter.org/index.php/s/GeDd7vxCh1EdYpD))
