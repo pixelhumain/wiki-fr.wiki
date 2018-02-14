@@ -31,7 +31,7 @@ La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelh
 * [Pouvoir cartographier des friches et des espaces dans communecter, même si ce sont des objets qui sont des surfaces plutôt que des points](https://chat.lescommuns.org/channel/co_scrum?msg=S67oSJbzqFNnP9HtD)
 * [Pouvoir créer un network avec seulement les évènements futurs, en cours et/ou passés](https://chat.lescommuns.org/channel/marqueblanche?msg=xNjCaRhQysoGWKv63)
 * Pouvoir créer nos propres rubriques dans "À propos"
-* Choisir quelles rubriques nous souhaitons afficher sur la fiche d'un élément sur un network
+* Choisir quelles rubriques nous souhaitons afficher sur la fiche d'un élément du network
 
 ### Espace Coopératif
 * Traitement de texte collaboratif où l'on peut commenter des parties de texte bien précise pour mettre des commentaires (framapad a ses fonctionnalités, à voir si l'on peut l'intégrer dans le DDA)
