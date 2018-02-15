@@ -17,6 +17,7 @@ La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelh
 * [Mettre un cache pour les messages en cours d'écriture](https://www.communecter.org/#page.type.news.id.5a5785ce40bb4e5c1e370f64)
 * Suggérer des modifications d'un élément
 * Partager sur plusieurs réseaux sociaux à partir de Communecter
+* Générer des newsletter à partir des publications d'une organisation
 
 ### Érgonomie
 * Mettre une image par défaut pour les bannières et photos de profil.
