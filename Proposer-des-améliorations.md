@@ -40,4 +40,4 @@ La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelh
 * Pouvoir alpaguer des communecteurs pour qu'ils donnent leur avis sur l'idée que tu as eu.
 
 ### Financement
-* Faire des goodies
+* Faire des goodies, et les vendres par exemple sur [En Vente Libre](https://enventelibre.org)
