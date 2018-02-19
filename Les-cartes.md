@@ -11,6 +11,8 @@ Toutes les informations affichée dans Communecter peuvent être affichées sous
 ## Sur une carte extérieure
 > Pour créer une carte et l'intégrer sur votre site, voir la page [[Network - Créer une carte]].
 
+> Tuto réalisé par I-viatic : [Effectuer une recherche](http://i-viatic.org/images/uploads/img/NOTICE_EFFECTUER_UNE_RECHERCHE.pdf)
+
 ### Découverte de l’interface de navigation
 *En vidéo : https://youtu.be/XcuYgWg5zj0*
 
