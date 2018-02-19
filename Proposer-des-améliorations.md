@@ -9,8 +9,8 @@
 Les idées proposées dans l' [[Espace coopératif]] sont soumises au vote.
 La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelhumain/co2/master/docs/roadmap.org) vous donnera un aperçu des idées retenues.
 
-## Propositions spontannées
-> Même si ce n'est pas le contexte idéal pour proposer une idée, il arrive que des propositions se fasse au cours de discussions. En savoir + : [[Discussion]].
+## Boite à idées
+> Même si ce n'est pas le lieu idéal pour proposer une idée, il arrive que des propositions se fasse au cours de discussions. En savoir + : [[Discussion]].
 
 ### Fonctionnalités
 * [[Le type LIEU]]
@@ -38,3 +38,6 @@ La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelh
 ### Espace Coopératif
 * Traitement de texte collaboratif où l'on peut commenter des parties de texte bien précise pour mettre des commentaires (framapad a ses fonctionnalités, à voir si l'on peut l'intégrer dans le DDA)
 * Pouvoir alpaguer des communecteurs pour qu'ils donnent leur avis sur l'idée que tu as eu.
+
+### Financement
+* Faire des goodies
