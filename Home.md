@@ -19,7 +19,7 @@ Communecter a sans cesse besoin de bonnes volontés. Vous trouverez ci-dessous l
 * **[[Amener de nouveaux contributeurs]]**
 * **[[Contribuer au code]]**
 * **[[Trouver de l'argent]]**
-* **[[Référencer des évènements, lieux ou organisations]]**
+* **[[Récolter des données]]**
 * **[[Organiser une cartopartie]]**
 * **[[Faire de la communication]]**
 * **[[Contacter d'autres organisations]]**
