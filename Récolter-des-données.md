@@ -7,9 +7,6 @@ _Traduction anglaise: [References of events, places or organizations](https://gi
 
 Le référencement consiste à **ajouter de nouveaux éléments dans Communecter** (par exemple, ajouter une organisation ou un évènement).
 
-## Résumé
-À venir...
-
 ## Méthodologie détaillée
 ### Récolter
 Le but d'une récolte est d'avoir sous la main (en format papier ou numérique) les données indispensables au référencement. Par exemple, pour une organisation, il faut au minimum avoir : son nom, son type (asso, entreprise, groupe informel, ...) et sa ville.
