@@ -41,3 +41,7 @@ La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelh
 
 ### Financement
 * Faire des goodies, et les vendres par exemple sur [En Vente Libre](https://enventelibre.org)
+
+### Application mobile
+* Un fork de [StreetComplete](https://github.com/westnordost/StreetComplete) avec la data de la [Base SIRENE](https://public.opendatasoft.com/explore/dataset/sirene/map/) pour permettre à n'importe qui de contribuer à Communecter en s'amusant et facilement sous forme de missions
+* Un fork de [JungleBus](http://junglebus.io/Jungle%20Bus%20-%20Dossier%20de%20presse.pdf) pour faire du référencement facilement
