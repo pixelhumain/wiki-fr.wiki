@@ -18,13 +18,13 @@ _Traduction anglaise: [Communicate the project](https://github.com/pixelhumain/w
 * Screenshots du site : https://cloud.communecter.org/index.php/s/cu9MKHDuE9sogeU
 
 ## Revue de presse
-* [ConsoCollaborative - 06/04/16](consocollaborative.com/article/communecter-une-plateforme-citoyenne-au-service-des-communes/)
-* [Mr Mondialisation - 04/04/16](https://mrmondialisation.org/communecter-le-reseau-societal-pour-se-connecter-a-sa-commune/)
-* [Le Parisien.fr - 01/04/16](http://www.leparisien.fr/economie/business/crowdfunding-decouvrez-notre-top-3-de-la-semaine-29-03-2016-5667897.php)
-* [Pepsnews - 29/03/16](https://www.pepsnews.com/pepsreporter-communecter-nouveau-reseau-societal-citoyen-tibkat-reunion/)
-* [Zinfos 974 - 21/03/16](https://www.zinfos974.com/Communecter-Une-association-reunionnaise-met-sur-pied-un-reseau-social-a-l-echelle-communale_a99018.html) ([image](https://cloud.communecter.org/index.php/s/WiHNhAzQgFkTF6I/download))
-* [IP Réunion - 20/06/16](http://www.ipreunion.com/actualites/reportage/2016/03/20/internet-communecter-org-le-reseau-interactif-pei-veut-s-exporter%2C41335.html)
-* [Altermonde sans frontières](http://www.altermonde-sans-frontiere.com/spip.php?article30859)
-* [Journal Île de la Réunion - 10/03/16](https://cloud.communecter.org/index.php/s/TG2Ep2h6rIOH1c8/download)
-* [Clicanoo - 09/03/16](https://www.clicanoo.re/node/363494)
-* [Le Quotidien - 18/11/15](https://cloud.communecter.org/index.php/s/rZqSb8feQtXUR6U/download)
+* 06/04/16 - [ConsoCollaborative](consocollaborative.com/article/communecter-une-plateforme-citoyenne-au-service-des-communes/)
+* 04/04/16 - [Mr Mondialisation](https://mrmondialisation.org/communecter-le-reseau-societal-pour-se-connecter-a-sa-commune/)
+* 01/04/16 - [Le Parisien.fr](http://www.leparisien.fr/economie/business/crowdfunding-decouvrez-notre-top-3-de-la-semaine-29-03-2016-5667897.php)
+* 29/03/16 - [Pepsnews](https://www.pepsnews.com/pepsreporter-communecter-nouveau-reseau-societal-citoyen-tibkat-reunion/)
+* 21/03/16 - [Zinfos 974](https://www.zinfos974.com/Communecter-Une-association-reunionnaise-met-sur-pied-un-reseau-social-a-l-echelle-communale_a99018.html) ([image](https://cloud.communecter.org/index.php/s/WiHNhAzQgFkTF6I/download))
+* 20/06/16 - [IP Réunion](http://www.ipreunion.com/actualites/reportage/2016/03/20/internet-communecter-org-le-reseau-interactif-pei-veut-s-exporter%2C41335.html)
+* 19/06/16 - [Altermonde sans frontières](http://www.altermonde-sans-frontiere.com/spip.php?article30859)
+* 10/03/16 - [Journal Île de la Réunion](https://cloud.communecter.org/index.php/s/TG2Ep2h6rIOH1c8/download)
+* 09/03/16 - [Clicanoo](https://www.clicanoo.re/node/363494)
+* 18/11/15 - [Le Quotidien](https://cloud.communecter.org/index.php/s/rZqSb8feQtXUR6U/download)
