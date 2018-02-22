@@ -5,7 +5,7 @@ Vous avez découvert un super projet et vous souhaitez absolument prendre contac
 ## Contacter un porteur de projet
 Pensez à adapter le contenu et à ajouter les bonnes URL ;).
 
-### Présentation centré sur l'explication de notre démarche
+### Présentation centré sur l'explication de la démarche
 > Je me présente : je m’appelle MonNom et je contribue en ce moment à Communecter. C’est une plateforme interactive qui a pour objectif la consolidation de nos forces communes, afin que l'on s'inspire, que l'on s'encourage, que l'on agisse ensemble pour le bien-être de notre cité.
 > Elle est directement reliée à l’écosystème des acteurices de la transition et a pour but de donner les moyens à ces dernièr-e-s de coopérer pour construire tou-te-s ensemble un futur désirable. Cette plateforme se veut être un bien commun (quelque chose qui appartient à tou-te-s) décentralisé, open source et open data pour favoriser l’action locale. La philosophie de la plateforme s’appuie avant tout sur nos valeurs : le partage, l'équité, la tolérance et la bienveillance.
 > Le processus de création de cette plateforme est en lui même une expérimentation car nous testons de nouvelles manières de nous organiser avec des méthodes basées sur l’action, sans hiérarchie, ni facilitateur. Ces méthodes peuvent je pense vous intéresser autant que la plateforme que nous avons créé qui a maintenant 5 années de développement à son actif.
