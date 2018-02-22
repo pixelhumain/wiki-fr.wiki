@@ -16,14 +16,12 @@ Communecter a sans cesse besoin de bonnes volontés. Vous trouverez ci-dessous l
 * **[[Proposer des améliorations]]**
 * **[[Contribuer à la documentation]]**
 * **[[Traduire la plateforme]]**
-* **[[Amener de nouveaux contributeurs]]**
 * **[[Contribuer au code]]**
 * **[[Trouver de l'argent]]**
 * **[[Récolter des données]]**
 * **[[Organiser une cartopartie]]**
 * **[[Faire de la communication]]**
 * **[[Contacter d'autres organisations]]**
-* **[[Devenir ambassadeur]]**
 
 Pour s'organiser nous avons mis en place divers outils qui ont chacun une fonction précise. RocketChat nous permet de discuter, Nextcloud de partager des ressources, HackMD nous aide à écrire la documentation collaborativement, etc... En savoir + : **[[Utiliser les outils internes]]**.
 
