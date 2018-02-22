@@ -12,9 +12,9 @@
 * [[Organiser une cartopartie]]
 * [[Faire de la communication]]
 * [[Contacter d'autres organisations]]
-* [[Devenir ambassadeur]]
 
 ### 👨‍👧‍👧 - Communauté
+* [[Devenir ambassadeur]]
 * [[Code social]]
 * [[Modèle économique]]
 * [[Utiliser les outils internes]]
