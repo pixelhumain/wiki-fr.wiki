@@ -1,5 +1,4 @@
 # Faire de la communication
-# Faire de la communication
 _Traduction anglaise: [Communicate the project](https://github.com/pixelhumain/wiki-en/wiki/Communicate-the-project)_
 
 > Quelques exemples de chantier : créer des images, écrire un communiqué de presse ou tout _simplement_ faire une publication percutante sur les réseaux sociaux.
