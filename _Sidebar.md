@@ -5,7 +5,6 @@
 * [[Proposer des améliorations]]
 * [[Contribuer à la documentation]]
 * [[Traduire la plateforme]]
-* [[Amener de nouveaux contributeurs]]
 * [[Contribuer au code]]
 * [[Trouver de l'argent]]
 * [[Récolter des données]]
