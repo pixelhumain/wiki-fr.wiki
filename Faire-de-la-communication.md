@@ -10,6 +10,7 @@ _Traduction anglaise: [Communicate the project](https://github.com/pixelhumain/w
 * [Facebook (groupe)](https://www.facebook.com/groups/1706464852909714/?fref=ts)
 * [Twitter](https://twitter.com/communecter)
 * [Vimeo](https://vimeo.com/user20626453)
+* [Google plus](https://plus.google.com/communities/111483652487023091469)
 
 ### Ressources
 * Communication spéciale évènement : https://framaslides.org/share/59ca4fb47906b0.73386068
