@@ -1,4 +1,4 @@
-# Trouver de l'argent
+# Rechercher des financements
 _Traduction anglaise: [Find money](https://github.com/pixelhumain/wiki-en/wiki/Find-money)_
 
 > Vous pouvez en savoir + sur notre [[Modèle économique]].
