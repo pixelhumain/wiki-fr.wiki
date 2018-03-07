@@ -7,7 +7,7 @@ _Traduction anglaise: [Discover Communecter](https://github.com/pixelhumain/wiki
 - [Liste des fonctionnalités](https://hackmd.communecter.org/s/BJXs0YJob)
 - [Présentations vidéos](https://wiki.communecter.org/fr/liste-des-visioconf%C3%A9rences.html)
 - [Pourquoi et comment partager votre connaissance du territoire ?](https://hackmd.io/p/HJEqz8Abz)
-- [Nos réponses à des appels à projets](https://wiki.communecter.org/fr/trouver-de-l'argent.html#dossiers-d%C3%A9pos%C3%A9s)
+- [Nos réponses à des appels à projets](https://wiki.communecter.org/fr/rechercher-des-financements.html)
 - Diaporama ([en cours d'écriture](https://docs.google.com/presentation/d/1dHu6mYsgIs2e3cGSoB_IMQWKzRamTQZHXBV960WohQA/edit#slide=id.g238bc4833c_0_25))
 - Document texte ([en cours d'écriture](https://docs.google.com/document/d/1Jh8GKXc9OfBcquZQ2Ce7vtEi3B_iflrMUoFCIvTobck/edit))
 
