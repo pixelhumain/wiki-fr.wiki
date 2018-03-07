@@ -17,7 +17,7 @@ Communecter a sans cesse besoin de bonnes volontés. Vous trouverez ci-dessous l
 * **[[Contribuer à la documentation]]**
 * **[[Traduire la plateforme]]**
 * **[[Contribuer au code]]**
-* **[[Trouver de l'argent]]**
+* **[[Rechercher des financements]]**
 * **[[Récolter des données]]**
 * **[[Organiser une cartopartie]]**
 * **[[Faire de la communication]]**
