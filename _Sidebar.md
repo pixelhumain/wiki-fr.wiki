@@ -6,7 +6,7 @@
 * [[Contribuer à la documentation]]
 * [[Traduire la plateforme]]
 * [[Contribuer au code]]
-* [[Trouver de l'argent]]
+* [[Rechercher des financements]]
 * [[Récolter des données]]
 * [[Organiser une cartopartie]]
 * [[Faire de la communication]]
