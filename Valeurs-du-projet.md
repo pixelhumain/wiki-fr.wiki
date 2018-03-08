@@ -1,5 +1,5 @@
 # Valeurs du projet
-## Version texte
+## Version textuelle
 #### OPEN SOURCE
 _Communecter c'est un peu comme un gâteau_
 
@@ -30,12 +30,12 @@ _Le choix du partage_
 
 On vous laisse le choix de partager ou non vos données. C'est vous qui décidez
 
-## Version 2 (non actualisée)
+## Image - Version 2
 _[Version en ligne](http://open-atlas.org/communecter/)_
 
 ![Nos valeurs version 2](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=615&a=true&file=Nos%2520valeurs2.png&t=mmHn6PgbFBK5JAy&scalingup=0)
 
-## Version 1 (non actualisée)
+## Image - Version 1 (non actualisée)
 _[Version en ligne](https://docs.google.com/drawings/d/1FtbqDZq2Z9X6_a2vxyADWyfrJdzfEEZc5O8OXDvyKP0/edit)_
 
 ![Nos valeurs](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=615&a=true&file=Nos%2520valeurs.png&t=T6f5XaCRGCcdW63&scalingup=0)
