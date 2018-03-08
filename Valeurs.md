@@ -1,4 +1,4 @@
-# Valeurs du projet
+# Valeurs de Communecter
 ## Version textuelle
 #### OPEN SOURCE
 _Communecter c'est un peu comme un gâteau_
