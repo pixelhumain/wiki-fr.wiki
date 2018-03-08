@@ -13,7 +13,7 @@ Ce document présente les changements notables pour chacune des versions de Comm
 * `Fixed` : corrections de bugs
 * `Security` : vulnérabilités
 
-## Changelog à partir de CO2 : https://github.com/pixelhumain/co2/releases
+## Changelog à partir de CO2 : [github.com/pixelhumain/co2/releases](https://github.com/pixelhumain/co2/releases)
 
 ## Ancien changelog
 ### VERSION 0.16 - INTERACTION SIMPLIFIÉ
