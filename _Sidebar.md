@@ -13,6 +13,7 @@
 * [[Contacter d'autres organisations]]
 
 ### 👨‍👧‍👧 - Communauté
+* [[Valeurs du projet]]
 * [[Devenir ambassadeur]]
 * [[Code social]]
 * [[Modèle économique]]
