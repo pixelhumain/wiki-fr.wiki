@@ -1,6 +1,6 @@
 ![Logo de Communecter](https://framapic.org/uSICwrUabU1o/4g3pYLzOJ5JU.png)
 
-### 🙋 - Participer au projet
+### 🙋 - Participer
 * [[Tester l'outil]]
 * [[Proposer des améliorations]]
 * [[Contribuer à la documentation]]
@@ -11,13 +11,16 @@
 * [[Organiser une cartopartie]]
 * [[Faire de la communication]]
 * [[Contacter d'autres organisations]]
+* [[Utiliser les outils internes]]
+
+### Le projet
+* [[Valeurs]]
+* [[Histoire]]
+* [[Modèle économique]]
 
 ### 👨‍👧‍👧 - Communauté
-* [[Valeurs du projet]]
 * [[Devenir ambassadeur]]
 * [[Code social]]
-* [[Modèle économique]]
-* [[Utiliser les outils internes]]
 * [[Liste des visioconférences]]
 * [[Organiser une visioconférence]]
 * [[Comment prendre des décisions]]
