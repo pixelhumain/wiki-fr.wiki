@@ -1,6 +1,6 @@
 # Modèle économique de Communecter
 
-> Vous pouvez nous aider à [[Trouver de l'argent]].
+> Vous pouvez nous aider à [[Rechercher des financements]].
 
 ![Communecter se construit et se finance collectivement](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=615&a=true&file=financement.png&t=EvIgg4FVJRWdVLQ&scalingup=0)
 
