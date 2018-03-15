@@ -17,6 +17,7 @@ _Traduction anglaise: [Communicate the project](https://github.com/pixelhumain/w
 * Screenshots du site : https://cloud.communecter.org/index.php/s/cu9MKHDuE9sogeU
 
 ## Revue de presse
+* 14/03/18 - [Radio pays de Gueret](https://radiopaysdegueret.bandcamp.com/track/cummunecter)
 * 21/11/17 - [L'ESS'entiel](http://www.cress-reunion.com/connaitre-la-cress/42-missions-de-la-cress-cadre-legal/informer-et-communiquer-sur-l-ess/683-l-ess-entiel-4)
 * 27/06/17 - [Les Communs d'Abord](http://www.les-communs-dabord.org/zerowastecommunecter/)
 * 01/05/16 - [Réunionnais du monde](http://www.reunionnaisdumonde.com/spip.php?article19289)
