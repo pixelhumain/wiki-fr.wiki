@@ -29,6 +29,7 @@
 ### 📗 - Guide utilisateur
 * [[Découvrir Communecter]]
 * [[Premiers pas]]
+* [[Moteur de recherche]]
 * [[Les cartes]]
 * [[Evaluer une organisation ou un projet]]
 * [[Espace coopératif]]
