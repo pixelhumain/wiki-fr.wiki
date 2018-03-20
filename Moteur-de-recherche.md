@@ -3,8 +3,8 @@
 ## Résumé des filtres disponibles
 ![liste des filtres](https://i.imgur.com/vpcmq5n.png)
 
-## Filtres basiques
-**Mot clé**, **lieu** et **type d'élément**. La recherche s'effectue de la même manière pour les autres applications (Agenda, En Live, etc..).
+## Filtrer par mot-clé, lieu et type d'élément
+> La recherche s'effectue de la même manière pour les autres applications (Agenda, En Live, Place de marché, etc..).
 
 ![gif montrant les étapes de recherche](https://www.communecter.org/upload/communecter/organizations/59bac8e940bb4e7872da291a/album/Peek-20-03-2018-10-21.gif)
 
