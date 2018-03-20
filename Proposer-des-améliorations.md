@@ -29,6 +29,7 @@ La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelh
 * supprimer "afficher la description" en dessous du header
 * Tags cliquables
 * Pour les réseaux sociaux, mettre le nom du réseau plutôt que l'URL
+* [Nouveau design pour "À propos"](https://github.com/pixelhumain/co2/issues/800)
 
 ### Cartographie
 * [Pouvoir cartographier des friches et des espaces dans communecter, même si ce sont des objets qui sont des surfaces plutôt que des points](https://chat.lescommuns.org/channel/co_scrum?msg=S67oSJbzqFNnP9HtD)
