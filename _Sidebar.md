@@ -16,11 +16,11 @@
 ### Le projet
 * [[Valeurs]]
 * [[Histoire]]
+* [[Code social]]
 * [[Modèle économique]]
 
 ### 👨‍👧‍👧 - Communauté
 * [[Devenir ambassadeur]]
-* [[Code social]]
 * [[Liste des visioconférences]]
 * [[Organiser une visioconférence]]
 * [[Comment prendre des décisions]]
