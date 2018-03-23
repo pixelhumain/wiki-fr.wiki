@@ -2,6 +2,9 @@
 ## Introduction
 Vous avez découvert un super projet et vous souhaitez absolument prendre contact avec les initateur·ice·s de cette initiative ? Vous êtes au bon endroit.
 
+## Conseils
+Partager directement l'URL de la plateforme n'est pas forcément la meilleur méthode. Envoyer d'abord un support explicatif (cf. [[Découvrir Communecter]]) est sûrement une meilleure option.
+
 ## Contacter un porteur de projet
 Pensez à adapter le contenu et à ajouter les bonnes URL ;).
 
