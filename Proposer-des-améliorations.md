@@ -33,6 +33,8 @@ La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelh
 * Tags cliquables
 * Pour les réseaux sociaux, mettre le nom du réseau plutôt que l'URL
 * [Nouveau design pour "À propos"](https://github.com/pixelhumain/co2/issues/800)
+* [Unifier les publications récentes provenant d'une même personne](https://chat.communecter.org/channel/CO?msg=G6mWZwtdiKEryykBd)
+* [Intégrer le choix de la zone géographique dans la barre de navigation fixe](https://chat.communecter.org/channel/CO?msg=G6mWZwtdiKEryykBd)
 
 ### Cartographie
 * [Pouvoir cartographier des friches et des espaces dans communecter, même si ce sont des objets qui sont des surfaces plutôt que des points](https://chat.lescommuns.org/channel/co_scrum?msg=S67oSJbzqFNnP9HtD)
@@ -42,7 +44,7 @@ La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelh
 
 ### Espace Coopératif
 * Traitement de texte collaboratif où l'on peut commenter des parties de texte bien précise pour mettre des commentaires (framapad a ses fonctionnalités, à voir si l'on peut l'intégrer dans le DDA)
-* Pouvoir alpaguer des communecteurs pour qu'ils donnent leur avis sur l'idée que tu as eu.
+* Pouvoir alpaguer des communecteurs pour qu'ils donnent leur avis sur l'idée que tu as eu
 
 ### Financement
 * Faire des goodies, et les vendres par exemple sur [En Vente Libre](https://enventelibre.org)
