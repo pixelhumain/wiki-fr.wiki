@@ -18,3 +18,4 @@ Quelques exemples d'actions :
 - [Julien](https://www.communecter.org/#page.type.citoyens.id.56ad340cdd04528b3dd37405) (Lille)
 - [Yvon](https://www.communecter.org/#page.type.citoyens.id.5a549f0c40bb4e4f3c370f6c) (Vannes)
 - [Nicolas](https://www.communecter.org/#page.type.citoyens.id.57b03b6440bb4e39698a6a21) (Lyon)
+- [Garwinch](http://garwinch.ddns.net/blog/) (Vorey)
