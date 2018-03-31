@@ -22,6 +22,7 @@ La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelh
 * Partager sur plusieurs réseaux sociaux à partir de Communecter
 * Générer des newsletter à partir des publications d'une organisation
 * [Imprimer le calendrier d'un thème et/ou d'un lieu](https://chat.lescommuns.org/channel/co_amelioration?msg=y38KKu7jweXp8nxRA)
+* Possibilité de se désinscrire
 
 ### Érgonomie
 * Mettre une image par défaut pour les bannières et photos de profil.
