@@ -4,16 +4,16 @@
 ## Partager une idée
 - Le salon **[Améliorations](https://www.communecter.org/#communecter.view.coop.room.59f5f87340bb4e03217f0087)** de l'espace coopératif de Communecter est le lieu où vous pouvez proposer des améliorations.
 - Vous pouvez utiliser le [label enhancement sur github](https://github.com/pixelhumain/co2/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) pour proposer des idées.
-- Les petites idées peuvent être partagée sur le chat.
+- Les petites idées peuvent être partagées sur le chat.
 
-## Selection des idées
+## Sélection des idées
 Les idées proposées dans l' [[Espace coopératif]] sont soumises au vote.
 La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelhumain/co2/master/docs/roadmap.org) vous donnera un aperçu des idées retenues.
 
 > À moyen terme il est prévu d'avoir une plateforme dédiée à la gestion des nouveautés. Un utilisateur·ice pourra directement donner son avis et financer spécifiquement une future fonctionnalité.
 
 ## Boite à idées
-> Même si ce n'est pas le lieu idéal pour proposer une idée, il arrive que des propositions se fasse au cours de discussions. En savoir + : [[Discussion]].
+> Même si ce n'est pas le lieu idéal pour proposer une idée, il arrive que des propositions se fassent au cours de discussions. En savoir + : [[Discussion]].
 
 ### Fonctionnalités
 * [[Le type LIEU]]
@@ -24,13 +24,13 @@ La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelh
 * [Imprimer le calendrier d'un thème et/ou d'un lieu](https://chat.lescommuns.org/channel/co_amelioration?msg=y38KKu7jweXp8nxRA)
 * [Possibilité de se désinscrire](https://chat.communecter.org/group/codev?msg=PugjYZvPzvAq34zfx)
 
-### Érgonomie
+### Ergonomie
 * Mettre une image par défaut pour les bannières et photos de profil.
 * [Rajouter un bouton "éditer" assez visible par exemple pas loin de "édition libre"](https://chat.lescommuns.org/channel/co_amelioration?msg=6qrPSnyx55ZXTzCfB)
 * Une présentation interactive étape par étape comme [intro.js](http://introjs.com/), [Shepherd](http://github.hubspot.com/shepherd/docs/welcome/) ou [Bootstrap Tour](http://bootstraptour.com/)
-* ne pas affiché les `https://www.` pour les URL (réseaux sociaux, site, ...) <-- valable partout dans :communecter: 
-* supprimer le fax
-* supprimer "afficher la description" en dessous du header
+* Ne pas afficher les `https://www.` pour les URL (réseaux sociaux, site, ...) <-- valable partout dans :communecter: 
+* Supprimer le fax
+* Supprimer "afficher la description" en dessous du header
 * Tags cliquables
 * Pour les réseaux sociaux, mettre le nom du réseau plutôt que l'URL
 * [Nouveau design pour "À propos"](https://github.com/pixelhumain/co2/issues/800)
@@ -44,11 +44,11 @@ La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelh
 * Choisir quelles rubriques nous souhaitons afficher sur la fiche d'un élément du network
 
 ### Espace Coopératif
-* Traitement de texte collaboratif où l'on peut commenter des parties de texte bien précise pour mettre des commentaires (framapad a ses fonctionnalités, à voir si l'on peut l'intégrer dans le DDA)
+* Traitement de texte collaboratif où l'on peut commenter des parties de texte bien précises pour mettre des commentaires (framapad a ses fonctionnalités, à voir si l'on peut l'intégrer dans le DDA)
 * Pouvoir alpaguer des communecteurs pour qu'ils donnent leur avis sur l'idée que tu as eu
 
 ### Financement
-* Faire des goodies, et les vendres par exemple sur [En Vente Libre](https://enventelibre.org)
+* Faire des goodies, et les vendre par exemple sur [En Vente Libre](https://enventelibre.org)
 
 ### Application mobile
 * Un fork de [StreetComplete](https://github.com/westnordost/StreetComplete) avec la data de la [Base SIRENE](https://public.opendatasoft.com/explore/dataset/sirene/map/) pour permettre à n'importe qui de contribuer à Communecter en s'amusant et facilement sous forme de missions
