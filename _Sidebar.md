@@ -14,6 +14,7 @@
 * [[Utiliser les outils internes]]
 
 ### Le projet
+* [[Découvrir Communecter]]
 * [[Valeurs]]
 * [[Histoire]]
 * [[Code social]]
@@ -27,7 +28,6 @@
 * [[Discussion]]
 
 ### 📗 - Guide utilisateur
-* [[Découvrir Communecter]]
 * [[Premiers pas]]
 * [[Moteur de recherche]]
 * [[Les cartes]]
