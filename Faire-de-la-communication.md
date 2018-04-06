@@ -12,7 +12,7 @@ _Traduction anglaise: [Communicate the project](https://github.com/pixelhumain/w
 * [Vimeo](https://vimeo.com/user20626453)
 * [Google plus](https://plus.google.com/communities/111483652487023091469)
 
-Seul Mastodon, Facebook et Twitter sont régulièrerement utilisés.
+Seuls Mastodon, Facebook et Twitter sont régulièrerement utilisés.
 
 ## Community manager
 - [Tom](https://www.communecter.org/#page.type.citoyens.id.57e5256640bb4eff07c4c9d6) (La Réunion)
