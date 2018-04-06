@@ -15,7 +15,7 @@ Depuis sa création en 2008, l'association Open Atlas travaille sur des projets 
 
 **2012** - Pixel Humain - Communauté et écosystème de concepteurs et de projets orientés vers l’innovation sociétale, amélioration continue, efficience d’un territoire. Ateliers et boite à outils citoyens
 
-**2013** - Ateliers citoyens sur toutes l’île. Expérimentation sur le terrain. Création du Tool Kit Citoyen (boite à outils pour construire des applications Citoyennes). 
+**2013** - Ateliers citoyens sur toute l’île. Expérimentation sur le terrain. Création du Tool Kit Citoyen (boite à outils pour construire des applications Citoyennes). 
 
 **2014** - FabLab.re - communauté de Fablabeurs dans le sud de la Réunion dont le 1er projet est un réseau Smart Citizen sur le territoire réunionnais, en collaboration avec le FabLab de Barcelone. 
 
