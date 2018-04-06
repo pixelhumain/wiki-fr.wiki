@@ -4,7 +4,7 @@ _Traduction anglaise: [Translate the platform](https://github.com/pixelhumain/wi
 ## Introduction
 Bienvenue dans l'espace de traduction de Communecter. La finalité de cette page est de rendre la plateforme accessible dans différentes langues.
 
-> **La traduction ne nécessite aucunes compétences techniques préalable.**
+> **La traduction ne nécessite aucune compétence technique préalable.**
 
 ## Avant-propos
 Si vous souhaitez pouvoir modifier directement les fichiers de traduction manifestez-vous sur [le chat](https://chat.lescommuns.org/channel/co_translate) et on vous donnera les droits.
