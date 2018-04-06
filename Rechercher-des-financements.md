@@ -6,7 +6,7 @@ _Traduction anglaise: [Find money](https://github.com/pixelhumain/wiki-en/wiki/F
 ## Introduction
 Aujourd'hui, Communecter n'est pas maintenable exclusivement par une équipe bénévole. Pour pouvoir continuer à améliorer la plateforme nous surveillons les appels à projets et proposons divers partenariats.
 
-Les glaneur·euse·s font un travail de prospection auprès des entités possédant de l'argent pour soutenir la plateforme dans son évolution. Cela peut être des particuliers, des collectivités locales, des services publiques, des fondations, des associations, des entreprises, ...
+Les glaneur·euse·s font un travail de prospection auprès des entités possédant de l'argent pour soutenir la plateforme dans son évolution. Cela peut être des particuliers, des collectivités locales, des services publics, des fondations, des associations, des entreprises, ...
 
 ## Liste des glaneur·euse·s
 * Jérôme (La Réunion)
