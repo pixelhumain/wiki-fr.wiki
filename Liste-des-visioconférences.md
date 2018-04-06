@@ -41,7 +41,7 @@ _Traduction anglaise: [List of videoconferences](https://github.com/pixelhumain/
 # Présentations
 | Date     | Visio                                                                                       |
 |----------|---------------------------------------------------------------------------------------------|
-| 16/11/17 | [Intéropérabilité (RGR2017)](https://www.facebook.com/communecter/videos/1610509862340879/) |
+| 16/11/17 | [Intéropérabilité (RGR2017)](https://youtu.be/jLh6k7VpDwA)                                  |
 | 20/09/17 | [Communecter aux biennales](https://www.youtube.com/watch?v=QJ4BdSwDnsg)                    |
 | 17/12/16 | [Communecter sur un écran tactile](https://www.youtube.com/watch?v=kWcW1dJKEHI)             |
 | 07/04/16 | [Interview Accropolis](https://www.youtube.com/watch?v=Ymqd53YP6DM&t=2s)                    |
