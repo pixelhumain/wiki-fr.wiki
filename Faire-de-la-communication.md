@@ -26,7 +26,7 @@ Seul Mastodon, Facebook et Twitter sont régulièrerement utilisés.
 * 21/11/17 - [L'ESS'entiel](http://www.cress-reunion.com/connaitre-la-cress/42-missions-de-la-cress-cadre-legal/informer-et-communiquer-sur-l-ess/683-l-ess-entiel-4)
 * 27/06/17 - [Les Communs d'Abord](http://www.les-communs-dabord.org/zerowastecommunecter/)
 * 01/05/16 - [Réunionnais du monde](http://www.reunionnaisdumonde.com/spip.php?article19289)
-* 06/04/16 - [ConsoCollaborative](consocollaborative.com/article/communecter-une-plateforme-citoyenne-au-service-des-communes/)
+* 06/04/16 - [ConsoCollaborative](http://consocollaborative.com/article/communecter-une-plateforme-citoyenne-au-service-des-communes/)
 * 04/04/16 - [P2P foundation](http://blogfr.p2pfoundation.net/2016/04/04/communecter-se-connecter-a-commune/)
 * 04/04/16 - [Mr Mondialisation](https://mrmondialisation.org/communecter-le-reseau-societal-pour-se-connecter-a-sa-commune/)
 * 01/04/16 - [Le Parisien.fr](http://www.leparisien.fr/economie/business/crowdfunding-decouvrez-notre-top-3-de-la-semaine-29-03-2016-5667897.php)
