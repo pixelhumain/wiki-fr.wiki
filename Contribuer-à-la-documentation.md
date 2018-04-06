@@ -55,12 +55,12 @@ Les \#\# et \#\#\# peuvent être utilisés comme on le souhaite après dans la p
 Dans l'ensemble du wiki, les liens internes doivent toujours être notés `[[Nom de la page]]` et jamais `[Nom de la page](https://github.com/pixelhumain/wiki/wiki/Nom-de-la-page)`.
 
 ### Images
-Les images doivent être partagée via [le cloud de communecter](https://cloud.communecter.org/index.php/apps/files/?dir=/Communecter/Guides%20and%20methods%20to%20rule%20the%20common/Ressources%20wiki&fileid=881).
+Les images doivent être partagées via [le cloud de communecter](https://cloud.communecter.org/index.php/apps/files/?dir=/Communecter/Guides%20and%20methods%20to%20rule%20the%20common/Ressources%20wiki&fileid=881).
 
 > [Tutoriel vidéo](https://cloud.communecter.org/index.php/s/T5rUQNamZM5rfym)
 
 ### Fonctionnement technique
-Un script automatique converti le wiki de Github vers un format interprété par [Gitbook](https://github.com/GitbookIO/gitbook). En savoir + : [[Gitbook - configuration]].
+Un script automatique convertit le wiki de Github vers un format interprété par [Gitbook](https://github.com/GitbookIO/gitbook). En savoir + : [[Gitbook - configuration]].
 
 ### Ressources
 - [Pourquoi la documentation compte ?](https://www.youtube.com/watch?v=2EJGIudYcnM) - Sarah Haïm-Lubczanski - PHP Tour Lyon 2014
