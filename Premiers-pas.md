@@ -10,7 +10,7 @@ _Traduction anglaise: [First step](https://github.com/pixelhumain/wiki-en/wiki/F
 4. Rejoignez les organisations dont vous faites partie, demandez à en être administrateur si vous y êtes impliqué
 
 ## Liens utiles pour débuter
-[Communecter pour les nuls](https://www.communecter.org/#page.type.organizations.id.59bac8e940bb4e7872da291a) est LA page que vous devriez suivre. Nous y publions des astuces et des tutos bien pratique.
+[Communecter pour les nuls](https://www.communecter.org/#page.type.organizations.id.59bac8e940bb4e7872da291a) est LA page que vous devriez suivre. Nous y publions des astuces et des tutos bien pratiques.
 
 ## Aller plus loin (faire venir sa communauté)
 Communecter vous sera particulièrerement utile si votre écosystème y est présent. La communauté dans laquelle vous êtes impliquée n'est pas encore sur Communecter ? Voici une proposition de plan d'action : 
