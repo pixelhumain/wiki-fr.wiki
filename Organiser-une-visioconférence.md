@@ -20,7 +20,7 @@
 
 ## Après
 - Timecode dans la description de la vidéo
-- Transcrire les taches dans l'espace co
+- Transcrire les tâches dans l'espace co
 
 # Intitulé de la visioconférence
 Date : [lien vers le framadate]
