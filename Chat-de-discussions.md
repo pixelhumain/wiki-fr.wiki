@@ -14,7 +14,7 @@ Le chat permet de discuter entre membres d'une même communauté, d'échanger de
 * Les canaux en gras sont ceux où vous êtes mentionnés
 
 ### Astuces
-* Les icônes de droite permettent d'accéder à des fonctionnalités bien pratique (outil de recherche, liste des fichiers envoyés, ...)
+* Les icônes de droite permettent d'accéder à des fonctionnalités bien pratiques (outil de recherche, liste des fichiers envoyés, ...)
 * Rocket.chat existe en [appli Android, iOS, Windows, MacOS et Linux.](https://rocket.chat/download)
 * Quand une personne est concernée par le message posté, on la mentionne en tapant @[son pseudo] à l'intérieur du message.
 * Pour contacter quelqu'un via le chat il faut que cette personne l'ai utilisé au moins une fois.
