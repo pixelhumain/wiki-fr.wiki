@@ -33,6 +33,7 @@
 * [[Les cartes]]
 * [[Evaluer une organisation ou un projet]]
 * [[Espace coopératif]]
+* [[Rôles]]
 * [[Chat de discussions]]
 * [[Application mobile]]
 * [[Importer des données]]
