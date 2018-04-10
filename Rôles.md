@@ -21,7 +21,7 @@ Un·e citoyen·ne qui n'est pas membre d'une organisation peut :
 
 > *S'il y en a, ce sont les membres accepte ou refuse les nouveaux entrants.
 
-> *S'il y en a, les membres ont 5 jours pour s'opposer à la suppression.
+> **S'il y en a, les membres ont 5 jours pour s'opposer à la suppression.
 
 Si l'élément est en édition libre : 
 - Éditer `À propos`
