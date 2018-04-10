@@ -5,7 +5,8 @@ Les administrateurs d'une organisation, évènement ou projet peuvent attribuer 
 
 > Si une organisation n'a pas de membres, n'importe qui peut s'auto-attribuer le rôle d'administrateur.
 
-> **Les règles sont différentes selon si l'élément est en édition libre ou non.** [En savoir +]().
+
+> **Les règles sont différentes selon si l'élément est en édition libre ou non.**
 
 ### Non-membre
 Un·e citoyen·ne qui n'est pas membre d'une organisation peut : 
