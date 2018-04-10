@@ -5,12 +5,14 @@ Les administrateurs d'une organisation, évènement ou projet peuvent attribuer 
 
 > Si une organisation n'a pas de membres, n'importe qui peut s'auto-attribuer le rôle d'administrateur.
 
-
 > **Les règles sont différentes selon si l'élément est en édition libre ou non.**
 
 ### Non-membre
 Un·e citoyen·ne qui n'est pas membre d'une organisation peut : 
-- Accéder à toutes les informations publiées : `Fil d'actualité` + tout ce qui se trouve dans la colonne de gauche (`À propos`, `Annonces`, `Agenda`, etc.) + les différentes visualisations (QR code, vue en graphes et impression)
+- Accéder à toutes les informations publiées : 
+   - `Fil d'actualité`
+   - tout ce qui se trouve dans la colonne de gauche : `À propos`, `Annonces`, `Agenda`, etc.
+   - les différentes visualisations : QR code, vue en graphes et impression
 - S'abonner à l'élément pour que l'actualité publiée apparaisse sur votre fil d'actualité personnel
 - Demander à devenir membre et administrateur*
 - Publier un message privé
