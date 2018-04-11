@@ -22,9 +22,9 @@ En plus du classique champs de texte voici quelques autres éléments de l'inter
 
 ![](https://framapic.org/WH6ge4LMDhHY/HuZrfrFKBFYl.png)
 
-1. **Outils** liées à la discussion en cours : infos générales, recherche, liste des parrticipants. C'est à partir de ce menu que vous pouvez lancer une visioconférence.
-2. **Préférences**. Vous pouvez, par exemple, choisir de trier vos discussions selon leurs activités (les non-lu en haut).
-3. **Envoi de fichiers** (images, documents, etc..) et publication de messages audio ou vidéo.
+1. **Outils** associés à la discussion en cours : recherche, liste des parrticipants, liste des fichiers, etc.. Ce menu vous permet également de lancer une visioconférence.
+2. **Préférences** générale. Vous pouvez, par exemple, choisir de trier vos discussions selon leurs activités (les non-lu en haut), paramétrer vos notifications ou changer la langue de l'interface.
+3. **Envoi de fichiers** et publication de messages audio ou vidéo.
 4. **Liste de vos discussions**
 
 Quand une personne est concernée par votre message, mentionnez là en tapant `@[son pseudo]` à l'intérieur du message.
