@@ -22,20 +22,18 @@ Retrouvez l'ensemble de vos discussions dans la colonne de gauche.
 ![](https://framapic.org/orcqEtqa6QMZ/EUpM0hCWYsc6.png)
 
 ### Fonctionnement
-* Les canaux en gras sont ceux où vous êtes mentionnés.
-* Quand une personne est concernée par le message posté, on la mentionne en tapant @[son pseudo] à l'intérieur du message.
+En plus du classique champs de texte voici quelques autres éléments de l'interface : 
 
-### Astuces
-Jetez un oeil à vos préférence. Vous pouvez, par exemple, choisir de trier vos discussions selon leurs activités (les non-lu en haut) : 
+![](https://framapic.org/WH6ge4LMDhHY/HuZrfrFKBFYl.png)
 
-![](https://framapic.org/v4X2l90hw6kb/lsipazlev5eq.png)
+1. **Outils** liées à la discussion en cours : infos générales, recherche, liste des parrticipants. C'est à partir de ce menu que vous pouvez lancer une visioconférence.
+2. **Préférences**. Vous pouvez, par exemple, choisir de trier vos discussions selon leurs activités (les non-lu en haut).
+3. **Envoi de fichiers** (images, documents, etc..) et publication de messages audio ou vidéo.
+4. **Liste de vos discussions**
 
-Les icônes de droite permettent d'accéder à des fonctionnalités bien pratiques (outil de recherche, liste des fichiers envoyés, ...) :
+Quand une personne est concernée par votre message, mentionnez là en tapant `@[son pseudo]` à l'intérieur du message.
+`@all` notifie tous les partipants à la discussion.
 
-![](https://framapic.org/YxS9bH04f7vk/a41NRdbqXswe.png)
+> Pour contacter quelqu'un via le chat il faut que cette personne l'ai utilisé au moins une fois.
 
 Rocket.chat existe en [appli Android, iOS, Windows, MacOS et Linux.](https://rocket.chat/download).
-
-
-### Remarques
-* Pour contacter quelqu'un via le chat il faut que cette personne l'ai utilisé au moins une fois.
