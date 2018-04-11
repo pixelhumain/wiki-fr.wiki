@@ -17,10 +17,6 @@ Positionnez-vous sur la page de l'organisation ou du projet en question, et cliq
 
 ![](https://framapic.org/qBN9vElfxl7P/PkZyLncJ6eOs.png)
 
-Retrouvez l'ensemble de vos discussions dans la colonne de gauche.
-
-![](https://framapic.org/orcqEtqa6QMZ/EUpM0hCWYsc6.png)
-
 ### Fonctionnement
 En plus du classique champs de texte voici quelques autres éléments de l'interface : 
 
