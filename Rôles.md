@@ -8,7 +8,7 @@ Les administrateurs d'une organisation, évènement ou projet peuvent attribuer 
 > **Les règles sont différentes selon si l'élément est en édition libre ou non.**
 
 ### Non-membre
-Un·e citoyen·ne qui n'est pas membre d'une organisation peut : 
+Un·e citoyen·ne qui n'est pas membre d'une organisation, d'un évènement ou d'un projet peut : 
 - Accéder à toutes les informations publiées : 
    - `Fil d'actualité`
    - tout ce qui se trouve dans la colonne de gauche : `À propos`, `Annonces`, `Agenda`, etc.
