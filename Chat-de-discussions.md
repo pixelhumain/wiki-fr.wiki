@@ -14,6 +14,7 @@ Le chat permet de discuter entre membres d'une même communauté, d'échanger de
 
 ### Rejoindre une discussion
 Positionnez-vous sur la page de l'organisation ou du projet en question, et cliquez sur Messagerie.
+Si l'édition libre est désactivée, il faut obligatoirement être membre de l'organisation pour que Messagerie apparaisse.
 
 ![](https://framapic.org/qBN9vElfxl7P/PkZyLncJ6eOs.png)
 
