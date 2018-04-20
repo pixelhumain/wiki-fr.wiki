@@ -42,3 +42,4 @@
 * [[Configuration des outils à usage interne]]
 
 ### 🔧 - [Documentation technique](http://co.tools/)
+* [Installer Communecter](http://co.tools/install)
