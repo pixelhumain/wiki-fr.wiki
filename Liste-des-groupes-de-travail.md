@@ -1,18 +1,19 @@
 # Liste des groupes de travail
 
+_Mise à jour le 25/04/18_
+Les URL en gras sont les groupes les plus actifs.
+
 ### ACCOMPAGNEMENT / DOCUMENTATION
 * **[Les rédacteurs fous](https://www.communecter.org/#@codocwiki)**
 * [Communecter pour les nuls](https://www.communecter.org/#@commentSeCommunecter)
 * [Guide du contributeur](https://www.communecter.org/#@guideDuContributeur)
 
 ### COMMUNICATION EXTERNE
-* [Communication de Communecter](https://www.communecter.org/#@co-communication)
-* [Communication (groupe de travail)](https://www.communecter.org/#@communicationGroupeDeTravail)
-* [codesign](https://www.communecter.org/#@codesign)
+* **[Communication de Communecter](https://www.communecter.org/#@co-communication)**
+* [Érgonomie de Communecter](https://www.communecter.org/#@codesign)
 * [FAQ Vidéo](https://www.communecter.org/#@faqVideo)
 * [Tuto Communecter](https://www.communecter.org/#@tutoCommunecter)
-* [Communication Communecter](https://www.communecter.org/#@communicationCommunecter)
-* [Radio Pixel-Humain](https://www.communecter.org/#@radio-ph)
+* **[Radio Pixel-Humain](https://www.communecter.org/#@radio-ph)**
 
 ### COMMUNAUTÉ CONTRIBUTEURS
 * **[Communecter](https://www.communecter.org/#@communecter)**
