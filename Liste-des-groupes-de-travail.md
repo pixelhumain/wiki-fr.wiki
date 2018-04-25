@@ -1,6 +1,7 @@
 # Liste des groupes de travail
 
 _Mise à jour le 25/04/18_
+
 Les URL en gras sont les groupes les plus actifs.
 
 ### ACCOMPAGNEMENT / DOCUMENTATION
