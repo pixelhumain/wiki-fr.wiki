@@ -20,12 +20,13 @@
 * [[Code social]]
 * [[Modèle économique]]
 
-### 👨‍👧‍👧 - Communauté
+### 👨‍👧‍👧 - Pixel Humain (communauté)
 * [[Devenir ambassadeur]]
 * [[Liste des visioconférences]]
 * [[Organiser une visioconférence]]
 * [[Comment prendre des décisions]]
 * [[Discussion]]
+* [[Liste des groupes de travail]]
 
 ### 📗 - Guide utilisateur
 * [[Premiers pas]]
