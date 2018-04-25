@@ -12,7 +12,7 @@
 * [FAQ Vidéo](https://www.communecter.org/#@faqVideo)
 * [Tuto Communecter](https://www.communecter.org/#@tutoCommunecter)
 * [Communication Communecter](https://www.communecter.org/#@communicationCommunecter)
-* [La CO-Radio](https://www.communecter.org/#@laCoradio)
+* [Radio Pixel-Humain](https://www.communecter.org/#@radio-ph)
 
 ### COMMUNAUTÉ CONTRIBUTEURS
 * **[Communecter](https://www.communecter.org/#@communecter)**
