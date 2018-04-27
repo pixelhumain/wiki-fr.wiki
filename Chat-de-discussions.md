@@ -33,16 +33,16 @@ Quand une personne est concernée par votre message, mentionnez là en tapant `@
 > Pour contacter quelqu'un via le chat il faut que cette personne l'ai utilisé au moins une fois.
 
 #### Application mobile (Android et iOS)
-> [Téléchargement](https://rocket.chat/download).
+> [Télécharger](https://rocket.chat/download)
 
-##### Indiquez l'adresse du chat (chat.communecter.org)
+##### 1. Indiquez l'adresse du chat (chat.communecter.org)
 ![](https://cloud.co.tools/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=Screenshot_20180427-112101.png&t=yiQyiztw5Py6zwF&scalingup=0)
 
-##### Identifiez vous avec votre adresse et mot de passe Communecter
+##### 2. Identifiez vous avec votre adresse et mot de passe Communecter
 ![](https://cloud.co.tools/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=Screenshot_20180427-112214.png&t=tCcgd2zjAHzt2GX&scalingup=0)
 
-##### Interface
+##### 3. Interface
 ![](https://cloud.co.tools/index.php/s/fKDHAY6bZCiFpx5/preview)
-1. **Configuration**. Ce menu permet d'ajouter d'autres Rocket.Chat comme chat.lescommuns.org ou chat.alternatiba.eu.
-2. **Trier vos discussions**. Vous pouvez les trier selon leurs activités (les non-lu en haut) et/ou par type (discussions privées et public).
+1. **Configuration**. Ce menu permet d'ajouter d'autres instances Rocket.Chat comme [chat.lescommuns.org](http://chat.lescommuns.org/) ou [chat.alternatiba.eu](http://chat.alternatiba.eu/).
+2. **Trier vos discussions**. Vous pouvez les grouper par activité (les non-lu en haut) et par type (discussions privées et public).
 3. **Liste de vos discussions**. Cliquez pour discuter.
