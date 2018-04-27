@@ -4,12 +4,11 @@ _Traduction anglaise: [Chat discussions](https://github.com/pixelhumain/wiki-en/
 ## Présentation
 Le chat permet de discuter entre membres d'une même communauté, d'échanger des fichiers et même de faire des visioconférences.
 
-## Utilisation
-### Accès au chat
-#### Accès rapide
+## Accès au chat
+### Accès rapide
 ![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=617&a=true&file=Capture%2520d%25E2%2580%2599%25C3%25A9cran_2017-10-09_15-48-52.png&t=g5pS5zdesAwqO5n&scalingup=0)
 
-#### chat.communecter.org
+### chat.communecter.org
 [chat.communecter.org](https://chat.communecter.org/) permet de se connecter au chat sans passer par Communecter. Dans ce cas, utilisez les mêmes identifiants que lorsque vous vous connectez communecter.org.
 
 ### Rejoindre une discussion
@@ -18,8 +17,8 @@ Si l'édition libre est désactivée, il faut obligatoirement être membre de l'
 
 ![](https://framapic.org/qBN9vElfxl7P/PkZyLncJ6eOs.png)
 
-### Fonctionnement
-#### Dans votre navigateur
+## Fonctionnement
+### Dans votre navigateur
 ![](https://cloud.co.tools/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=chat.png&t=23eEbm8JkLB4rtT&scalingup=0)
 
 1. **Préférences** générale. Vous pouvez, par exemple, choisir de trier vos discussions selon leurs activités (les non-lu en haut), paramétrer vos notifications ou changer la langue de l'interface
@@ -32,16 +31,16 @@ Quand une personne est concernée par votre message, mentionnez là en tapant `@
 
 > Pour contacter quelqu'un via le chat il faut que cette personne l'ai utilisé au moins une fois.
 
-#### Application mobile (Android et iOS)
+### Via l'application mobile (Android et iOS)
 > [Télécharger](https://rocket.chat/download)
 
-##### 1. Indiquez l'adresse du chat (chat.communecter.org)
+#### 1. Indiquez l'adresse du chat (chat.communecter.org)
 ![](https://cloud.co.tools/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=Screenshot_20180427-112101.png&t=yiQyiztw5Py6zwF&scalingup=0)
 
-##### 2. Identifiez vous avec votre adresse et mot de passe Communecter
+#### 2. Identifiez vous avec votre adresse et mot de passe Communecter
 ![](https://cloud.co.tools/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=Screenshot_20180427-112214.png&t=tCcgd2zjAHzt2GX&scalingup=0)
 
-##### 3. Interface
+#### 3. Interface
 ![](https://cloud.co.tools/index.php/s/fKDHAY6bZCiFpx5/preview)
 1. **Configuration**. Ce menu permet d'ajouter d'autres instances Rocket.Chat comme [chat.lescommuns.org](http://chat.lescommuns.org/) ou [chat.alternatiba.eu](http://chat.alternatiba.eu/).
 2. **Trier vos discussions**. Vous pouvez les grouper par activité (les non-lu en haut) et par type (discussions privées et public).
