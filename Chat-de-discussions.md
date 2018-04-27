@@ -42,7 +42,7 @@ Quand une personne est concernée par votre message, mentionnez là en tapant `@
 ![](https://cloud.co.tools/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=Screenshot_20180427-112214.png&t=tCcgd2zjAHzt2GX&scalingup=0)
 
 ##### Interface
-![](https://cloud.co.tools/index.php/s/K9bHtpmkxTAjqjj/preview)
+![](https://cloud.co.tools/index.php/s/fKDHAY6bZCiFpx5/preview)
 1. **Configuration**. Ce menu permet d'ajouter d'autres Rocket.Chat comme chat.lescommuns.org ou chat.alternatiba.eu.
 2. **Trier vos discussions**. Vous pouvez les trier selon leurs activités (les non-lu en haut) et/ou par type (discussions privées et public).
 3. **Liste de vos discussions**. Cliquez pour discuter.
