@@ -20,3 +20,14 @@ Communecter vous sera particulièrerement utile si votre écosystème y est pré
 3. Commencez à référencer vos projets et/ou évènements à venir si vous en avez
 4. Postez un petit message d'arrivée sur le Live 😃
 4. Expérimentez le [[Chat de discussions]] et l' [[Espace coopératif]]
+
+## Questions fréquentes
+**Puis-je créer un compte pour mon organisation ?**
+Étant donné que toutes les initiatives d'un territoire partent des individus il n'y a pas de compte spécial pour les organisations.
+Une fois connecté, n'importe quel citoyen peut créer une organisation, un évènement ou un projet.
+
+**Mon projet existe déjà sur la plateforme, comment puis-je modifier sa fiche ?**
+Par défaut toutes les fiches sont en édition libre. Si c'est le cas de votre projet, vous avez juste besoin d'être connecté pour accéder aux boutons d'édition. Si l'édition libre a été désactivé seul les membres peuvent modifier les informations. En savoir + : [[Rôles]].
+
+**Je ne veux pas que n'importe qui puisse modifier les informations de mon projet. Comment limiter cet accès ?**
+Rejoignez l'évènement, le projet ou l'organisation en tant qu'administrateur puis cliquez sur Paramètres > Paramètres de confidentialités.
