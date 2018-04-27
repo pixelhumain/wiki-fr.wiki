@@ -19,8 +19,7 @@ Si l'édition libre est désactivée, il faut obligatoirement être membre de l'
 ![](https://framapic.org/qBN9vElfxl7P/PkZyLncJ6eOs.png)
 
 ### Fonctionnement
-En plus du classique champs de texte voici quelques autres éléments de l'interface : 
-
+#### Dans votre navigateur
 ![](https://cloud.co.tools/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=chat.png&t=23eEbm8JkLB4rtT&scalingup=0)
 
 1. **Préférences** générale. Vous pouvez, par exemple, choisir de trier vos discussions selon leurs activités (les non-lu en haut), paramétrer vos notifications ou changer la langue de l'interface
@@ -33,4 +32,6 @@ Quand une personne est concernée par votre message, mentionnez là en tapant `@
 
 > Pour contacter quelqu'un via le chat il faut que cette personne l'ai utilisé au moins une fois.
 
-Rocket.chat existe en [appli Android, iOS, Windows, MacOS et Linux.](https://rocket.chat/download).
+#### Application mobile (Android et iOS)
+> [Lien de de téléchargement](https://rocket.chat/download).
+
