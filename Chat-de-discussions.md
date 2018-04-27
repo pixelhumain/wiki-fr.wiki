@@ -21,12 +21,12 @@ Si l'édition libre est désactivée, il faut obligatoirement être membre de l'
 ### Fonctionnement
 En plus du classique champs de texte voici quelques autres éléments de l'interface : 
 
-![](https://framapic.org/WH6ge4LMDhHY/HuZrfrFKBFYl.png)
+![](https://cloud.co.tools/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=chat.png&t=23eEbm8JkLB4rtT&scalingup=0)
 
-1. **Outils** associés à la discussion en cours : recherche, liste des parrticipants, liste des fichiers, etc.. Ce menu vous permet également de lancer une visioconférence.
-2. **Préférences** générale. Vous pouvez, par exemple, choisir de trier vos discussions selon leurs activités (les non-lu en haut), paramétrer vos notifications ou changer la langue de l'interface.
-3. **Envoi de fichiers** et publication de messages audio ou vidéo.
-4. **Liste de vos discussions**
+1. **Préférences** générale. Vous pouvez, par exemple, choisir de trier vos discussions selon leurs activités (les non-lu en haut), paramétrer vos notifications ou changer la langue de l'interface
+2. **Outils** associés à la discussion en cours : recherche, liste des participants, liste des fichiers, etc.. Ce menu vous permet également de lancer une visioconférence
+3. **Liste de vos discussions**
+4. **Envoi de fichiers** et publication de messages audio ou vidéo
 
 Quand une personne est concernée par votre message, mentionnez là en tapant `@[son pseudo]` à l'intérieur du message.
 `@all` notifie tous les partipants à la discussion.
