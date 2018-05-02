@@ -37,7 +37,7 @@ Quand une personne est concernée par votre message, mentionnez là en tapant `@
 #### Configuration
 ![](https://scontent.frun1-1.fna.fbcdn.net/v/t1.0-9/31723291_1775845939140603_7045420857224593408_n.png?_nc_cat=0&oh=0041c82812c7dece88a7dfe5022d5df0&oe=5B605C02)
 
-#### 3. Interface
+#### Interface
 ![](https://cloud.co.tools/index.php/s/fKDHAY6bZCiFpx5/preview)
 1. **Configuration**. Ce menu permet d'ajouter d'autres instances Rocket.Chat comme [chat.lescommuns.org](http://chat.lescommuns.org/) ou [chat.alternatiba.eu](http://chat.alternatiba.eu/).
 2. **Trier vos discussions**. Vous pouvez les grouper par activité (les non-lu en haut) et par type (discussions privées et public).
