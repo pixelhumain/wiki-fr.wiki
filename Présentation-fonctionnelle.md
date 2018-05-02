@@ -56,12 +56,12 @@ Ils sont utilisés pour référencer des endroits où se trouvent du matériel o
 
 ![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=pointdinteretseul.png&t=KjWJ7mAr2ny2MLc&scalingup=0)
 
-### Ressources
+### Ressource
 C'est une offre ou un besoin de service, compétence ou matériel.
 
 ![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=ressource.png&t=d5JfGbrAJw4KXPH&scalingup=0)
 
-### Annonces
+### Annonce
 Une annonce est utile pour vendre, louer, donner du matériel, ou pour chercher un emploi.
 
 ![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=entrepriseseul.png&t=icGpH5P6qRct5K7&scalingup=0)
