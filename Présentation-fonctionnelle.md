@@ -32,17 +32,21 @@ Ces éléments peuvent afficher les mêmes informations qu'un citoyen (agenda, p
 La section **[Nos valeurs](https://wiki.communecter.org/fr/evaluer-une-organisation-ou-un-projet.html)** est disponible pour les organisations et projets.
 Une fois créé, ces éléments sont trouvable via le moteur de recherche et apparaissent dans le journal de l'élément parent qui est la plupart du temps celui du citoyen qui l'a créé.
 
-![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=Capture%2520du%25202018-05-02%252015-44-49.png&t=GBEEBK5GMgSZwGA&scalingup=0)
-
-#### Organisations
+#### Organisation
 C'est un groupement d'individu obligatoirement typé dans une de ces catégories : **Association**, **Groupe**, **Entreprise** ou **Service public**.
+
+![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=entrepriseseul.png&t=syg3t2g43qgoJLL&scalingup=0)
 
 #### Projet
 Les projets sont des actions délimités dans le temps.
 
+![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=projetseul.png&t=bRbqwbBcmZz42TP&scalingup=0)
+
 #### Événement
 Les évènements apparaissent dans l'AGENDA.
 Un évènement (ex : un festival) peut créer des sous-évènements (ex : concerts, conférences, ...) qui apparaitront dans l'onglet **Programme**.
+
+![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=evenementseul.png&t=gyi58FJas3KBCpD&scalingup=0)
 
 ### Petits éléments
 Les petits éléments sont obligatoirement déclarés par un élément principal. Il est possible de les décrire succinctement et d'y associer une photo.
@@ -50,11 +54,17 @@ Les petits éléments sont obligatoirement déclarés par un élément principal
 #### Point d'intérêt
 Ils sont utilisés pour référencer des endroits où se trouvent du matériel ou des œuvres installées dans un lieu public. Exemples : compost, graffiti, scène de concert, toilettes, …
 
+![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=pointdinteretseul.png&t=KjWJ7mAr2ny2MLc&scalingup=0)
+
 #### Ressources
 C'est une offre ou un besoin de service, compétence ou matériel.
 
+![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=ressource.png&t=d5JfGbrAJw4KXPH&scalingup=0)
+
 #### Annonces
 Une annonce est utile pour vendre, louer, donner du matériel, ou pour chercher un emploi.
+
+![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=entrepriseseul.png&t=icGpH5P6qRct5K7&scalingup=0)
 
 ## Fonctionnalités supplémentaires
 - **Cartographie interne** : tous les éléments étant géolocalisés on peut afficher une cartographie interactive des données de la page affichée (résultat de recherche, agenda d'une ville, liste des projets d'une organisation, ...)
