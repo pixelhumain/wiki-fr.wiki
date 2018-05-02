@@ -12,6 +12,17 @@
 - **MESSAGERIE** : outil de discussions instantanées
 - **GESTIONNAIRE DE FICHIERS ET D'URL** : agréger de la connaissance et partage de listes de liens
 
+## Fonctionnalités supplémentaires
+- **Cartographie interne** : tous les éléments étant géolocalisés on peut afficher une cartographie interactive des données de la page affichée (résultat de recherche, agenda d'une ville, liste des projets d'une organisation, ...)
+- **Tags** : permet de classer les éléments par thème
+- **S'abonner** : pour retrouver l'actualité de n'importe élément dans l'accueil
+- **Inviter** : pour ajouter des membres sur un élément, possibilité d'inviter par mail et de créer des rôles (ex : organisateur, partenaires, ...)
+- **Publier** : pour afficher un message sur le journal d'un élément, possibilité de choisir l'audience de la publication et de mentionner des citoyens et organisations
+- **Internationalisation** : pour changer de pays (langue de l'interface et lieux proposés)
+- **Espaces commentaires**
+- **Exporter** : récupérer son profil en JSON
+- **Visualisation en graphes** : un graphe interactif des écosystèmes présents dans Communecter
+
 ## Éléments principaux
 Chaque élément principal possède une URL propre permettant d'accéder à une fiche de présentation de son écosystème.
 
@@ -69,14 +80,3 @@ C'est une offre ou un besoin de service, compétence ou matériel.
 Une annonce est utile pour vendre, louer, donner du matériel, ou pour chercher un emploi.
 
 ![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=entrepriseseul.png&t=icGpH5P6qRct5K7&scalingup=0)
-
-## Fonctionnalités supplémentaires
-- **Cartographie interne** : tous les éléments étant géolocalisés on peut afficher une cartographie interactive des données de la page affichée (résultat de recherche, agenda d'une ville, liste des projets d'une organisation, ...)
-- **Tags** : permet de classer les éléments par thème
-- **S'abonner** : pour retrouver l'actualité de n'importe élément dans l'accueil
-- **Inviter** : pour ajouter des membres sur un élément, possibilité d'inviter par mail et de créer des rôles (ex : organisateur, partenaires, ...)
-- **Publier** : pour afficher un message sur le journal d'un élément, possibilité de choisir l'audience de la publication et de mentionner des citoyens et organisations
-- **Internationalisation** : pour changer de pays (langue de l'interface et lieux proposés)
-- **Espaces commentaires**
-- **Exporter** : récupérer son profil en JSON
-- **Visualisation en graphes** : un graphe interactif des écosystèmes présents dans Communecter
