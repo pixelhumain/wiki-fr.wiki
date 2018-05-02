@@ -7,12 +7,13 @@
 - **ENTRAIDE** : proposez et recherchez des ressources humaines ou matérielles
 
 ## Outils
-- **ESPACE COOPÉRATIF** : outil de gouvernance pour les projets et organisations
+- **ESPACE COOPÉRATIF** : outil de gouvernance pour les projets et les organisations
 - **NETWORK** : création de cartes personnalisées
 - **MESSAGERIE** : outil de discussions instantanées
+- **GESTIONNAIRE DE FICHIERS ET D'URL** : agréger de la connaissance et partage de listes de liens
 
 ## Éléments principaux
-Chaque élément possède une URL propre, et peut déclarer les sous-éléments suivants : **Ressource**, **Projet** et **Évènement**.
+Chaque élément principal possède une URL propre permettant d'accéder à une fiche de présentation de son écosystème.
 
 ![](https://hackmd.co.tools/uploads/upload_c76df984ccf77234ec4246f1f1616c4b.png)
 
@@ -44,25 +45,23 @@ Les évènements apparaissent dans l'AGENDA.
 Un évènement (ex : un festival) peut créer des sous-évènements (ex : concerts, conférences, ...) qui apparaitront dans l'onglet **Programme**.
 
 ### Petits éléments
+Les petits éléments sont obligatoirement déclarés par un élément principal. Il est possible de les décrire succinctement et d'y associer une photo.
+
 #### Point d'intérêt
 Ils sont utilisés pour référencer des endroits où se trouvent du matériel ou des œuvres installées dans un lieu public. Exemples : compost, graffiti, scène de concert, toilettes, …
 
-N'importe quel élément principal peut créer un point d'intérêt.
-
-Ils ne peuvent rien créer et ils possèdent une description très succinte.
-
 #### Ressources
+C'est une offre ou un besoin de service, compétence ou matériel.
 
 #### Annonces
+Une annonce est utile pour vendre, louer, donner du matériel, ou pour chercher un emploi.
 
-## Fonctionnalités
+## Fonctionnalités supplémentaires
 - **Cartographie interne** : tous les éléments étant géolocalisés on peut afficher une cartographie interactive des données de la page affichée (résultat de recherche, agenda d'une ville, liste des projets d'une organisation, ...)
 - **Tags** : permet de classer les éléments par thème
 - **S'abonner** : pour retrouver l'actualité de n'importe élément dans l'accueil
 - **Inviter** : pour ajouter des membres sur un élément, possibilité d'inviter par mail et de créer des rôles (ex : organisateur, partenaires, ...)
 - **Publier** : pour afficher un message sur le journal d'un élément, possibilité de choisir l'audience de la publication et de mentionner des citoyens et organisations
-- **Point d'intérêt** : géolocaliser de petits éléments (composts, oeuvres,  ...)
-- **Gestionnaire de fichiers et d'URLs** : pour agréger de la connaissance ou partager une liste de liens
 - **Internationalisation** : pour changer de pays (langue de l'interface et lieux proposés)
 - **Espaces commentaires**
 - **Exporter** : récupérer son profil en JSON
