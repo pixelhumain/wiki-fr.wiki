@@ -4,7 +4,7 @@ _Traduction anglaise: [Discover Communecter](https://github.com/pixelhumain/wiki
 ## Liste de présentations
 - [Introduction à Communecter en 4 images](https://framaslides.org/share/5a575dc2f26550.93105445)
 - [Communecter sur le site d'Open Atlas](http://open-atlas.org/communecter/)
-- [Liste des fonctionnalités](https://hackmd.co.tools/s/BJXs0YJob)
+- [[Présentation fonctionnelle]]
 - [Présentations vidéos](https://wiki.communecter.org/fr/liste-des-visioconf%C3%A9rences.html)
 - [Pourquoi et comment partager votre connaissance du territoire ?](https://hackmd.io/p/HJEqz8Abz)
 - [Nos réponses à des appels à projets](https://wiki.communecter.org/fr/rechercher-des-financements.html)
