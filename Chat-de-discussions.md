@@ -5,10 +5,10 @@ _Traduction anglaise: [Chat discussions](https://github.com/pixelhumain/wiki-en/
 Le chat permet de discuter entre membres d'une même communauté, d'échanger des fichiers et même de faire des visioconférences.
 
 ## Accès au chat
-### Accès rapide
+### Accès rapide dans Communecter
 ![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=617&a=true&file=Capture%2520d%25E2%2580%2599%25C3%25A9cran_2017-10-09_15-48-52.png&t=g5pS5zdesAwqO5n&scalingup=0)
 
-### chat.communecter.org
+### Accès direct sans passer par Communecter
 [chat.communecter.org](https://chat.communecter.org/) permet de se connecter au chat sans passer par Communecter. Dans ce cas, utilisez les mêmes identifiants que lorsque vous vous connectez communecter.org.
 
 ### Rejoindre une discussion
@@ -34,11 +34,8 @@ Quand une personne est concernée par votre message, mentionnez là en tapant `@
 ### Via l'application mobile (Android et iOS)
 > [Télécharger](https://rocket.chat/download)
 
-#### 1. Indiquez l'adresse du chat (chat.communecter.org)
-![](https://cloud.co.tools/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=Screenshot_20180427-112101.png&t=yiQyiztw5Py6zwF&scalingup=0)
-
-#### 2. Identifiez vous avec votre adresse et mot de passe Communecter
-![](https://cloud.co.tools/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=Screenshot_20180427-112214.png&t=tCcgd2zjAHzt2GX&scalingup=0)
+#### Configuration
+![](https://scontent.frun1-1.fna.fbcdn.net/v/t1.0-9/31723291_1775845939140603_7045420857224593408_n.png?_nc_cat=0&oh=0041c82812c7dece88a7dfe5022d5df0&oe=5B605C02)
 
 #### 3. Interface
 ![](https://cloud.co.tools/index.php/s/fKDHAY6bZCiFpx5/preview)
