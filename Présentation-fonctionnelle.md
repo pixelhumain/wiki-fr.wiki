@@ -53,6 +53,8 @@ Un évènement (ex : un festival) peut créer des sous-évènements (ex : concer
 ## Petits éléments
 Les petits éléments sont obligatoirement déclarés par un élément principal. Ils possèdent une description succincte et il est possible d'y associer une photo.
 
+> Ces éléments s'ouvrent dans un simple panneau latéral, contrairement aux éléments principaux qui possèdent une fiche complète.
+
 ### Point d'intérêt
 Ils sont utilisés pour référencer des endroits où se trouvent du matériel ou des œuvres installées dans un lieu public. Exemples : compost, graffiti, scène de concert, toilettes, …
 
