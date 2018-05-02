@@ -23,14 +23,16 @@ L'individu est à la source de tous ce qu'on trouve sur Communecter.
 > Pour créer et gérer une organisation il faut d'abord se créer un compte en tant qu'individu.
 
 En plus des informations de bases disponibles dans **À propos**, l'**Agenda** affiche les évènements auxquels le citoyen participe. On a également accès aux **Projets** auxquels il contribue, ainsi qu'aux **Ressources** et **Annonces** qu'il a déclaré.
+
 **Photos** ouvre sa galerie publique, et **Librairie** permet d'accèder aux URL et documents partagées.
 L'onglet **Communauté** liste les éléments auquel il est abonné, les utilisateus·ice·s qui souhaitent recevoir son actualité et les organisations dont il est membre.
+
 Une liste de ses **Points d'intérêts** est accessible et n'importe qui peut créer des **Collections** d'éléments pour naviguer plus rapidement.
 
 ### Organisations, projets et évènements
 Ces éléments peuvent afficher les mêmes informations qu'un citoyen (agenda, projets, communauté, etc..) et possède une rubrique **Nous contacter**.
-La section **[Nos valeurs](https://wiki.communecter.org/fr/evaluer-une-organisation-ou-un-projet.html)** est disponible pour les organisations et projets.
-Une fois créé, ces éléments sont trouvable via le moteur de recherche et apparaissent dans le journal de l'élément parent qui est la plupart du temps celui du citoyen qui l'a créé.
+
+> La section **[Nos valeurs](https://wiki.communecter.org/fr/evaluer-une-organisation-ou-un-projet.html)** est disponible pour les organisations et projets.
 
 #### Organisation
 C'est un groupement d'individu obligatoirement typé dans une de ces catégories : **Association**, **Groupe**, **Entreprise** ou **Service public**.
@@ -49,7 +51,7 @@ Un évènement (ex : un festival) peut créer des sous-évènements (ex : concer
 ![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=evenementseul.png&t=gyi58FJas3KBCpD&scalingup=0)
 
 ## Petits éléments
-Les petits éléments sont obligatoirement déclarés par un élément principal. Il est possible de les décrire succinctement et d'y associer une photo.
+Les petits éléments sont obligatoirement déclarés par un élément principal. Ils possèdent une description succincte et il est possible d'y associer une photo.
 
 ### Point d'intérêt
 Ils sont utilisés pour référencer des endroits où se trouvent du matériel ou des œuvres installées dans un lieu public. Exemples : compost, graffiti, scène de concert, toilettes, …
