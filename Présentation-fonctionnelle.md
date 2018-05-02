@@ -28,7 +28,7 @@ Une liste de ses **Points d'intérêts** est accessible et n'importe qui peut cr
 
 ### Organisations, projets et évènements
 Ces éléments peuvent afficher les mêmes informations qu'un citoyen (agenda, projets, communauté, etc..) et possède une rubrique **Nous contacter**.
-La section **Nos valeurs** est disponible pour les organisations et projets.
+La section **[Nos valeurs](https://wiki.communecter.org/fr/evaluer-une-organisation-ou-un-projet.html)** est disponible pour les organisations et projets.
 Une fois créé, ces éléments sont trouvable via le moteur de recherche et apparaissent dans le journal de l'élément parent qui est la plupart du temps celui du citoyen qui l'a créé.
 
 ![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=Capture%2520du%25202018-05-02%252015-44-49.png&t=GBEEBK5GMgSZwGA&scalingup=0)
