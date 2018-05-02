@@ -30,7 +30,7 @@
 
 ### 📗 - Guide utilisateur
 * [[Premiers pas]]
-* [[Présentation fonctionelle]]
+* [[Présentation fonctionnelle]]
 * [[Moteur de recherche]]
 * [[Les cartes]]
 * [[Evaluer une organisation ou un projet]]
