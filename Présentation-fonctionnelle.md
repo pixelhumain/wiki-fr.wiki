@@ -48,20 +48,20 @@ Un évènement (ex : un festival) peut créer des sous-évènements (ex : concer
 
 ![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=evenementseul.png&t=gyi58FJas3KBCpD&scalingup=0)
 
-### Petits éléments
+## Petits éléments
 Les petits éléments sont obligatoirement déclarés par un élément principal. Il est possible de les décrire succinctement et d'y associer une photo.
 
-#### Point d'intérêt
+### Point d'intérêt
 Ils sont utilisés pour référencer des endroits où se trouvent du matériel ou des œuvres installées dans un lieu public. Exemples : compost, graffiti, scène de concert, toilettes, …
 
 ![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=pointdinteretseul.png&t=KjWJ7mAr2ny2MLc&scalingup=0)
 
-#### Ressources
+### Ressources
 C'est une offre ou un besoin de service, compétence ou matériel.
 
 ![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=ressource.png&t=d5JfGbrAJw4KXPH&scalingup=0)
 
-#### Annonces
+### Annonces
 Une annonce est utile pour vendre, louer, donner du matériel, ou pour chercher un emploi.
 
 ![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=entrepriseseul.png&t=icGpH5P6qRct5K7&scalingup=0)
