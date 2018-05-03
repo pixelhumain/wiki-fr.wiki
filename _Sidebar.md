@@ -31,6 +31,7 @@
 ### 📗 - Guide utilisateur
 * [[Premiers pas]]
 * [[Présentation fonctionnelle]]
+* [[Les éléments]]
 * [[Moteur de recherche]]
 * [[Les cartes]]
 * [[Evaluer une organisation ou un projet]]
