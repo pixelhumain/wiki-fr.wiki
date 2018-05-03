@@ -2,6 +2,8 @@
 ## Présentation
 Communecter est une base de données libre et géolocalisée des acteurs et des activités. Pour développer l'outil il a fallut définir plus précisement ce qu'on entendait par _acteurs_ et _activités_.
 
+> Pour aller plus loin : [Une base de données des acteurs et des activités de nos territoires : pourquoi et pour qui ?](http://open-atlas.org/une-base-de-donnees-des-acteurs-et-des-activites-de-nos-territoires-pourquoi-et-pour-qui/)
+
 Les éléments regroupent une majorité (si ce n'est la totalité) des formes d'interactions sociales que nous trouvons dans nos territoires.
 
 ## Éléments principaux
