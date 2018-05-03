@@ -23,6 +23,7 @@ La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelh
 * Générer des newsletter à partir des publications d'une organisation
 * [Imprimer le calendrier d'un thème et/ou d'un lieu](https://chat.lescommuns.org/channel/co_amelioration?msg=y38KKu7jweXp8nxRA)
 * [Possibilité de se désinscrire](https://chat.communecter.org/group/codev?msg=PugjYZvPzvAq34zfx)
+* [Ajouter Minds et Scuttlebutt dans les réseaux sociaux](https://www.communecter.org/#page.type.news.id.5ae99a2040bb4e7f05749e0d)
 
 ### Ergonomie
 * Mettre une image par défaut pour les bannières et photos de profil.
@@ -36,6 +37,8 @@ La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelh
 * [Nouveau design pour "À propos"](https://github.com/pixelhumain/co2/issues/800)
 * [Unifier les publications récentes provenant d'une même personne](https://chat.communecter.org/channel/CO?msg=G6mWZwtdiKEryykBd)
 * [Intégrer le choix de la zone géographique dans la barre de navigation fixe](https://chat.communecter.org/channel/CO?msg=G6mWZwtdiKEryykBd)
+* [Rendre l'avatar de l'utilisateur cliquable](https://www.communecter.org/#page.type.news.id.5ae9c6c540bb4ef30c749df3)
+* [Ajouter un message d'avertissement si l'on quitte la page alors que l'on saisit un post](https://www.communecter.org/#page.type.news.id.5ae9c6c540bb4ef30c749df3)
 
 ### Cartographie
 * [Pouvoir cartographier des friches et des espaces dans communecter, même si ce sont des objets qui sont des surfaces plutôt que des points](https://chat.lescommuns.org/channel/co_scrum?msg=S67oSJbzqFNnP9HtD)
