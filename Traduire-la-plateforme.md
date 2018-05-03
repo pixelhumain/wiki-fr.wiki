@@ -18,6 +18,20 @@ Pour qu'il soit en espagnol, voici la transformation à effectuer : `"Hello"=>"H
 Si vous tombez sur ce cas : `{who} is following {where}" => "{who} suit {where}"`
 Il suffit de garder le `{who}` et le `{where}` et de traduire le reste. Dans cet exemple `{who}` représente la personne faisant l'action et `{where}` représente la personne suivie.
 
+## Etapes pratiques
+
+La première étape est, que vous obtenez vous-même un compte sur https://github.com/ .
+
+Sur http://qa.communecter.org/co2/test/Msg nous recevons pour l'instant nos "tâches", que nous traduisons dans les fichiers appropriés dans le respect de notre langue.
+
+Ce https://github.com/pixelhumain/co2/files/1932418/simplescreenrecorder-2018-04-20_16.06.32.mkv.zip est une vidéo sur écran, comment faire une demande de pull en github et utiliser la machine https://www.deepl.com/translator qui est disponible pour quelques langues européennes, mais qui s'est avérée être meilleure que http://translate.google.com/ .
+
+Les répertoires pour les traductions sont ici :
+https://github.com/pixelhumain/pixelhumain/tree/master/ph/protected/messages/es
+https://github.com/pixelhumain/pixelhumain/tree/master/ph/protected/messages/fr
+https://github.com/pixelhumain/pixelhumain/tree/master/ph/protected/messages/de
+https://github.com/pixelhumain/pixelhumain/tree/master/ph/protected/messages/it
+
 ## Fichiers
 
 | Nom de fichier | Description | Français                                                                                               | Espagnol                                                                                                | Allemand                                                                                                |
