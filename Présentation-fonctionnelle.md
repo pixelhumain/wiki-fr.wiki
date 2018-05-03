@@ -9,7 +9,7 @@
 ## Outils
 - **[ESPACE COOPÉRATIF](https://wiki.communecter.org/fr/espace-coop%C3%A9ratif.html)** : outil de gouvernance pour les projets et les organisations
 - **[NETWORK](https://wiki.communecter.org/fr/network---cr%C3%A9er-une-carte.html)** : création de cartes personnalisées
-- **MESSAGERIE** : outil de discussions instantanées
+- **[MESSAGERIE](https://wiki.communecter.org/fr/chat-de-discussions.html)** : outil de discussions instantanées
 - **GESTIONNAIRE DE FICHIERS ET D'URL** : agréger de la connaissance et partage de listes de liens
 
 ## Fonctionnalités supplémentaires
