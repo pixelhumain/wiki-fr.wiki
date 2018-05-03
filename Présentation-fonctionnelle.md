@@ -1,14 +1,14 @@
 # Présentation fonctionnelle de Communecter.org
 ## Applications
-- **RECHERCHER** : retrouver les acteurs d'un territoire
+- **[RECHERCHER](https://wiki.communecter.org/fr/moteur-de-recherche.html)** : retrouver les acteurs d'un territoire
 - **EN LIVE** : actualité localisée
 - **AGENDA** : calendrier des actions locales
 - **PLACE DE MARCHÉ** : vendez des biens et des services
 - **ENTRAIDE** : proposez et recherchez des ressources humaines ou matérielles
 
 ## Outils
-- **ESPACE COOPÉRATIF** : outil de gouvernance pour les projets et les organisations
-- **NETWORK** : création de cartes personnalisées
+- **[ESPACE COOPÉRATIF](https://wiki.communecter.org/fr/espace-coop%C3%A9ratif.html)** : outil de gouvernance pour les projets et les organisations
+- **[NETWORK](https://wiki.communecter.org/fr/network---cr%C3%A9er-une-carte.html)** : création de cartes personnalisées
 - **MESSAGERIE** : outil de discussions instantanées
 - **GESTIONNAIRE DE FICHIERS ET D'URL** : agréger de la connaissance et partage de listes de liens
 
