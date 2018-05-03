@@ -24,7 +24,7 @@ La première étape est, que vous obtenez vous-même un compte sur [github](http
 
 Sur [travaux de traduction](http://qa.communecter.org/co2/test/Msg) nous recevons pour l'instant nos "tâches", que nous traduisons dans les fichiers appropriés dans le respect de notre langue.
 
-Ce est une [vidéo sur écran](https://github.com/pixelhumain/co2/files/1932418/simplescreenrecorder-2018-04-20_16.06.32.mkv.zip), comment faire une demande de pull en github et utiliser la machine [deepl.com](https://www.deepl.com/translator) qui est disponible pour quelques langues européennes, mais qui s'est avérée être meilleure que [google](http://translate.google.com/) .
+Ce est une [vidéo sur écran](https://github.com/pixelhumain/co2/files/1932418/simplescreenrecorder-2018-04-20_16.06.32.mkv.zip) (.mkv), comment faire une demande de pull en github et utiliser la machine [deepl.com](https://www.deepl.com/translator) qui est disponible pour quelques langues européennes, mais qui s'est avérée être meilleure que [google](http://translate.google.com/) .
 
 Les répertoires pour les traductions sont ici :
 
