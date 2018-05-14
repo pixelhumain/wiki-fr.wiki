@@ -14,6 +14,7 @@
 
 ## Fonctionnalités supplémentaires
 - **[Cartographie interne](https://wiki.communecter.org/fr/les-cartes.html)** : tous les éléments étant géolocalisés on peut afficher une cartographie interactive des données de la page affichée (résultat de recherche, agenda d'une ville, liste des projets d'une organisation, ...)
+- **Sondages** : questionnaire à choix multiple diffusable dans le live
 - **Tags** : permet de classer les éléments par thème
 - **S'abonner** : pour retrouver l'actualité de n'importe élément dans l'accueil
 - **Inviter** : pour ajouter des membres sur un élément, possibilité d'inviter par mail et de créer des rôles (ex : organisateur, partenaires, ...)
