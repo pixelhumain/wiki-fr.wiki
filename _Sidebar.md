@@ -38,6 +38,7 @@
 * [[Espace coopératif]]
 * [[Rôles]]
 * [[Chat de discussions]]
+* [[Sondages]]
 * [[Application mobile]]
 * [[Importer des données]]
 * [[Network - Créer une carte]]
