@@ -80,7 +80,7 @@ Avant de pouvoir passer à l'étape suivante, il est impératif de :
 * faire au moins une assignation dans le mapping
 * avoir renseigné la `key` dans le champ adéquat
 
-> `key` permet de savoir que cet élément a été créé dans le contexte de cette importation. On peut renseigner `key` à la création d'une carte pour afficher tous les points que vous venez d'importer.
+> `key` permet d'identifier les éléments créé dans le contexte de cette importation. On peut renseigner `key` à la création d'une carte pour afficher tous les points que vous venez d'importer.
 
 #### Champs obligatoires selon le type d'élément
 
