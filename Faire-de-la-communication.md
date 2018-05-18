@@ -22,7 +22,7 @@ Seuls Mastodon, Facebook et Twitter sont régulièrerement utilisés.
 * Screenshots du site : https://cloud.communecter.org/index.php/s/cu9MKHDuE9sogeU
 
 ## Revue de presse
-* 17/05/18 - [LeMonde.fr](http://www.lemonde.fr/smart-cities/article/2018/05/17/un-reseau-social-par-et-pour-les-territoires_5300585_4811534.html)
+* 17/05/18 - [Le Monde.fr](http://www.lemonde.fr/smart-cities/article/2018/05/17/un-reseau-social-par-et-pour-les-territoires_5300585_4811534.html)
 * 14/03/18 - [Radio pays de Gueret](https://radiopaysdegueret.bandcamp.com/track/cummunecter)
 * 21/11/17 - [L'ESS'entiel](http://www.cress-reunion.com/connaitre-la-cress/42-missions-de-la-cress-cadre-legal/informer-et-communiquer-sur-l-ess/683-l-ess-entiel-4)
 * 27/06/17 - [Les Communs d'Abord](http://www.les-communs-dabord.org/zerowastecommunecter/)
