@@ -18,25 +18,19 @@ Pour qu'il soit en espagnol, voici la transformation à effectuer : `"Hello"=>"H
 Si vous tombez sur ce cas : `{who} is following {where}" => "{who} suit {where}"`
 Il suffit de garder le `{who}` et le `{where}` et de traduire le reste. Dans cet exemple `{who}` représente la personne faisant l'action et `{where}` représente la personne suivie.
 
-## Etapes pratiques
+## Étapes pratiques
+La première étape est, que vous obteniez un compte sur [github](https://github.com/).
 
-La première étape est, que vous obtenez vous-même un compte sur [github](https://github.com/) .
+Sur [travaux de traduction](http://qa.communecter.org/co2/test/Msg) nous recevons pour l'instant nos "tâches", que nous traduisons dans les fichiers appropriés de notre langue.
 
-Sur [travaux de traduction](http://qa.communecter.org/co2/test/Msg) nous recevons pour l'instant nos "tâches", que nous traduisons dans les fichiers appropriés dans le respect de notre langue.
+Une [vidéo](https://cloud.co.tools/index.php/s/RXPC8eip2fBpxq8), vous montre comment faire une proposition de modification aux développeurs via Github.
 
-Ce est une [vidéo sur écran](https://github.com/pixelhumain/co2/files/1932418/simplescreenrecorder-2018-04-20_16.06.32.mkv.zip) (.mkv), comment faire une demande de pull en github et utiliser la machine [deepl.com](https://www.deepl.com/translator) qui est disponible pour quelques langues européennes, mais qui s'est avérée être meilleure que [google](http://translate.google.com/) .
+> [Deepl.com](https://www.deepl.com/translator) s'avère être meilleur que [Google Traduction](http://translate.google.com/).
 
-Les répertoires pour les traductions sont ici :
-
-https://github.com/pixelhumain/pixelhumain/tree/master/ph/protected/messages/es
-
-https://github.com/pixelhumain/pixelhumain/tree/master/ph/protected/messages/fr
-
-https://github.com/pixelhumain/pixelhumain/tree/master/ph/protected/messages/de
-
-https://github.com/pixelhumain/pixelhumain/tree/master/ph/protected/messages/it
+Les répertoires pour les traductions sont ici : [Espagnol](https://github.com/pixelhumain/pixelhumain/tree/master/ph/protected/messages/es), [https://github.com/pixelhumain/pixelhumain/tree/master/ph/protected/messages/fr](Français), [https://github.com/pixelhumain/pixelhumain/tree/master/ph/protected/messages/de](Allemand) et [Italien](https://github.com/pixelhumain/pixelhumain/tree/master/ph/protected/messages/it).
 
 ## Fichiers
+Cliquez sur le dièse pour accéder directement au fichier en question.
 
 | Nom de fichier | Description | Français                                                                                               | Espagnol                                                                                                | Allemand | Italien                                                                                               |
 |----------------|-------------|---------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
