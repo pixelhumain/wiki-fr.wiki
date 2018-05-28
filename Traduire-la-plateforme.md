@@ -27,10 +27,10 @@ Une [vidéo](https://cloud.co.tools/index.php/s/RXPC8eip2fBpxq8), vous montre co
 
 > [Deepl.com](https://www.deepl.com/translator) s'avère être meilleur que [Google Traduction](http://translate.google.com/).
 
+## Fichiers
 Les répertoires pour les traductions sont ici : [Espagnol](https://github.com/pixelhumain/pixelhumain/tree/master/ph/protected/messages/es), [Français](https://github.com/pixelhumain/pixelhumain/tree/master/ph/protected/messages/fr), [Allemand](https://github.com/pixelhumain/pixelhumain/tree/master/ph/protected/messages/de) et [Italien](https://github.com/pixelhumain/pixelhumain/tree/master/ph/protected/messages/it).
 
-## Fichiers
-Cliquez sur le dièse pour accéder directement au fichier en question.
+> Cliquez sur le dièse pour accéder directement au fichier en question.
 
 | Nom de fichier | Description | Français                                                                                               | Espagnol                                                                                                | Allemand | Italien                                                                                               |
 |----------------|-------------|---------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
