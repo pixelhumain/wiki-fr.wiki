@@ -34,6 +34,7 @@
 * [[Les éléments]]
 * [[Moteur de recherche]]
 * [[Les cartes]]
+* [[Agenda]]
 * [[Evaluer une organisation ou un projet]]
 * [[Espace coopératif]]
 * [[Rôles]]
