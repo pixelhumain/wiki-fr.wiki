@@ -10,12 +10,16 @@ _Traduction anglaise: [Communicate the project](https://github.com/pixelhumain/w
 * [Facebook (groupe)](https://www.facebook.com/groups/1706464852909714/?fref=ts)
 * [Twitter](https://twitter.com/communecter)
 * [Vimeo](https://vimeo.com/user20626453)
-* [Google plus](https://plus.google.com/communities/111483652487023091469)
+* [Youtube](https://www.youtube.com/channel/UC8i1bbM8At3nGWbkr7gVUgA) (Open Atlas)
+* [MailChimp](https://mailchimp.com/) ([newsletter](http://open-atlas.org/actualite/))
+* ~~[Google plus](https://plus.google.com/communities/111483652487023091469)~~
 
-Seuls Mastodon, Facebook et Twitter sont régulièrerement utilisés.
+Aujourd'hui seuls Mastodon, Facebook et Twitter sont régulièrement utilisés. Mais si vous souhaitez animer d'autres réseaux sociaux libre à vous :smile:.
 
-## Community manager
-- [Tom](https://www.communecter.org/#page.type.citoyens.id.57e5256640bb4eff07c4c9d6) (La Réunion)
+Dès que possible nous utiliserons l'instance [PeerTube](https://videos.lescommuns.org/) ouverte par la communauté des communs.
+À terme nous utiliserons nous n'utiliserons plus MailChimp, mais pour l'instant ça nous est quasi-indispensable, notamment parce qu'il y a un éditeur visuel intégré qui permet de faire des templates assez facilement. Lorsque nous aurons un beau template (grâce à vous) nos chères développeurs pourront intégrer un formulaire directement dans Communecter accessibles aux communicants du projet.
+
+> Le groupe [Communication de Communecter](https://www.communecter.org/#@co-communication) rassemble toutes les parties prenantes à ce chantier. Rejoignez-nous sur le chat :)
 
 ## Ressources
 * Communication spéciale évènement : https://framaslides.org/share/59ca4fb47906b0.73386068
