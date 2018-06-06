@@ -35,7 +35,7 @@ Quand une personne est concernée par votre message, mentionnez là en tapant `@
 
 > Pour contacter quelqu'un via le chat il faut que cette personne l'ai utilisé au moins une fois.
 
-### Via l'application mobile (Android et iOS)
+### Application mobile (Android et iOS)
 > [Télécharger](https://rocket.chat/download)
 
 #### Configuration
