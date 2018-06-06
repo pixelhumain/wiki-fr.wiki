@@ -26,3 +26,6 @@ Communecter a sans cesse besoin de bonnes volontés. Vous trouverez ci-dessous l
 Pour s'organiser nous avons mis en place divers outils qui ont chacun une fonction précise. RocketChat nous permet de discuter, Nextcloud de partager des ressources, HackMD nous aide à écrire la documentation collaborativement, etc... En savoir + : **[[Utiliser les outils internes]]**.
 
 Si vous devenez contributeur régulier, vous pouvez rejoindre **[le groupe des contributeurs de Communecter](https://www.communecter.org/#communecter.view.directory.dir.contributors)**. Vous pourrez alors accéder à **[l'espace de gouvernance du projet](https://www.communecter.org/#page.type.projects.id.55dafac4e41d75571d848360.view.coop.room.59ccc34a40bb4e7e50991bb3)**.
+
+## Projets en cours
+- [Abécédaire](https://docs.google.com/document/d/1dzca7HsM7rSTFhYmTLPLCCGYUiogrbR5GNCoGbqbFLI/edit#heading=h.z9hrhrvfzdf9)
