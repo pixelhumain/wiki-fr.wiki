@@ -19,7 +19,7 @@ Si l'édition libre est désactivée, il faut obligatoirement être membre de l'
 ### Créer une nouvelle discussion
 Si votre organisation aborde plusieurs sujets dans votre canal global ça peut être intéressant de créer un ou plusieurs nouveaux canaux.
 
-![](https://cloud.co.tools/index.php/s/tXwizcn6poXZQmG)
+![](https://cloud.co.tools/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=604&a=true&file=nouveaucanal.png&t=tXwizcn6poXZQmG&scalingup=0)
 
 ## Fonctionnement
 ### Dans votre navigateur
