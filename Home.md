@@ -27,5 +27,5 @@ Pour s'organiser nous avons mis en place divers outils qui ont chacun une foncti
 
 Si vous devenez contributeur régulier, vous pouvez rejoindre **[le groupe des contributeurs de Communecter](https://www.communecter.org/#communecter.view.directory.dir.contributors)**. Vous pourrez alors accéder à **[l'espace de gouvernance du projet](https://www.communecter.org/#page.type.projects.id.55dafac4e41d75571d848360.view.coop.room.59ccc34a40bb4e7e50991bb3)**.
 
-## Projets en cours
+## Projets en cours - Donnez votre avis !
 - [Abécédaire](https://docs.google.com/document/d/1dzca7HsM7rSTFhYmTLPLCCGYUiogrbR5GNCoGbqbFLI/edit#heading=h.z9hrhrvfzdf9)
