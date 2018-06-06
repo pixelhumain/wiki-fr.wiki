@@ -19,11 +19,11 @@ Si l'édition libre est désactivée, il faut obligatoirement être membre de l'
 ### Créer une nouvelle discussion
 Si votre organisation aborde plusieurs sujets dans votre canal global ça peut être intéressant de créer un ou plusieurs nouveaux canaux.
 
-![](https://cloud.co.tools/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=604&a=true&file=nouveaucanal.png&t=tXwizcn6poXZQmG&scalingup=0)
+![](https://cloud.co.tools/index.php/s/tXwizcn6poXZQmG/preview)
 
 ## Fonctionnement
 ### Dans votre navigateur
-![](https://cloud.co.tools/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=chat.png&t=23eEbm8JkLB4rtT&scalingup=0)
+![](https://cloud.co.tools/index.php/s/23eEbm8JkLB4rtT/preview)
 
 1. **Préférences** générale. Vous pouvez, par exemple, choisir de trier vos discussions selon leurs activités (les non-lu en haut), paramétrer vos notifications ou changer la langue de l'interface
 2. **Outils** associés à la discussion en cours : recherche, liste des participants, liste des fichiers, etc.. Ce menu vous permet également de lancer une visioconférence
