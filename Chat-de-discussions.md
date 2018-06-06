@@ -4,7 +4,6 @@ _Traduction anglaise: [Chat discussions](https://github.com/pixelhumain/wiki-en/
 ## Présentation
 Le chat permet de discuter entre membres d'une même communauté, d'échanger des fichiers et même de faire des visioconférences.
 
-## Accès au chat
 ### Accès rapide dans Communecter
 ![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=617&a=true&file=Capture%2520d%25E2%2580%2599%25C3%25A9cran_2017-10-09_15-48-52.png&t=g5pS5zdesAwqO5n&scalingup=0)
 
@@ -16,6 +15,11 @@ Positionnez-vous sur la page de l'organisation ou du projet en question, et cliq
 Si l'édition libre est désactivée, il faut obligatoirement être membre de l'organisation pour que Messagerie apparaisse.
 
 ![](https://framapic.org/qBN9vElfxl7P/PkZyLncJ6eOs.png)
+
+### Créer une nouvelle discussion
+Si votre organisation aborde plusieurs sujets dans votre canal global ça peut être intéressant de créer un ou plusieurs nouveaux canaux.
+
+![](https://cloud.co.tools/index.php/s/tXwizcn6poXZQmG)
 
 ## Fonctionnement
 ### Dans votre navigateur
