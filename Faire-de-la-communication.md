@@ -26,7 +26,7 @@ Dès que possible nous utiliserons l'instance [PeerTube](https://videos.lescommu
 * Screenshots du site : https://cloud.communecter.org/index.php/s/cu9MKHDuE9sogeU
 
 ## Revue de presse
-* 29/05/18 - [Journal Île de la Réunion](https://cloud.co.tools/index.php/s/4YBKLXn9LKZtrJm)
+* 29/05/18 - [Journal Île de la Réunion](https://cloud.co.tools/index.php/s/4YBKLXn9LKZtrJm), [Clicannoo](https://www.clicanoo.re/Economie/Article/2018/06/06/COmmunecter-un-reseau-societal-reunionnais-pour-developper-les)
 * 17/05/18 - [Le Monde](https://cloud.co.tools/index.php/s/exPwtRsnrmfPEFr), [Le Monde.fr](http://www.lemonde.fr/smart-cities/article/2018/05/17/un-reseau-social-par-et-pour-les-territoires_5300585_4811534.html)
 * 14/03/18 - [Radio pays de Gueret](https://radiopaysdegueret.bandcamp.com/track/cummunecter)
 * 21/11/17 - [L'ESS'entiel](http://www.cress-reunion.com/connaitre-la-cress/42-missions-de-la-cress-cadre-legal/informer-et-communiquer-sur-l-ess/683-l-ess-entiel-4)
