@@ -42,4 +42,5 @@ En plus de ce qui est possible de faire en tant que non-membre, un·e citoyen·n
 ### Administrateur
 Les administrateurs ont les mêmes pouvoirs que les membres, plus ceux là : 
 - Modifier les paramètres de confidentialité : l'édition (libre ou non) et l'accès aux informations (open data ou non)
+- Accepter les demandes d'intégration à la communauté de l'élément
 - Retirer des membres de l'élément
