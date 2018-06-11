@@ -29,3 +29,4 @@ Si vous devenez contributeur régulier, vous pouvez rejoindre **[le groupe des c
 
 ## Projets en cours - Donnez votre avis !
 - [Abécédaire](https://docs.google.com/document/d/1dzca7HsM7rSTFhYmTLPLCCGYUiogrbR5GNCoGbqbFLI/edit#heading=h.z9hrhrvfzdf9)
+- [Projet de coopérative](https://docs.google.com/document/d/1ath12F-XPupfS1pd_A69pI-j5ZoBoU7B8q9JSz_Gp5o/edit?usp=sharing)
