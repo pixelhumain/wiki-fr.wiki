@@ -8,7 +8,7 @@
 
 ## Sélection des idées
 Les idées proposées dans l' [[Espace coopératif]] sont soumises au vote.
-La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelhumain/co2/master/docs/roadmap.org) vous donnera un aperçu des idées retenues.
+La [feuille de route des développeurs](https://raw.githubusercontent.com/pixelhumain/co2/master/docs/roadmap.org) et les actions présentes dans l'[espace coopératif du projet](https://www.communecter.org/#@communecter.view.coop.room.5b1f684040bb4ec820892d54) vous donneront un aperçu des idées retenues.
 
 > À moyen terme il est prévu d'avoir une plateforme dédiée à la gestion des nouveautés. Un utilisateur·ice pourra directement donner son avis et financer spécifiquement une future fonctionnalité.
 
