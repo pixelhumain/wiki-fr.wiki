@@ -1,7 +1,7 @@
 # Découvrir Communecter
 _Traduction anglaise: [Discover Communecter](https://github.com/pixelhumain/wiki-en/wiki/Discover-Communecter)_
 
-## Liste de présentations
+## Présentations
 - [Accueil de Communecter](https://www.communecter.org/#welcome)
 - [Diaporama des fonctionnalités](https://framaslides.org/share/5ac4c4777a3f25.25464680)
 - [Plaquette de présentation (pdf)](https://cloud.co.tools/index.php/s/3y5bRCkmyMMNeSD)
