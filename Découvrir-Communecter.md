@@ -3,7 +3,7 @@ _Traduction anglaise: [Discover Communecter](https://github.com/pixelhumain/wiki
 
 ## Liste de présentations
 - [Accueil de Communecter](https://www.communecter.org/#welcome)
-- **[Diaporama des fonctionnalités](https://framaslides.org/share/5ac4c4777a3f25.25464680)**
+- [Diaporama des fonctionnalités](https://framaslides.org/share/5ac4c4777a3f25.25464680)
 - [Plaquette de présentation (pdf)](https://cloud.co.tools/index.php/s/3y5bRCkmyMMNeSD)
 - [Communecter sur le site d'Open Atlas](http://open-atlas.org/communecter/)
 - [Documentation des fonctionnalités](https://wiki.communecter.org/fr/pr%C3%A9sentation-fonctionnelle.html)
