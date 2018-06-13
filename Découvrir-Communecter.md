@@ -2,14 +2,14 @@
 _Traduction anglaise: [Discover Communecter](https://github.com/pixelhumain/wiki-en/wiki/Discover-Communecter)_
 
 ## Liste de présentations
-- [Introduction à Communecter en 4 images](https://framaslides.org/share/5a575dc2f26550.93105445)
+- [Accueil de Communecter](https://www.communecter.org/#welcome)
+- **[Diaporama des fonctionnalités](https://framaslides.org/share/5ac4c4777a3f25.25464680)**
+- [Plaquette de présentation (pdf)](https://cloud.co.tools/index.php/s/3y5bRCkmyMMNeSD)
 - [Communecter sur le site d'Open Atlas](http://open-atlas.org/communecter/)
-- [[Présentation fonctionnelle]]
+- [Documentation des fonctionnalités](https://wiki.communecter.org/fr/pr%C3%A9sentation-fonctionnelle.html)
 - [Présentations vidéos](https://wiki.communecter.org/fr/liste-des-visioconf%C3%A9rences.html)
 - [Pourquoi et comment partager votre connaissance du territoire ?](https://hackmd.io/p/HJEqz8Abz)
 - [Nos réponses à des appels à projets](https://wiki.communecter.org/fr/rechercher-des-financements.html)
-- Diaporama ([en cours d'écriture](https://docs.google.com/presentation/d/1dHu6mYsgIs2e3cGSoB_IMQWKzRamTQZHXBV960WohQA/edit#slide=id.g238bc4833c_0_25))
-- Document texte ([en cours d'écriture](https://docs.google.com/document/d/1Jh8GKXc9OfBcquZQ2Ce7vtEi3B_iflrMUoFCIvTobck/edit))
 
 ## Quelques définitions
 * **Communecter** : réseau social citoyen qui est le cœur du projet
