@@ -34,7 +34,7 @@ _Traduction anglaise: [List of videoconferences](https://github.com/pixelhumain/
 | Date     | Visio                                                                                                    |
 |----------|----------------------------------------------------------------------------------------------------------|
 | 01/08/17 | [Vocabulary, translation and interoperabilty, OCDB et COPI](https://www.youtube.com/watch?v=9Yb5bomm-QE) |
-| 29/07/17 | [Présentation pour nouveaux développeurs](https://www.youtube.com/watch?v=2rkE69—LxM)                    |
+| 29/07/17 | [Présentation pour nouveaux développeurs](https://www.youtube.com/watch?v=2rkE69--LxM)                    |
 | 10/08/15 | [Dev Team Weekly #2](https://www.youtube.com/watch?v=LiX9NjM4bbc)                                        |
 | 24/07/15 | [Dev Team Weekly](https://www.youtube.com/watch?v=6cN5maryHGU)                                           |
 
