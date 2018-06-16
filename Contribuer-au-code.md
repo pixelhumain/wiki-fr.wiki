@@ -6,7 +6,7 @@ N'ayez pas peur ! Le code est écrit de manière accessible afin que vous puissi
 Si vous êtes à l'aise avec les méthodes plus "standard" dans l'industrie, il est possible de coder de votre côté et de communiquer via l'API.
 
 ## Architecture
-Le motif utilisé est le classique [Modèle-vue-contrôleur](https://fr.wikipedia.org/wiki/Mod%C3%A8le-vue-contr%C3%B4leur). Une grosse partie du code se trouve dans le [dépôt CO2 de notre Github](https://github.com/pixelhumain/co2/). Une autre partie se trouve dans [citizenToolKit](https://github.com/pixelhumain/citizenToolKit).
+Le motif utilisé est le classique [Modèle-vue-contrôleur](https://fr.wikipedia.org/wiki/Mod%C3%A8le-vue-contr%C3%B4leur). Une grosse partie du code se trouve dans le [dépôt CO2 de notre Github](https://github.com/pixelhumain/co2/), tandis que [citizenToolKit](https://github.com/pixelhumain/citizenToolKit) gère plutôt le backend.
 
 Les URL sont gérées par [co.js](https://github.com/pixelhumain/co2/blob/master/assets/js/co.js) et se présentent sous la forme suivante : `/ph/[module]/#[application]`
 
