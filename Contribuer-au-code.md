@@ -15,6 +15,7 @@ Communauté de développeurs : [chat.lescommuns.org/channel/co_dev_open](https:/
 * Thomas (La Réunion)
 
 ## Ressources pour débuter
+* [Présentation du code en vidéo (30 minutes)](https://www.youtube.com/watch?v=2rkE69--LxM)
 * [Feuille de route des développeurs](https://raw.githubusercontent.com/pixelhumain/communecter/master/docs/roadmap.org)
 * [Application mobile](https://play.google.com/store/apps/details?id=org.communevent.meteor.pixelhumain&ah=lVN3mXqHKQjIOg3qHn0YzhiUebc&hl=fr)
 * [[Documentation de l'API]]
