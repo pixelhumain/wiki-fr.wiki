@@ -5,7 +5,7 @@ _Traduction anglaise: [Contributing to the code](https://github.com/pixelhumain/
 Toutes la documentation technique se trouve sur co.tools.
 
 ## Liste des développeurs
-Communauté de développeurs : [communecter.org/#@codev](https://www.communecter.org/#@codev)
+Rejoindre ou discuter avec la communauté de développeurs : [communecter.org/#@codev](https://www.communecter.org/#@codev)
 
 * Tibor (La Réunion)
 * Tango (Nouvelle Calédonie)
