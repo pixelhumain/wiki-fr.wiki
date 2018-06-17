@@ -30,7 +30,7 @@
 
 ### 📗 - Guide utilisateur
 * [[Premiers pas]]
-    * [[Présentation fonctionnelle]]
+* [[Présentation fonctionnelle]]
     * [[Les éléments]]
     * [[Moteur de recherche]]
     * [[Les cartes]]
