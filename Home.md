@@ -1,4 +1,4 @@
-# Documentation des contributeurs au projet Communecter
+# Contributeurs et contributrices au projet Communecter : bienvenue !
 
 _Traduction anglaise: [Home](https://github.com/pixelhumain/wiki-en/wiki)_
 
