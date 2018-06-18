@@ -9,7 +9,7 @@ Référencer vos évènements sur Communecter apporte de nombreux avantages :
     * filtrable par territoire (villes, départements et régions) et/ou par thématique (grâce à l'utilisation de tags)
 * Une équipe motivée et engagée est disponible gratuitement pour vous assister, [contrairement à Google Maps qui fait payer son service](https://www.numerama.com/tech/367443-google-maps-devient-beaucoup-plus-cher-petit-seisme-dans-le-monde-de-la-cartographie.html)
 * **Vous, ou les évènements que vous référencer, font partie d'un commun dédié à l'interconnexion des initiatives citoyennes. C'est à dire que vous donner la possibilité à tous les participants d'interagir entre eux via un réseau social qui n'a aucun but lucratif.**
-* Vous participez au au bien commun puisque vos évènements seront en Open Data et accessibles via [notre API](http://co.tools/API)
+* Vous participez au bien commun puisque vos évènements seront en Open Data et accessibles via [notre API](http://co.tools/API)
 
 ## Utilisation
 > À venir...
