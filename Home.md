@@ -8,7 +8,8 @@ Le réseau sociétal libre [Communecter](https://www.communecter.org) est un pro
 
 > La documentation technique se trouve sur **[co.tools](http://co.tools/)**.
 
-## Projets en cours - Donnez votre avis ! - MÀJ le 18 juin
+## Le coup de pouce du colibri
+> Mis à jour le 18 juin
 - **[Design des mails de notification](https://docs.google.com/document/d/1qG56qwVeRzohwunFP5c-rR-cuLkLmoB3YCNlXILvXeU/edit?usp=sharing)**
 - **[Design de la newsletter de la nouvelle version](https://docs.google.com/document/d/1zHcldVh8GQqLLy7M9IEP7Np3rS8-Zd8LB-9b2V72G0w/edit?usp=sharing)**
 - **[Appel à projet Latitudes (deadline le 27/06)](https://docs.google.com/document/d/1uYLJTMC8IukIHemPfezeWUBZKI46diYLmmm3Cwd6aqg/edit?usp=sharing)**
