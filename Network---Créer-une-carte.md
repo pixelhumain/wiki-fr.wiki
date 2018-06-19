@@ -24,7 +24,7 @@ Pour commencer, le plus simple est de copier une configuration existante puis de
 ## Créer une carte personnalisée
 > Nouveau : il sera bientôt possible de générer une carte via un simple formulaire directement depuis l'interface de Communecter.
 
-1. Copiez l'exemple de configuration ci-dessous dans un nouveau Gist : http://gist.github.com/
+1. Copiez l'exemple de configuration ci-dessous dans un nouveau [gist.github.com](http://gist.github.com/). _Inscription obligatoire mais gratuite._
 1. Cliquez sur Raw (en haut à droite de votre code)
 1. Ouvrez un nouvel onglet pour ouvrir l'URL suivante : `https://www.communecter.org/network/default/index?src=LienDuRAW`
 
@@ -33,7 +33,7 @@ Pour commencer, le plus simple est de copier une configuration existante puis de
 * Utilisez [frama.link](http://frama.link/) pour raccourcir vos URL
 
 ## Intégrer la carte
-En ajoutant le code suivant dans une page de vos pages, vos utilisateurs pourront utiliser la carte sans quitter votre site.
+En ajoutant le code suivant dans une page, vos utilisateurs pourront utiliser la carte sans quitter votre site.
 ```HTML
 <iframe src="https://www.communecter.org/network/default/index?src=LienDuRAW" width="100%" height="700px" frameborder="0"></iframe>
 ```
