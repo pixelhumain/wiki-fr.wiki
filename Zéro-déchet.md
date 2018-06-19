@@ -122,7 +122,7 @@ La clé de ce projet a été d’établir un socle de mot clé commun (tag) perm
 ## Créer une carte locale Zéro Déchet
 > Cartes fonctionnelles : [Strasbourg](https://zds.fr/adressesfaq/carte-zero-dechet/), [Paris](http://paris.zerowastefrance.org/la-carte), [Nancy](https://www.communecter.org/network/default/index?src=https://gist.github.com/ZD-Nancy/592f55afee69418185e8ee0680949b73/raw/ZD-Nancy), [Val de Marne](https://www.communecter.org/network/default/index?src=https://gist.githubusercontent.com/Simroubriff/6990001299dd617c51c749cd41514d39/raw/be787989feec923ccc7930943186781ef6971ce6/Transition-VAL-DE-MARNE), [Lyon](https://www.communecter.org/network/default/index?src=https://gist.githubusercontent.com/Simroubriff/9eb49b0c9655d4f5e80ec71cd62d26b5/raw/7726c2658dc353543720264c45d038f883e242f7/VracLyon)
 
-![](/uploads/upload_151e636e825d3cc3f1c140004ac1472f.png)
+![](http://hackmd.co.tools/uploads/upload_151e636e825d3cc3f1c140004ac1472f.png)
 
 1. Copiez l'exemple de configuration ci-dessous dans un nouveau [gist.github.com](http://gist.github.com/). _Inscription obligatoire mais gratuite._
 2. Modifier `title`, `shortDescription` et ajoutez votre territoire sur `searchLocalityREGION` vers la fin du code. _Vous pouvez également utiliser 
