@@ -28,95 +28,46 @@ La clé de ce projet a été d’établir un socle de mot clé commun (tag) perm
 * Ludothèque
 * Médiathèque
 * Bibliothèque
-* CompostageCollectif
-* BioDéchet
-* Décheterie
-* électronique
-* Pile
 * Emballage
-* Compostage
-* Conteneur
-* Papier
-* Textiles
+* Recyclage
+* Compost
+* Textile
 * Verre
-* Givebox
-* Recyclerie
-* TrocDon
-* ZoneDeGratuité
-* Troc
 * Don
 * Informatique
-* Troc
 * Occasion
 * Outils
-* Vêtements 
-* jouets
-* puériculture
-* ressourcerie
+* Jouets
+* Puériculture
+* Ressourcerie
 * Recyclerie
-* Prêt-à-porter
-* Electromenager
+* Électroménager
 * Friperie
-* Ameublement
-* FabLab
-* AtelierDeRéparationDeVélo
+* Meubles
+* Fablab
 * RepairCafé
-* DIY
-* Couturier
 * Réparation
-* Amap
-* IncroyablesComestibles
-* LaRucheQuiDitOui
-* Grainothèque
-* JardinPartagé
-* LivraisonDePaniers
-* GroupementDeProducteur
-* MagasinDeProducteurs
-* GroupementDAchat
-* Marché
-* Source d'eau potable
-* Vente directe
 * Chocolaterie
 * Salon de thé
-* AccepteContenant
+* Accepte Contenant
 * Caviste
-* Alimentation
 * Poissonnerie
 * Primeur
 * Restaurant
-* Vente en vrac
+* Vrac
 * Miel
 * Boucherie
 * Boulangerie
-* Epicerie
-* Fromager
-* Patisserie
-* Poissonnier
+* Épicerie
+* Fromagerie
+* Pâtisserie
 * Traiteur
 * thé café
 * Droguerie
-* Déco-Bijoux
-* Bien-être
 * Jardinerie
 * Cosmétique
-* MutualisationDeMatériels
-* AMAPCulturelle
-* BibliothèqueDeRue
-* CinémaAssociatif
-* Crèche
-* Artothèque
-* Location
-* Librairie
 * MCMD
-* Biologique
-* MonnaieLocale
-* Organisation gouvernemental
-* Entreprise
-* Groupe
-* Association
-* Commercant
-* Commerce
-* Institution
+* Produits biologiques
 * 100% Vrac
 
 ## Créer une carte locale Zéro Déchet
