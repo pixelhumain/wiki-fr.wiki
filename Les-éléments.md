@@ -16,7 +16,7 @@ L'individu est à la source de tous ce qu'on trouve sur Communecter.
 
 > Pour créer et gérer une organisation il faut d'abord se créer un compte en tant qu'individu.
 
-En plus des informations de bases disponibles dans **À propos**, l'**Agenda** affiche les évènements auxquels le citoyen participe. On a également accès aux **Projets** auxquels il contribue, ainsi qu'aux **Ressources** et **Annonces** qu'il a déclaré.
+En plus des informations de bases disponibles dans **À propos**, **l'agenda** affiche les évènements auxquels le citoyen participe. On a également accès aux **Projets** auxquels il contribue, ainsi qu'aux **Ressources** et **Annonces** qu'il a déclaré.
 
 **Photos** ouvre sa galerie publique, et **Librairie** permet d'accèder aux URL et documents partagées.
 L'onglet **Communauté** liste les éléments auquel il est abonné, les utilisateus·ice·s qui souhaitent recevoir son actualité et les organisations dont il est membre.
@@ -39,7 +39,7 @@ Les projets sont des actions délimités dans le temps.
 ![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=projetseul.png&t=bRbqwbBcmZz42TP&scalingup=0)
 
 #### Événement
-Les évènements apparaissent dans l'AGENDA.
+Les évènements apparaissent dans l' [[Agenda]].
 Un évènement (ex : un festival) peut créer des sous-évènements (ex : concerts, conférences, ...) qui apparaitront dans l'onglet **Programme**.
 
 ![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=616&a=true&file=evenementseul.png&t=gyi58FJas3KBCpD&scalingup=0)
