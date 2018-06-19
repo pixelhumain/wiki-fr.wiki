@@ -22,7 +22,7 @@ La clé de ce projet a été d’établir un socle de mot clé commun (tag) perm
 
 > Les mots clés ont été choisies selon leur existence dans Wikipedia ou le dictionnaire universel Wikidata. Wikidata est garant de la définition des termes et de leur éventuel lien vers une traduction.
 
-> Voir la **[LISTE DE RÉFÉRENCE](https://docs.google.com/spreadsheets/d/1VDa2DKVRVdMWNsCVg3arg1TRY2XRhEe9sR6wqPyS-7s/edit#gid=0)**.
+> **[LISTE DE RÉFÉRENCE](https://docs.google.com/spreadsheets/d/1VDa2DKVRVdMWNsCVg3arg1TRY2XRhEe9sR6wqPyS-7s/edit#gid=0)**
 
 * Outillothèque
 * Ludothèque
