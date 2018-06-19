@@ -321,6 +321,5 @@ Les améliorations peuvent concerner par exemple :
 - ...
 - Les idées ne manquent pas : [améliorations proposées](https://wiki.communecter.org/fr/proposer-des-am%C3%A9liorations.html)
 
-## Groupes locaux
-### Cartographie des groupes locaux
+## Cartographie des groupes locaux
 > Pour participer au référencement des groupes locaux sur Communecter ça se passe sur **[ce fichier](https://docs.google.com/spreadsheets/d/1OVARbzgGevQaXo7NbZZ14XLYuVZPsKHzrdFQxw-FrD0/edit?usp=sharing)**. Une fois les données essentielles complétées, une importation automatique sera effectuée et nous générons une carte alternative à la [Google Maps présente sur le site de Zéro Waste France](https://www.zerowastefrance.org/fr/agir-citoyens).
