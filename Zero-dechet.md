@@ -1,11 +1,12 @@
 # Zero Waste / Communecter
 
+## Bonjour
+Bienvenue sur la documentation Communecter. Cet espace est dédié à la communauté Zéro Déchet. Si vous ne connaissez pas l'une de ces organisations nous vous invitons à lire la présentation de [Communecter](https://wiki.communecter.org/fr/d%C3%A9couvrir-communecter.html) ou celle de [Zéro waste](https://www.zerowastefrance.org/fr/zero-waste-france).
+
+> Le canal de discussions commun est accessible ici : [co_zerowaste](https://chat.lescommuns.org/channel/co_zerowaste).
+
 ## Cartographie des commerçants
 ### Avant-propos
-> Pour en savoir + sur nos organisations respectives nous vous invitons à lire la présentation de [Communecter](https://wiki.communecter.org/fr/d%C3%A9couvrir-communecter.html) et celle de [Zéro waste](https://www.zerowastefrance.org/fr/zero-waste-france)
-
-> Le canal de discussions sur la cartographie zéro déchet est accessible ici : [co_zerowaste](https://chat.lescommuns.org/channel/co_zerowaste).
-
 Le 27 juin 2017, 1800 adresses de magasins vendant des produits en vrac ont été publiées par Zero Waste Paris sur Communecter. Ces adresses ont été transmises par "Terre et Avenir" et "Zero Waste For Life".
 
 Cette action a permis de structurer la gestion commune d'une base de données ouverte des lieux zéro déchet. Les réunir sur Communecter présente plusieurs avantages : 
