@@ -54,19 +54,24 @@ Pour les fichiers JSON, le champ "Path to Elements" indique où se trouve la don
 Pour le code JSON suivant, la donnée pertinente se trouve dans le tableau "features". Dans ce cas de figure, il faut donc mettre "features" dans le champ "Path to Element".
 ```JSON
 {
-	"type": "FeatureCollection",
-	"features": [{
-		"type": "Feature",
-		"geometry": {
-			"type": "Point",
-			"coordinates": [55.433699, -21.259772]
-		},
-		"properties": {
-			"name": "Damien Grondin",
-			"username": "Femu",
-			"img": "http:\/\/127.0.0.1\/ph\/upload\/communecter\/citoyens\/5880b24a8fe7a1a65b8b456b\/1489667898_linkpkm.jpg"
-		}
-	}]
+   "type":"FeatureCollection",
+   "features":[
+      {
+         "type":"Feature",
+         "geometry":{
+            "type":"Point",
+            "coordinates":[
+               55.433699,
+               -21.259772
+            ]
+         },
+         "properties":{
+            "name":"Damien Grondin",
+            "username":"Femu",
+            "img":"http:\/\/127.0.0.1\/ph\/upload\/communecter\/citoyens\/5880b24a8fe7a1a65b8b456b\/1489667898_linkpkm.jpg"
+         }
+      }
+   ]
 }
 ```
 
