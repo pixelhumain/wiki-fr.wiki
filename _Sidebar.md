@@ -27,7 +27,7 @@
 * [[Comment prendre des décisions]]
 * [[Discussion]]
 * [[Liste des groupes de travail]]
-* [[Zéro déchet]]
+* [[Zero dechet]]
 
 ### 📗 - Guide utilisateur
 * [[Premiers pas]]
