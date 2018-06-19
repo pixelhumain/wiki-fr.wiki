@@ -307,6 +307,19 @@ searchLocalityNAME` (ville)._ [En savoir +](https://wiki.communecter.org/fr/netw
 }
 ```
 
+## Amélioration de l'outil
+> En savoir plus sur le [modèle économique de Communecter](https://wiki.communecter.org/fr/mod%C3%A8le-%C3%A9conomique.html).
+
+Open Atlas (association portant Communecter) peut accompagner des groupes locaux pour répondre à des appels à projets incluant une partie dédiée à la cartographie. Une réponse positive permettra d'améliorer ce bien commun pour l'ensemble des utilisatrices et utilisateurs, y compris les membres des autres groupes locaux.
+Les améliorations peuvent concerner par exemple : 
+- Rendre l'interface plus intuitive
+- Améliorer le système de filtre
+- Simplifier la création de cartes
+- Développer l'application mobile
+- Permettre de choisir les infos apparaissant sur la carte
+- ...
+- Les idées ne manquent pas : [améliorations proposées](https://wiki.communecter.org/fr/proposer-des-am%C3%A9liorations.html)
+
 ## Groupes locaux
 ### Cartographie des groupes locaux
 > Pour participer au référencement des groupes locaux sur Communecter ça se passe sur **[ce fichier](https://docs.google.com/spreadsheets/d/1OVARbzgGevQaXo7NbZZ14XLYuVZPsKHzrdFQxw-FrD0/edit?usp=sharing)**. Une fois les données essentielles complétées, une importation automatique sera effectuée et nous générons une carte alternative à la [Google Maps présente sur le site de Zéro Waste France](https://www.zerowastefrance.org/fr/agir-citoyens).
