@@ -9,7 +9,7 @@ Le module d'importation de données permet de créer des dizaines d'éléments (
 1. Télécharger le [fichier type](https://cloud.communecter.org/index.php/s/pIxdRZz516XEJaG/download)
 1. Remplir et sauvegarder votre tableau
 1. Utilisez le [convertisseur](https://www.communecter.org/#adminpublic.createfile) pour obtenir votre json
-2. Laissez vous guider :smile:
+2. Laissez vous guider
 
 ## Méthodologie détaillée
 ### 1 - Agréger les données
