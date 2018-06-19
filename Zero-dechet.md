@@ -1,6 +1,7 @@
 # Zero Waste / Communecter
 
-## Avant-propos
+## Cartographie des commerçants
+### Avant-propos
 > Pour en savoir + sur nos organisations respectives nous vous invitons à lire la présentation de [Communecter](https://wiki.communecter.org/fr/d%C3%A9couvrir-communecter.html) et celle de [Zéro waste](https://www.zerowastefrance.org/fr/zero-waste-france)
 
 > Le canal de discussions sur la cartographie zéro déchet est accessible ici : [co_zerowaste](https://chat.lescommuns.org/channel/co_zerowaste).
@@ -17,7 +18,7 @@ Cette action a permis de structurer la gestion commune d'une base de données ou
 
 > Pour mieux comprendre le contexte de ce partenariat nous vous invitons à lire [cet article](http://www.les-communs-dabord.org/zerowastecommunecter/), [cette présentation](https://docs.google.com/presentation/d/1lQ6B2wR78RdQlIG8MaOV7Feor8x_6JTOlDtKAff6WcQ) ou [ce document](https://docs.google.com/document/d/1hYyK4sx7Rmn2vGpnCiGoed4GbbfM1sOurV7KpQqfB3Q/edit).
 
-## Tags
+### Tags
 La clé de ce projet a été d’établir un socle de mot clé commun (tag) permettant le partage de points d’intérêts aux différentes échelles.
 
 > Les mots clés ont été choisies selon leur existence dans Wikipedia ou le dictionnaire universel Wikidata. Wikidata est garant de la définition des termes et de leur éventuel lien vers une traduction.
@@ -70,7 +71,7 @@ La clé de ce projet a été d’établir un socle de mot clé commun (tag) perm
 * Produits biologiques
 * 100% Vrac
 
-## Créer une carte locale Zéro Déchet
+### Créer une carte locale Zéro Déchet
 > Cartes fonctionnelles : [Strasbourg](https://zds.fr/adressesfaq/carte-zero-dechet/), [Paris](http://paris.zerowastefrance.org/la-carte), [Nancy](https://www.communecter.org/network/default/index?src=https://gist.github.com/ZD-Nancy/592f55afee69418185e8ee0680949b73/raw/ZD-Nancy), [Val de Marne](https://www.communecter.org/network/default/index?src=https://gist.githubusercontent.com/Simroubriff/6990001299dd617c51c749cd41514d39/raw/be787989feec923ccc7930943186781ef6971ce6/Transition-VAL-DE-MARNE), [Lyon](https://www.communecter.org/network/default/index?src=https://gist.githubusercontent.com/Simroubriff/9eb49b0c9655d4f5e80ec71cd62d26b5/raw/7726c2658dc353543720264c45d038f883e242f7/VracLyon)
 
 ![](http://hackmd.co.tools/uploads/upload_151e636e825d3cc3f1c140004ac1472f.png)
