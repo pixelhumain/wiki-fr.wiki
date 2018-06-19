@@ -31,3 +31,5 @@ Par défaut toutes les fiches sont en édition libre. Si c'est le cas de votre p
 
 **Je ne veux pas que n'importe qui puisse modifier les informations de mon projet. Comment limiter cet accès ?**
 Rejoignez l'évènement, le projet ou l'organisation en tant qu'administrateur puis cliquez sur Paramètres > Paramètres de confidentialités.
+
+**Pourquoi êtes vous chez Amazon ?** Nous avons la ferme intention de quitter Amazon. Malheuresement cela demande des moyens humains et financier que nous ne pouvons pas assumer aujourd'hui. Nous avons écrit [un article expliquant en détail ce choix](http://open-atlas.org/amazon/).
