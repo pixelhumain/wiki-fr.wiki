@@ -1,10 +1,9 @@
 # Présentation fonctionnelle de Communecter.org
 ## Applications
 - **[RECHERCHER](https://wiki.communecter.org/fr/moteur-de-recherche.html)** : retrouver les acteurs d'un territoire
-- **EN LIVE** : actualité localisée
-- **[AGENDA](https://wiki.communecter.org/fr/agenda.html)** : calendrier des actions locales
-- **PLACE DE MARCHÉ** : vendez des biens et des services
-- **ENTRAIDE** : proposez et recherchez des ressources humaines ou matérielles
+- **ÉVÈNEMENTS** : actualité localisée
+- **[ACTUALITÉ](https://wiki.communecter.org/fr/agenda.html)** : calendrier des actions locales
+- **ANNONCES** : vendez des biens et des services et proposez et recherchez des ressources humaines ou matérielles
 
 ## Outils
 - **[ESPACE COOPÉRATIF](https://wiki.communecter.org/fr/espace-coop%C3%A9ratif.html)** : outil de gouvernance pour les projets et les organisations
