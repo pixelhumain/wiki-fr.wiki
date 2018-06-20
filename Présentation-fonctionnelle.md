@@ -3,7 +3,7 @@
 - **[RECHERCHER](https://wiki.communecter.org/fr/moteur-de-recherche.html)** : retrouver les acteurs d'un territoire
 - **ÉVÈNEMENTS** : actualité localisée
 - **[ACTUALITÉ](https://wiki.communecter.org/fr/agenda.html)** : calendrier des actions locales
-- **ANNONCES** : vendez des biens et des services et proposez et recherchez des ressources humaines ou matérielles
+- **ANNONCES** : vendez des biens et des services, proposez et recherchez des ressources humaines ou matérielles
 
 ## Outils
 - **[ESPACE COOPÉRATIF](https://wiki.communecter.org/fr/espace-coop%C3%A9ratif.html)** : outil de gouvernance pour les projets et les organisations
