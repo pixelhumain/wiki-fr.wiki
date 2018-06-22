@@ -10,8 +10,9 @@ Les glaneur·euse·s font un travail de prospection auprès des entités posséd
 
 ## Liste des glaneur·euse·s
 * Jérôme (La Réunion)
-* Tom (La Réunion)
+* Tom (Strasbourg)
 * Tibor (La Réunion)
+* Clément (Lille)
 
 ## Surveiller les marchés publics
 * [Collectivités de La Réunion](https://papaly.com/categories/share?id=48ac40175de3407f9d1d6adcc34074ca)
