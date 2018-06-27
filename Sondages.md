@@ -1,7 +1,7 @@
 # Sondages
 
 ## Présentation
-Un sondage permet de reccueillir l'avis d'individus. Il est publié de la même manière qu'un message lambda :
+Un sondage permet de recueillir l'avis d'individus. Il est publié de la même manière qu'un message lambda :
 - n'importe quel citoyen, organisation, évènement ou projet peut créer un sondage
 - possibilité de définir un territoire (ex : Bretagne, ville de Montpellier, ...)
 - possibilité de définir une portée (sondage privé, seulement pour ma communauté ou public)
