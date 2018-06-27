@@ -6,7 +6,7 @@ Un sondage permet de reccueillir l'avis d'individus. Il est publié de la même 
 - possibilité de définir un territoire (ex : Bretagne, ville de Montpellier, ...)
 - possibilité de définir une portée (sondage privé, seulement pour ma communauté ou public)
 
-> Il est complémentaire à l' [[Espace coopératif]]] qui permet de prendre des décisions au sein de son organisation.
+> Il est complémentaire à l' [[Espace coopératif]] qui permet de prendre des décisions au sein de son organisation.
 
 ![](https://cloud.co.tools/index.php/s/eGSqrJBwtjxeJwA/preview)
 
