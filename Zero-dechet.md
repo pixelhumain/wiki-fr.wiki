@@ -323,3 +323,9 @@ Les améliorations peuvent concerner par exemple :
 
 ## Cartographie des groupes locaux
 > Pour participer au référencement des groupes locaux sur Communecter ça se passe sur **[ce fichier](https://docs.google.com/spreadsheets/d/1OVARbzgGevQaXo7NbZZ14XLYuVZPsKHzrdFQxw-FrD0/edit?usp=sharing)**. Une fois les données essentielles complétées, une importation automatique sera effectuée et nous générons une carte alternative à la [Google Maps présente sur le site de Zéro Waste France](https://www.zerowastefrance.org/fr/agir-citoyens).
+
+## Réseau social Zéro Déchet
+Au delà de la cartographie Communecter est un réseau social libre et éthique. La fonction [Actualité](https://www.communecter.org/#live) permet de partager de l'information locale et/ou thématisée. Pour accéder aux publications concernant les déchets : 
+![](https://cloud.co.tools/index.php/s/q7Se2So3xx3NCpN/preview)
+
+Vous pouvez également préciser le territoire sur lequel vous souhaitez publier.
