@@ -17,7 +17,7 @@ _Traduction anglaise: [Communicate the project](https://github.com/pixelhumain/w
 Aujourd'hui seuls Mastodon, Facebook et Twitter sont régulièrement utilisés. Mais si vous souhaitez animer d'autres réseaux sociaux libre à vous :smile:.
 
 Dès que possible nous utiliserons l'instance [PeerTube](https://videos.lescommuns.org/) ouverte par la communauté des communs.
-À terme nous utiliserons nous n'utiliserons plus MailChimp, mais pour l'instant ça nous est quasi-indispensable, notamment parce qu'il y a un éditeur visuel intégré qui permet de faire des templates assez facilement. Lorsque nous aurons un beau template (grâce à vous) nos chères développeurs pourront intégrer un formulaire directement dans Communecter accessibles aux communicants du projet.
+À terme nous n'utiliserons plus MailChimp, mais pour l'instant ça nous est quasi-indispensable, notamment parce qu'il y a un éditeur visuel intégré qui permet de faire des templates assez facilement. Lorsque nous aurons un beau template (grâce à vous) nos chères développeurs pourront intégrer un formulaire directement dans Communecter accessibles aux communicants du projet.
 
 > Le groupe [Communication de Communecter](https://www.communecter.org/#@co-communication) rassemble toutes les parties prenantes à ce chantier. Rejoignez-nous sur le chat :)
 
