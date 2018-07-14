@@ -8,7 +8,7 @@
 Le projet Communecter possède un plan de financement social afin d’assurer la viabilité et la pérennité du projet. Nous prévoyons également de créer une SCIC pour assurer davantage l’assise économique du projet. Communecter est un outil d’intérêt général qui se construit en co-financement et partage des coûts avec différentes sources de revenu :
 * Bénévolat : le bénévolat demeure une partie importante de l’apport au projet dans sa phase actuelle
 * Financement public : le projet étant d’intérêt général et porté par une association, nous faisons appel à des subventions et financements régionaux, nationaux et européens
-* Appels à projets ([liste](https://wiki.communecter.org/fr/trouver-de-l%27argent.html#dossiers-déposés))
+* Appels à projets ([liste](https://wiki.communecter.org/fr/rechercher-des-financements.html))
 * Prestation de services auprès de nos partenaires
 * Financement participatif ([2016](https://www.kisskissbankbank.com/communecter-se-connecter-a-sa-commune))
 * Les cotisations des adhérents à l’association Open Atlas ([HelloAsso](https://www.helloasso.com/associations/open-atlas/))
