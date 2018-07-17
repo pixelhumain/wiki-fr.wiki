@@ -1,6 +1,6 @@
 ![Logo de Communecter](https://framapic.org/uSICwrUabU1o/4g3pYLzOJ5JU.png)
 
-### 🙋 - Participer
+### 🙋 - S'impliquer
 * [[Tester l'outil]]
 * [[Proposer des améliorations]]
 * [[Contribuer à la documentation]]
