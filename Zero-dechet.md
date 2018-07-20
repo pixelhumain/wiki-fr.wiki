@@ -308,6 +308,10 @@ searchLocalityNAME` (ville)._ [En savoir +](https://wiki.communecter.org/fr/netw
 }
 ```
 
+## Foire Aux Questions
+Lorsqu'ils sont importés, au bout de combien de temps apparaissent-ils sur la carte ?
+Quelques secondes suffisent. S'ils n'apparaissent pas, soit la carte est mal configurée, soit il y a un bug ([déclarer un bug](https://wiki.communecter.org/fr/tester-l%27outil.html)).
+
 ## Amélioration de l'outil
 > En savoir plus sur le [modèle économique de Communecter](https://wiki.communecter.org/fr/mod%C3%A8le-%C3%A9conomique.html).
 
