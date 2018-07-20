@@ -1,8 +1,8 @@
 # Présentation fonctionnelle de Communecter.org
 ## Applications
-- **[RECHERCHER](https://wiki.communecter.org/fr/moteur-de-recherche.html)** : retrouver les acteurs d'un territoire
-- **ÉVÈNEMENTS** : actualité localisée
+- **[TOUS](https://wiki.communecter.org/fr/moteur-de-recherche.html)** : retrouver les acteurs d'un territoire
 - **[ACTUALITÉ](https://wiki.communecter.org/fr/agenda.html)** : calendrier des actions locales
+- **ÉVÈNEMENTS** : actualité localisée
 - **ANNONCES** : vendez des biens et des services, proposez et recherchez des ressources humaines ou matérielles
 
 ## Outils
