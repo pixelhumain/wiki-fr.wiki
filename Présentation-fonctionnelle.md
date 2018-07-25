@@ -10,11 +10,14 @@
 - **[NETWORK](https://wiki.communecter.org/fr/network---cr%C3%A9er-une-carte.html)** : création de cartes personnalisées
 - **[MESSAGERIE](https://wiki.communecter.org/fr/chat-de-discussions.html)** : outil de discussions instantanées
 - **GESTIONNAIRE DE FICHIERS ET D'URL** : agréger de la connaissance et partage de listes de liens
+- **CUSTOM** : créer un réseau personnalisé ré-utilisant toutes les fonctionnalités de la plateforme
+- **FORMULAIRE** : récoltez et analysez de l'information par questionnaire
 
 ## Fonctionnalités supplémentaires
 - **[Cartographie interne](https://wiki.communecter.org/fr/les-cartes.html)** : tous les éléments étant géolocalisés on peut afficher une cartographie interactive des données de la page affichée (résultat de recherche, agenda d'une ville, liste des projets d'une organisation, ...)
 - **[[Sondages]]** : questionnaire à choix multiple diffusable dans le live
 - **Tags** : permet de classer les éléments par thème
+- **Alertes** : soyez notifié d'une nouvelle publication d'annonce
 - **S'abonner** : pour retrouver l'actualité de n'importe élément dans l'accueil
 - **Inviter** : pour ajouter des membres sur un élément, possibilité d'inviter par mail et de créer des rôles (ex : organisateur, partenaires, ...)
 - **Publier** : pour afficher un message sur le journal d'un élément, possibilité de choisir l'audience de la publication et de mentionner des citoyens et organisations
