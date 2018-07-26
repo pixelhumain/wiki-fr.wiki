@@ -3,7 +3,7 @@ _Traduction anglaise: [Use internal tools](https://github.com/pixelhumain/wiki-e
 
 > Le chat des communs est un outil que les contributeur·ice·s à Communecter utilisent pour s'organiser. Il a été mis en place par la communauté des assemblées des communs. **[En savoir +](http://wiki.lescommuns.org/wiki/Chat_des_communs)**.
 
-**[[Rocket.Chat]]** -
+**[Rocket.Chat](https://wiki.communecter.org/fr/chat-de-discussions.html)** -
 _[chat.communecter.org](https://chat.communecter.org)_ - Pour discuter et s'organiser
 
 **[[Nextcloud]]** -
