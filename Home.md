@@ -9,7 +9,10 @@ Le réseau sociétal libre [Communecter](https://www.communecter.org) est un pro
 > La documentation technique se trouve sur **[co.tools](http://co.tools/)**.
 
 ## Le coup de pouce du colibri
-> Mis à jour le 28 juin
+> Mis à jour le 26 juillet
+- **[Article pour openatlas.co](https://docs.google.com/document/d/1FRAX_1k4RMYqsHA6qb0Ras6zPnB64XvNTaLoxP46ejM/edit?usp=sharing)**
+- **[Stratégie de massification du réseau](https://hackmd.co.tools/MYTgDALAJgbAzGAtCEUCmiIEYwFZEAcWW+AZqVAEbFy6kSUxA===#)**
+- **[Gouvernance dans le choix des projets de la communauté](https://hackmd.co.tools/GwUwDAxgRghlCsBaAzPATAFkRj9mIE4QoxEAzMAdgA41lhrqo0wg#)**
 - **[Design des mails de notification](https://docs.google.com/document/d/1qG56qwVeRzohwunFP5c-rR-cuLkLmoB3YCNlXILvXeU/edit?usp=sharing)**
 - **[Design de la newsletter de la nouvelle version](https://docs.google.com/document/d/1zHcldVh8GQqLLy7M9IEP7Np3rS8-Zd8LB-9b2V72G0w/edit?usp=sharing)**
 - **[Abécédaire](https://docs.google.com/document/d/1dzca7HsM7rSTFhYmTLPLCCGYUiogrbR5GNCoGbqbFLI/edit#heading=h.z9hrhrvfzdf9)**
