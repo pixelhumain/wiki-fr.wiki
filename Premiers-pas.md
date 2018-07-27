@@ -35,3 +35,5 @@ Rejoignez l'évènement, le projet ou l'organisation en tant qu'administrateur p
 **Pourquoi êtes vous chez Amazon ?** Nous avons la ferme intention de quitter Amazon. Malheureusement cela demande des moyens humains et financier que nous ne pouvons pas assumer aujourd'hui. Nous avons écrit [un article expliquant en détail ce choix](http://open-atlas.org/amazon/).
 
 **Quel est votre positionnement par rapport à Facebook ?** Nos modèles sont très différents. Facebook n'est pas un outil conçu pour les initiatives citoyennes.
+
+**Autorisez vous le pseudonymat ?** Oui, ol est tout à fait possible d'utiliser un pseudo à la place de son nom et prénom.
