@@ -2,7 +2,7 @@
 ## Applications
 - **[TOUS](https://wiki.communecter.org/fr/moteur-de-recherche.html)** : retrouver les acteurs d'un territoire
 - **[ACTUALITÉ](https://wiki.communecter.org/fr/agenda.html)** : calendrier des actions locales
-- **ÉVÈNEMENTS** : actualité localisée
+- **[ÉVÈNEMENTS](https://framaslides.org/share/59ca4fb47906b0.73386068)** : actualité localisée
 - **ANNONCES** : vendez des biens et des services, proposez et recherchez des ressources humaines ou matérielles
 
 ## Outils
