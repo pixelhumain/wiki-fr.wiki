@@ -36,3 +36,8 @@ Deux solutions existent pour importer vos données dans Communecter :
 * utiliser [le module d'importation](https://github.com/pixelhumain/communecter/wiki/Importer-des-donn%C3%A9es)
 
 Le module d'import est à privilégier pour ajouter beaucoup d'organisations (15 ou +), surtout si vos données sont sous forme de tableau.
+
+## Données identifiées
+- [Grainothèques](http://umap.openstreetmap.fr/fr/map/carte-des-grainotheques_5922#6/45.429/2.659) (uMap)
+- [Répertoire National des Associations](https://www.data.gouv.fr/fr/datasets/repertoire-national-des-associations/)
+- [DataAsso](http://www.dataasso.fr/)
