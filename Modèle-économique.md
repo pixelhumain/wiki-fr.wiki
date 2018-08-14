@@ -2,7 +2,7 @@
 
 > Vous pouvez nous aider à [[Rechercher des financements]].
 
-![Communecter se construit et se finance collectivement](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=615&a=true&file=financement.png&t=EvIgg4FVJRWdVLQ&scalingup=0)
+![Communecter se construit et se finance collectivement](https://cloud.co.tools/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=615&a=true&file=financement.png&t=EvIgg4FVJRWdVLQ&scalingup=0)
 
 ## Présentation
 Le projet Communecter possède un plan de financement social afin d’assurer la viabilité et la pérennité du projet. Nous prévoyons également de créer une SCIC pour assurer davantage l’assise économique du projet. Communecter est un outil d’intérêt général qui se construit en co-financement et partage des coûts avec différentes sources de revenu :
