@@ -14,8 +14,9 @@ Les glaneur·euse·s font un travail de prospection auprès des entités posséd
 * Tibor (La Réunion)
 * Clément (Lille)
 
-## Surveiller les marchés publics
-* [Collectivités de La Réunion](https://papaly.com/categories/share?id=48ac40175de3407f9d1d6adcc34074ca)
+## Surveiller
+- Appels d'offres de collectivités : [boamp](https://www.boamp.fr/)
+- Subventions au titre du contrat de ville : tapez "subvention contrat de ville [nom de votre ville]" dans un moteur de recherche
 
 ## Répondre à un appel à projets
 La méthode actuelle consiste à ouvrir un Google Docs dans [le dossier "Demandes de FINANCEMENT"](https://drive.google.com/drive/folders/0B0BMYNdshloMTDh0N3dhcThvZ1k) afin de rédiger la réponse collaborativement.
