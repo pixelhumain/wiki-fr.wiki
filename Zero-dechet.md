@@ -27,9 +27,9 @@ Voici les principaux tags spécifiques au Zéro Déchet et pouvant s'associer su
 * Vrac
 * 100% Vrac
 
-> Les autres mots clés de description, utiles pour le partage des données entre plusieurs cartes, ont été choisies selon leur existence dans Wikipedia ou le dictionnaire universel Wikidata. [Wikidata](https://www.wikidata.org) est garant de la définition des termes et de leur éventuel traduction.
+Les autres mots clés de description, utiles pour le partage des données entre plusieurs cartes, ont été choisies selon leur existence dans Wikipedia ou le dictionnaire universel Wikidata. [Wikidata](https://www.wikidata.org) est garant de la définition des termes et de leur éventuel traduction.
 
-> **[LISTE DE RÉFÉRENCE](https://docs.google.com/spreadsheets/d/1VDa2DKVRVdMWNsCVg3arg1TRY2XRhEe9sR6wqPyS-7s/edit#gid=0)**
+> **[Voir la LISTE DES TAGS DE RÉFÉRENCE des Groupes Locaux Zero Waste](https://docs.google.com/spreadsheets/d/1VDa2DKVRVdMWNsCVg3arg1TRY2XRhEe9sR6wqPyS-7s/edit#gid=0)**
 
 
 
