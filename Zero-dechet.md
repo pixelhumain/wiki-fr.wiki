@@ -22,55 +22,16 @@ Cette action a permis de structurer la gestion commune d'une base de données ou
 ### Tags
 La clé de ce projet a été d’établir un socle de mot clé commun (tag) permettant le partage de points d’intérêts aux différentes échelles.
 
-> Les mots clés ont été choisies selon leur existence dans Wikipedia ou le dictionnaire universel Wikidata. [Wikidata](https://www.wikidata.org) est garant de la définition des termes et de leur éventuel traduction.
+Voici les principaux tags spécifiques au Zéro Déchet et pouvant s'associer sur chaque fiche d'organisation:
+* Accepte Contenant
+* Vrac
+* 100% Vrac
+
+> Les autres mots clés de description, utiles pour le partage des données entre plusieurs cartes, ont été choisies selon leur existence dans Wikipedia ou le dictionnaire universel Wikidata. [Wikidata](https://www.wikidata.org) est garant de la définition des termes et de leur éventuel traduction.
 
 > **[LISTE DE RÉFÉRENCE](https://docs.google.com/spreadsheets/d/1VDa2DKVRVdMWNsCVg3arg1TRY2XRhEe9sR6wqPyS-7s/edit#gid=0)**
 
-* Outillothèque
-* Ludothèque
-* Médiathèque
-* Bibliothèque
-* Emballage
-* Recyclage
-* Compost
-* Textile
-* Verre
-* Don
-* Informatique
-* Occasion
-* Outils
-* Jouets
-* Puériculture
-* Ressourcerie
-* Recyclerie
-* Électroménager
-* Friperie
-* Meubles
-* Fablab
-* RepairCafé
-* Réparation
-* Chocolaterie
-* Salon de thé
-* Accepte Contenant
-* Caviste
-* Poissonnerie
-* Primeur
-* Restaurant
-* Vrac
-* Miel
-* Boucherie
-* Boulangerie
-* Épicerie
-* Fromagerie
-* Pâtisserie
-* Traiteur
-* thé café
-* Droguerie
-* Jardinerie
-* Cosmétique
-* MCMD
-* Produits biologiques
-* 100% Vrac
+
 
 ### Créer une carte locale Zéro Déchet
 > Cartes fonctionnelles : [Strasbourg](https://zds.fr/adressesfaq/carte-zero-dechet/), [Paris](http://paris.zerowastefrance.org/la-carte), [Nancy](https://www.communecter.org/network/default/index?src=https://gist.github.com/ZD-Nancy/592f55afee69418185e8ee0680949b73/raw/ZD-Nancy), [Val de Marne](https://www.communecter.org/network/default/index?src=https://gist.githubusercontent.com/Simroubriff/6990001299dd617c51c749cd41514d39/raw/be787989feec923ccc7930943186781ef6971ce6/Transition-VAL-DE-MARNE), [Lyon](https://www.communecter.org/network/default/index?src=https://gist.githubusercontent.com/Simroubriff/9eb49b0c9655d4f5e80ec71cd62d26b5/raw/7726c2658dc353543720264c45d038f883e242f7/VracLyon)
@@ -78,9 +39,9 @@ La clé de ce projet a été d’établir un socle de mot clé commun (tag) perm
 ![](http://hackmd.co.tools/uploads/upload_151e636e825d3cc3f1c140004ac1472f.png)
 
 1. Copiez l'exemple de configuration ci-dessous dans un nouveau [gist.github.com](http://gist.github.com/). _Inscription obligatoire mais gratuite._
-2. Modifier `title`, `shortDescription` et ajoutez votre territoire sur `searchLocalityREGION` vers la fin du code. _Vous pouvez également utiliser 
+2. Modifier `title`, `shortDescription` et ajoutez votre territoire sur `searchLocalityREGION` vers la fin du code. _Vous pouvez également utiliser
 `searchLocalityDEPARTEMENT` ou `
-searchLocalityNAME` (ville)._ [En savoir +](https://wiki.communecter.org/fr/network---cr%C3%A9er-une-carte.html#searchlocalityregion)
+searchLocalityNAME` (ville)._ **[En savoir + sur les parametres de la carte](https://wiki.communecter.org/fr/network---cr%C3%A9er-une-carte.html#searchlocalityregion)**
 2. Ajoutez un nom se terminant par `.json`, cliquez sur `Create public gist`, puis sur `Raw` (en haut à droite de votre code).
 3. Ouvrez un nouvel onglet avec l'URL suivante : `https://www.communecter.org/network/default/index?src=LienDuRAW`. _Ceci est votre carte, vous pouvez d'ors et déjà partager cet URL._
 4. En ajoutant le code suivant dans une page de vos site, vos utilisateurs pourront utiliser la carte sans quitter le site de votre groupe local : `<iframe src="https://www.communecter.org/network/default/index?src=LienDuRAW" width="100%" height="700px" frameborder="0"></iframe>`
