@@ -1,4 +1,4 @@
-# Gestionnaire de fichier et d'URL
+# Librairie
 
 Cet outil permet de retrouver au sein d'un même espace tous vos documents et liens important : compte-rendu de réunion, organigramme, statuts, ...
 
