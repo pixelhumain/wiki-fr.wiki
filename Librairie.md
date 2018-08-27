@@ -5,7 +5,7 @@
 - Sur la librairie d'Communecter pardi !
 ```
 
-Cet outil permet de retrouver au sein d'un même espace tous vos documents et liens important : compte-rendu de réunion, organigramme, statuts, ...
+La librairie permet de retrouver tous vos documents et liens important dans un même espace : compte-rendu de réunion, organigramme, statuts, ...
 
 Pour accéder à la librairie de votre organisation : 
 - Rendez-vous sur la fiche de l'organisation
