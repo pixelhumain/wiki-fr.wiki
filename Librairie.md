@@ -11,7 +11,7 @@ Pour accéder à la librairie de votre organisation :
 - Rendez-vous sur la fiche de l'organisation
 - Cliquez sur "Librairie"
 
-> Vous pouvez avoir votre librairie personnelle en allant sur votre propre profil.
+> Retrouvez votre librairie personnelle en allant sur votre propre profil.
 
 ![](https://cloud.co.tools/index.php/s/BzfNcN3zzB76NNc/preview)
 
