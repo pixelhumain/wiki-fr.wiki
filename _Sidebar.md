@@ -41,6 +41,7 @@
     * [[Rôles]]
     * [[Chat de discussions]]
     * [[Sondages]]
+    * [[Librairie]]
 * [[Application mobile]]
 * [[Importer des données]]
 * [[Network - Créer une carte]]
