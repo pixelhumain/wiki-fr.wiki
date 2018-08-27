@@ -11,7 +11,7 @@ Le réseau sociétal libre [Communecter](https://www.communecter.org) est un pro
 ## Le coup de pouce du colibri
 > Mis à jour le 20 août
 - **[Communication ciblée](https://docs.google.com/document/d/1JZHGURVZ3ykJHctf2mplhBFB_OfZk0UY8OW2O8p7klg/edit?usp=sharing)**
-- **[Création d'un kit ambassadeur](https://docs.google.com/document/d/1XffMLZ4gmlvTXSYgxRfrVqN7m70k6GZ2Diz6RdPbk8w/edit?usp=sharing)
+- **[Création d'un kit ambassadeur](https://docs.google.com/document/d/1XffMLZ4gmlvTXSYgxRfrVqN7m70k6GZ2Diz6RdPbk8w/edit?usp=sharing)**
 - **[Définir une offre pour le custom](https://docs.google.com/document/d/112EE1KmVegO2DKQM3AquTYHeUsUxNWYOMWVmVLziu_0/edit?usp=sharing)**
 - **[Diffusion de la vidéo de campagne](https://docs.google.com/document/d/1BK6FptdJ9sdqyTG1c7UryCROB2nFE8NN5PaXJ64q5N4/edit?usp=sharing)**
 - **[Stratégie de massification du réseau](https://hackmd.co.tools/MYTgDALAJgbAzGAtCEUCmiIEYwFZEAcWW+AZqVAEbFy6kSUxA===#)**
