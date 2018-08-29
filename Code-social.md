@@ -4,7 +4,7 @@
 ### Avant-propos
 Ce travail a été réalisé début 2016 par [Maïa](https://www.communecter.org/#page.type.citoyens.id.56744d4edd045264697b23d1).
 
-> Un travail de mise à jour est en cours.
+> Un travail de mise à jour est en cours. Vous pouvez y contribuer [ici](https://docs.google.com/document/d/1k1XmVgh4e5vKQozFxxEzYBL_0uWISbJCX9m0cZUhvp4/edit?usp=sharing).
 
 ### Ressources
 * [Modelier un code social](http://contributivecommons.org/modeliser-code-social/)
