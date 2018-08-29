@@ -10,5 +10,5 @@ Toutes la documentation technique se trouve sur co.tools.
 * Tibor (La Réunion)
 * Tango (Nouvelle Calédonie)
 * Raphaël (La Réunion)
-* Clément (Amérique latine)
+* Clément (Lille)
 * Thomas (La Réunion)
