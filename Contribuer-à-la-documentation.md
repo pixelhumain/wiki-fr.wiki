@@ -27,7 +27,7 @@ Si vous souhaitez éditer la documentation il faut vous inscrire sur github. C'e
 1. Cliquez sur le bouton "Éditer"
 2. Cliquez sur "Save Page"
 
-![](https://cloud.communecter.org/index.php/apps/files_sharing/ajax/publicpreview.php?x=1920&y=617&a=true&file=Capture%2520d%25E2%2580%2599%25C3%25A9cran_2017-10-09_16-13-32.png&t=TmAChAkDzsiz4Bc&scalingup=0)
+![](https://cloud.co.tools/index.php/s/TmAChAkDzsiz4Bc/preview)
 
 Votre modification sera affichée sur wiki.communecter.org après de la mise à jour automatique qui a lieu chaque nuit.
 > Pour mettre à jour manuellement [wiki.communecter.org](https://wiki.communecter.org/) il faut lancer le script sur [cette page](https://wiki.communecter.org/fr/update-gitbook.php) (le chargement prendra une dizaine de secondes).
@@ -55,7 +55,7 @@ Les \#\# et \#\#\# peuvent être utilisés comme on le souhaite après dans la p
 Dans l'ensemble du wiki, les liens internes doivent toujours être notés `[[Nom de la page]]` et jamais `[Nom de la page](https://github.com/pixelhumain/wiki/wiki/Nom-de-la-page)`.
 
 ### Images
-Les images doivent être partagées via [le cloud de communecter](https://cloud.communecter.org/index.php/apps/files/?dir=/Communecter/Guides%20and%20methods%20to%20rule%20the%20common/Ressources%20wiki&fileid=881).
+Les images doivent être partagées via [le cloud de communecter](https://cloud.co.tools/index.php/apps/files/?dir=/Communecter/Guides%20and%20methods%20to%20rule%20the%20common/Ressources%20wiki&fileid=881).
 
 > [Tutoriel vidéo](https://cloud.communecter.org/index.php/s/T5rUQNamZM5rfym)
 
