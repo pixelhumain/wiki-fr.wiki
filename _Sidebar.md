@@ -12,6 +12,7 @@
 * [[Faire de la communication]]
 * [[Contacter d'autres organisations]]
 * [[Utiliser les outils internes]]
+* [[Outiller sa communauté]]
 
 ### Le projet
 * [[Découvrir Communecter]]
