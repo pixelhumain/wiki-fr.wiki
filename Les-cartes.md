@@ -9,6 +9,8 @@ Toutes les informations affichées dans Communecter peuvent être affichées sou
 ![](https://i.imgur.com/jF1R4Zn.png)
 
 ## Sur une carte extérieure
+> [Présentation en diaporama](https://framaslides.org/share/5b8fb25d2a1409.69864074).
+
 > Pour créer une carte et l'intégrer sur votre site, voir la page [[Network - Créer une carte]].
 
 > Tuto réalisé par I-viatic : [Effectuer une recherche](http://i-viatic.org/images/uploads/img/NOTICE_EFFECTUER_UNE_RECHERCHE.pdf)
