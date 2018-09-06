@@ -31,18 +31,18 @@ En cliquant sur "Messagerie" vous accédez au [chat interactif](https://wiki.com
 ## Devenez acteur de votre thématique
 La fonction Actualité permet de partager de l'information locale et/ou thématisée. Par exemple, pour accéder aux publications concernant les déchets : 
 ![](https://cloud.co.tools/index.php/s/q7Se2So3xx3NCpN/preview)
-![](/uploads/upload_85349597d955d7cc48b9ae62b42e7ce4.png)
+![](https://hackmd.co.tools/uploads/upload_85349597d955d7cc48b9ae62b42e7ce4.png)
 
 > Pour que votre message ou votre organisation apparaisse dans ces résultats n'oubliez pas de mettre les tags correspondant à votre thématique.
 
 ## Actualité féderée
 Mettez vous administrateur du groupe national puis ajoutez les groupes locaux via "Invitez vos membres". Désormais l'actualité publiée par les groupes locaux apparaitra sur le journal du groupe national. Ça fonctionne aussi pour les projets. Par exemple l'actualité de Comobi (application mobile de Communecter) apparaît dans le journal d'Open Atlas (association portant ce projet).
-![](/uploads/upload_6ca29f780a21ab76b320ff33cd703543.png)
+![](https://hackmd.co.tools/uploads/upload_6ca29f780a21ab76b320ff33cd703543.png)
 
 ## Visualisez votre communauté
 L'onglet "Communauté" affiche une cartographie de vos membres et vous permet de définir des rôles (utile pour restreindre l'accès à certains espaces de votes au sein de l'Espace CO).
-![](/uploads/upload_73d2d0f01c0e3ffc020739346cec40de.png)
-![](/uploads/upload_9e3870a5100f281b0b2a6835c7efa1f2.png)
+![](https://hackmd.co.tools/uploads/upload_73d2d0f01c0e3ffc020739346cec40de.png)
+![](https://hackmd.co.tools/uploads/upload_9e3870a5100f281b0b2a6835c7efa1f2.png)
 
 ## Mutualisez vos finances
 S'il y a un besoin récurrent dans plusieurs communautés et que la fonctionnalité manquante correspondant à l'esprit' du projet nous sommes prêt à la développer. Nous n'en avons pas toujours les moyens, mais il arrive régulièrerement qu'il y ai suffisament de personnes prêtes à participer à une petite partie du financement pour que ça puisse se faire.
