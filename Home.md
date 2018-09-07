@@ -9,12 +9,12 @@ Le réseau sociétal libre [Communecter](https://www.communecter.org) est un pro
 > La documentation technique se trouve sur **[co.tools](http://co.tools/)**.
 
 ## Le coup de pouce du colibri
-> Mis à jour le 20 août
+> Mis à jour le 7 septembre
 - **[Communication ciblée](https://docs.google.com/document/d/1JZHGURVZ3ykJHctf2mplhBFB_OfZk0UY8OW2O8p7klg/edit?usp=sharing)**
 - **[Création d'un kit ambassadeur](https://docs.google.com/document/d/1XffMLZ4gmlvTXSYgxRfrVqN7m70k6GZ2Diz6RdPbk8w/edit?usp=sharing)**
 - **[Définir une offre pour le custom](https://docs.google.com/document/d/112EE1KmVegO2DKQM3AquTYHeUsUxNWYOMWVmVLziu_0/edit?usp=sharing)**
 - **[Diffusion de la vidéo de campagne](https://docs.google.com/document/d/1BK6FptdJ9sdqyTG1c7UryCROB2nFE8NN5PaXJ64q5N4/edit?usp=sharing)**
-- **[Stratégie de massification du réseau](https://hackmd.co.tools/MYTgDALAJgbAzGAtCEUCmiIEYwFZEAcWW+AZqVAEbFy6kSUxA===#)**
+- **[Boîte à idées des pixels humains](https://hackmd.co.tools/MYTgDALAJgbAzGAtCEUCmiIEYwFZEAcWW+AZqVAEbFy6kSUxA===#)**
 - **[Gouvernance dans le choix des projets de la communauté](https://hackmd.co.tools/GwUwDAxgRghlCsBaAzPATAFkRj9mIE4QoxEAzMAdgA41lhrqo0wg#)**
 - **[Design des mails de notification](https://docs.google.com/document/d/1qG56qwVeRzohwunFP5c-rR-cuLkLmoB3YCNlXILvXeU/edit?usp=sharing)**
 - **[Design de la newsletter de la nouvelle version](https://docs.google.com/document/d/1zHcldVh8GQqLLy7M9IEP7Np3rS8-Zd8LB-9b2V72G0w/edit?usp=sharing)**
