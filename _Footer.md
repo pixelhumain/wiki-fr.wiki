@@ -1,1 +1,1 @@
-_**Nous sommes disponibles à tout moment sur [le chat](https://chat.lescommuns.org/channel/communecter_accueil).**_
+Nouvelle documentation : [co.doc.tools](https://doc.co.tools/)
