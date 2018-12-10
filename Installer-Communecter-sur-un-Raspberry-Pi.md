@@ -4,15 +4,15 @@ _Traduction anglaise: [Installing Communecter on a Raspberry Pi](https://github.
 
 ### Features
 - Installation de CO sur une debian (apache, mongoDb)
-- Un COPI peut se connecter à un autre CoPi
+- Un CoPi peut se connecter à un autre CoPi
 
 ### Matériel disponible 
 - CO Light
 - Raspberry Pi
 - Micro
-- Camera 
+- Caméra 
 - Mode Connecté
-- ConnecTIC : (Domino, 3G, LAN, Partage de connections)
+- ConnecTIC : (Domino, 3G, LAN, Partage de connexions)
 
 ## CoPiMix
 > Agrégateur de source CoPi
