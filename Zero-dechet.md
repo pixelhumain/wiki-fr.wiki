@@ -1,6 +1,9 @@
 # Zero Waste / Communecter
 
 ## Bonjour
+
+ATTENTION VOICI LA [NOUVELLE PAGE DE LA DOCUMENTATION](https://doc.co.tools/books/1---le-projet/page/z%C3%A9ro-d%C3%A9chet)
+
 Bienvenue sur la documentation Communecter. Cet espace est dédié à la communauté Zéro Déchet, par l'intermédiaire des groupes locaux de Zero Waste France. Si vous ne connaissez pas l'une de ces organisations nous vous invitons à lire la présentation de [Communecter](https://wiki.communecter.org/fr/d%C3%A9couvrir-communecter.html) ou celle de [Zero waste France](https://www.zerowastefrance.org/fr/zero-waste-france).
 
 > Le canal de discussions commun est accessible ici : [co_zerowaste](https://chat.lescommuns.org/channel/co_zerowaste).
